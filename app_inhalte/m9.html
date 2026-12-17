@@ -1,0 +1,70 @@
+<h2 class="pb">Zahnräder vertieft</h2>
+<p class="small">Grundformeln der Geradverzahnung (d = m·z, d<sub>a</sub>, Achsabstand, Übersetzung) stehen im Kapitel „Lager, Zahnräder, Antriebe, Federn“. Hier: Modulreihe, Zahnhöhen, Schrägverzahnung, Kegelrad, Schnecke, Kräfte und mehrstufige Getriebe.</p>
+
+<h3>Modulreihe (DIN 780-1, Stirnräder), Auswahl 1 bis 10 mm</h3>
+<table>
+<tr><th>Reihe 1 (bevorzugt)</th><td class="c">1</td><td class="c">1,25</td><td class="c">1,5</td><td class="c">2</td><td class="c">2,5</td><td class="c">3</td><td class="c">4</td><td class="c">5</td><td class="c">6</td><td class="c">8</td><td class="c">10</td></tr>
+<tr><th>Reihe 2</th><td class="c">1,125</td><td class="c">1,375</td><td class="c">1,75</td><td class="c">2,25</td><td class="c">2,75</td><td class="c">3,5</td><td class="c">4,5</td><td class="c">5,5</td><td class="c">7</td><td class="c">9</td><td class="c">–</td></tr>
+</table>
+<p class="small">Reihe 1 nach bestehender Sammlung und Hochschulskript; Reihe 2 aus Fachwissen, nicht an der Norm geprüft. Bei Schrägverzahnung gilt die Reihe für den Normalmodul m<sub>n</sub>.</p>
+
+<h3>Zahnhöhen (Bezugsprofil, Kopfspiel c = 0,25·m)</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th class="c">Beispiel m = 3, z = 20</th></tr>
+<tr><td>Kopfhöhe</td><td><span class="f">h<sub>a</sub> = m</span></td><td class="c">3 mm</td></tr>
+<tr><td>Fußhöhe</td><td><span class="f">h<sub>f</sub> = m + c = 1,25·m</span></td><td class="c">3,75 mm</td></tr>
+<tr><td>Zahnhöhe</td><td><span class="f">h = h<sub>a</sub> + h<sub>f</sub> = 2,25·m</span></td><td class="c">6,75 mm</td></tr>
+<tr><td>Fußkreisdurchmesser</td><td><span class="f">d<sub>f</sub> = d − 2·h<sub>f</sub> = m·(z − 2,5)</span></td><td class="c">52,5 mm</td></tr>
+<tr><td>Teilung</td><td><span class="f">p = π·m</span></td><td class="c">9,42 mm</td></tr>
+<tr><td>Grenzzähnezahl (α = 20°, ohne Profilverschiebung)</td><td><span class="f">z<sub>g</sub> = 2 / sin²α ≈ 17</span></td><td class="c">praktisch ab ca. 14 noch zulässig</td></tr>
+</table>
+<p class="small">Unter der Grenzzähnezahl wird der Zahnfuß beim Wälzfräsen unterschnitten; Abhilfe: positive Profilverschiebung. „Praktisch 14“ ist ein Richtwert.</p>
+
+<h3>Schrägverzahnung (Stirnräder)</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Stirnmodul</td><td><span class="f">m<sub>t</sub> = m<sub>n</sub> / cos β</span></td><td>m<sub>n</sub> = Normalmodul (Werkzeug), β = Schrägungswinkel, oft 8° … 20°</td></tr>
+<tr><td>Teilkreisdurchmesser</td><td><span class="f">d = z·m<sub>t</sub> = z·m<sub>n</sub> / cos β</span></td><td></td></tr>
+<tr><td>Kopfkreisdurchmesser</td><td><span class="f">d<sub>a</sub> = d + 2·m<sub>n</sub></span></td><td>Zahnhöhen mit m<sub>n</sub></td></tr>
+<tr><td>Fußkreisdurchmesser</td><td><span class="f">d<sub>f</sub> = d − 2,5·m<sub>n</sub></span></td><td></td></tr>
+<tr><td>Achsabstand</td><td><span class="f">a = m<sub>n</sub>·(z<sub>1</sub> + z<sub>2</sub>) / (2·cos β)</span></td><td>über β lässt sich ein vorgegebener Achsabstand einstellen</td></tr>
+<tr><td>Ersatzzähnezahl</td><td><span class="f">z<sub>n</sub> ≈ z / cos³β</span></td><td>für Werkzeugwahl und Festigkeit</td></tr>
+<tr><td>Gegenrad</td><td colspan="2">gleicher m<sub>n</sub> und β, aber entgegengesetzte Steigungsrichtung (links/rechts)</td></tr>
+</table>
+
+<h3>Kräfte am Zahnrad</h3>
+<table>
+<tr><th>Kraft</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Umfangskraft (Tangentialkraft)</td><td><span class="f">F<sub>t</sub> = 2·M / d = 2000·M / d</span></td><td>M in N·m, d in mm → N</td></tr>
+<tr><td>Radialkraft</td><td><span class="f">F<sub>r</sub> = F<sub>t</sub>·tan α<sub>n</sub> / cos β</span></td><td>gerade verzahnt (β = 0): F<sub>r</sub> = F<sub>t</sub>·tan α</td></tr>
+<tr><td>Axialkraft</td><td><span class="f">F<sub>a</sub> = F<sub>t</sub>·tan β</span></td><td>nur bei Schrägverzahnung; muss vom Lager aufgenommen werden</td></tr>
+</table>
+
+<h3>Mehrstufige Getriebe</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Gesamtübersetzung</td><td><span class="f">i<sub>ges</sub> = i<sub>1</sub>·i<sub>2</sub>·… = (z<sub>2</sub>·z<sub>4</sub>·…) / (z<sub>1</sub>·z<sub>3</sub>·…)</span></td><td>getriebene Räder durch treibende Räder</td></tr>
+<tr><td>Abtriebsdrehzahl</td><td><span class="f">n<sub>a</sub> = n<sub>e</sub> / i<sub>ges</sub></span></td><td></td></tr>
+<tr><td>Abtriebsmoment</td><td><span class="f">M<sub>2</sub> = M<sub>1</sub>·i·η</span></td><td>je Stufe; über mehrere Stufen M<sub>a</sub> = M<sub>e</sub>·i<sub>ges</sub>·η<sub>1</sub>·η<sub>2</sub>·…</td></tr>
+<tr><td>Wirkungsgrad je Stirnradstufe</td><td colspan="2">Richtwert ca. 0,96 … 0,99 (Wälzlager, geschmiert)</td></tr>
+</table>
+
+<h3>Kegelräder und Schneckentrieb</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Teilkegelwinkel (Achsenwinkel 90°)</td><td><span class="f">tan δ<sub>1</sub> = z<sub>1</sub>/z<sub>2</sub>;  δ<sub>2</sub> = 90° − δ<sub>1</sub></span></td><td>Teilkreis außen d = m·z</td></tr>
+<tr><td>Übersetzung Schnecke</td><td><span class="f">i = z<sub>2</sub> / z<sub>1</sub></span></td><td>z<sub>1</sub> = Gangzahl der Schnecke; große Übersetzung in einer Stufe</td></tr>
+<tr><td>Mittensteigungswinkel</td><td><span class="f">tan γ<sub>m</sub> = z<sub>1</sub>·m / d<sub>1</sub></span></td><td>m = Axialmodul der Schnecke, d<sub>1</sub> = Mittenkreis-Ø Schnecke</td></tr>
+<tr><td>Teilkreis Schneckenrad</td><td><span class="f">d<sub>2</sub> = z<sub>2</sub>·m</span></td><td></td></tr>
+<tr><td>Achsabstand</td><td><span class="f">a = (d<sub>1</sub> + d<sub>2</sub>) / 2</span></td><td></td></tr>
+<tr><td>Wirkungsgrad, Selbsthemmung</td><td><span class="f">η = tan γ<sub>m</sub> / tan(γ<sub>m</sub> + ρ')</span></td><td>wie beim Gewinde: selbsthemmend, wenn γ<sub>m</sub> &lt; ρ' (η dann unter 50 %)</td></tr>
+</table>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Schrägstirnradpaar:</b> m<sub>n</sub> = 2 mm, β = 15°, z<sub>1</sub> = 20, z<sub>2</sub> = 40.<br>
+<span class="f">m<sub>t</sub> = 2 / cos 15° = 2,071 mm</span>; <span class="f">d<sub>1</sub> = 20·2,071 = 41,41 mm</span>, d<sub>2</sub> = 82,82 mm;
+d<sub>a1</sub> = 45,41 mm, d<sub>f1</sub> = 36,41 mm; <span class="f">a = 2·60 / (2·cos 15°) = 62,12 mm</span> (gerade verzahnt wären es 60 mm).<br>
+Ein Rad mit z = 30 (d = 62,12 mm) überträgt M = 50 N·m: <span class="f">F<sub>t</sub> = 2000·50/62,12 = 1610 N</span>, <span class="f">F<sub>a</sub> = 1610·tan 15° = 431 N</span>, <span class="f">F<sub>r</sub> = 1610·tan 20°/cos 15° = 607 N</span>; Ersatzzähnezahl z<sub>n</sub> = 30/cos³15° ≈ 33,3.</p>
+<p><b>2. Zweistufiges Getriebe:</b> n<sub>e</sub> = 1450 1/min, z<sub>1</sub> = 18, z<sub>2</sub> = 54, z<sub>3</sub> = 20, z<sub>4</sub> = 60, M<sub>e</sub> = 50 N·m, η = 0,97 je Stufe.<br>
+<span class="f">i<sub>ges</sub> = (54·60)/(18·20) = 9</span>; <span class="f">n<sub>a</sub> = 1450/9 = 161 1/min</span>; <span class="f">M<sub>a</sub> = 50·9·0,97·0,97 ≈ 423 N·m</span>.<br>
+<b>Schnecke:</b> z<sub>1</sub> = 2, m = 3 mm, d<sub>1</sub> = 40 mm, z<sub>2</sub> = 40: i = 20; <span class="f">γ<sub>m</sub> = arctan(2·3/40) = 8,53°</span>; d<sub>2</sub> = 120 mm; a = 80 mm. <b>Kegelrad</b> z<sub>1</sub> = 20, z<sub>2</sub> = 40: δ<sub>1</sub> = 26,57°, δ<sub>2</sub> = 63,43°.</p>

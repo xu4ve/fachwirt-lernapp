@@ -1,0 +1,101 @@
+<h2 class="pb">Montageautomatisierung und Ladungseinheiten</h2>
+<p>Das Kapitel behandelt zwei Themen, die in der Fertigungs- und Betriebstechnik oft zusammen gefragt werden: wie Montage automatisiert wird, und wie die fertigen Teile als Ladeeinheit gebildet, transportiert und gesichert werden. Greifer, Roboterarten und Koordinatensysteme stehen im Kapitel „Handhabungstechnik“, Lagerkennzahlen im Kapitel „Materialwirtschaft und Logistik“.</p>
+<p class="small">Palettendaten nach Wikipedia „Europoolpalette“ (EN 13698-1); Beschleunigungsbeiwerte der Ladungssicherung nach DIN EN 12195-1 in der Darstellung der Gewerbeaufsicht Niedersachsen. Alle Beispielzahlen frei gewählt und nachgerechnet.</p>
+
+<h3>Montage: Begriff und Teilfunktionen</h3>
+<p>Montage ist das Zusammenbauen von Einzelteilen und Baugruppen zu einem Erzeugnis höherer Ordnung. Sie umfasst mehr als das reine Fügen:</p>
+<table>
+<tr><th>Teilfunktion</th><th>Beispiele</th></tr>
+<tr><td><b>Fügen</b> (Hauptfunktion)</td><td>Schrauben, Einpressen, Schnappen, Kleben, Schweißen, Nieten</td></tr>
+<tr><td><b>Handhaben</b></td><td>Speichern (Magazin, Bunker), Ordnen, Zuführen, Positionieren, Spannen, Weitergeben</td></tr>
+<tr><td><b>Kontrollieren</b></td><td>Anwesenheit prüfen, Maß und Lage messen, Drehmoment und Weg beim Einpressen überwachen, Dichtheit prüfen</td></tr>
+<tr><td><b>Justieren</b></td><td>Spiel oder Vorspannung einstellen, Endlagen einstellen</td></tr>
+<tr><td><b>Sonderoperationen</b></td><td>Markieren, Reinigen, Einölen, Etikettieren, Verpacken</td></tr>
+</table>
+<p>In der <b>automatisierten Montage</b> führen Maschinen, Roboter und Fördertechnik diese Funktionen ganz oder teilweise selbsttätig aus; der Mensch beschickt, überwacht und greift bei Störungen ein. Zwischen Handmontage und vollautomatischer Montage liegt die <b>hybride Montage</b> mit Handarbeitsplätzen und automatischen Stationen in einer Linie.</p>
+
+<h3>Montagesysteme</h3>
+<table>
+<tr><th>System</th><th>Aufbau</th><th>geeignet für</th></tr>
+<tr><td>Einzelarbeitsplatz</td><td>ein Mitarbeiter montiert das ganze Produkt, Teile in Greifbehältern</td><td>Einzelstücke, Kleinserien, viele Varianten</td></tr>
+<tr><td>Fließmontage, manuell</td><td>mehrere Plätze, Werkstück wandert (Band, Werkstückträger)</td><td>mittlere Stückzahlen</td></tr>
+<tr><td>Rundtaktautomat</td><td>Stationen um einen Rundschalttisch, alle schalten gleichzeitig um</td><td>kleine Teile, hohe Stückzahl, wenige Stationen</td></tr>
+<tr><td>Längstransfer / Linie</td><td>Stationen hintereinander, Werkstückträger im Umlauf, Puffer zwischen den Stationen</td><td>größere Baugruppen, viele Arbeitsgänge</td></tr>
+<tr><td>Flexible Montagezelle</td><td>ein oder mehrere Roboter mit Greiferwechsel, Bildverarbeitung</td><td>Varianten bei mittleren Stückzahlen</td></tr>
+</table>
+<p class="small">Teile werden automatisch über Vibrationswendelförderer, Stufenförderer, Magazine, Paletten mit festen Ablagepositionen oder über Bildverarbeitung („Griff in die Kiste“) zugeführt. Je besser ein Teil geordnet ankommt, desto einfacher und sicherer die Automatisierung.</p>
+
+<h3>Vor- und Nachteile der automatisierten Montage</h3>
+<div class="two">
+<table>
+<tr><th>Vorteile</th></tr>
+<tr><td>gleichbleibende Qualität, weniger Ausschuss</td></tr>
+<tr><td>kurze Taktzeiten, hohe Ausbringung, Mehrschichtbetrieb</td></tr>
+<tr><td>Entlastung von schwerer, monotoner und ergonomisch ungünstiger Arbeit</td></tr>
+<tr><td>lückenlose Prüf- und Prozessdaten (Rückverfolgbarkeit)</td></tr>
+<tr><td>geringere Lohnstückkosten bei großen Stückzahlen</td></tr>
+</table>
+<table>
+<tr><th>Nachteile</th></tr>
+<tr><td>hohe Investition und lange Planungszeit</td></tr>
+<tr><td>wenig flexibel bei Varianten- und Produktwechsel</td></tr>
+<tr><td>Störung einer Station kann die ganze Linie stoppen</td></tr>
+<tr><td>höherer Instandhaltungsaufwand, qualifiziertes Personal nötig</td></tr>
+<tr><td>Teile müssen montagegerecht und maßhaltig sein</td></tr>
+</table>
+</div>
+<p><b>Montagegerecht gestalten</b> heißt z. B.: Teilezahl verringern, Normteile verwenden, symmetrische oder eindeutig unsymmetrische Teile (kein Verwechseln), Fügen aus einer Richtung (am besten von oben), Einführschrägen und Fasen, Schnapp- statt Schraubverbindungen, Greifflächen vorsehen.</p>
+
+<h3>Mensch-Roboter-Kollaboration</h3>
+<p>Ein <b>kollaborierender Roboter (Cobot)</b> arbeitet ohne trennende Schutzeinrichtung im gleichen Arbeitsraum wie der Mensch. Die Normen für Industrieroboter (ISO 10218) unterscheiden vier Schutzprinzipien:</p>
+<table>
+<tr><th>Schutzprinzip</th><th>Funktionsweise</th></tr>
+<tr><td>Sicherheitsbewerteter überwachter Halt</td><td>Roboter steht still, solange der Mensch im gemeinsamen Bereich ist</td></tr>
+<tr><td>Handführung</td><td>Mensch führt den Roboter direkt mit einem Bediengerät am Arm</td></tr>
+<tr><td>Geschwindigkeits- und Abstandsüberwachung</td><td>Roboter wird langsamer oder hält, wenn der Abstand zum Menschen unterschritten wird (Scanner, Lichtvorhang)</td></tr>
+<tr><td>Leistungs- und Kraftbegrenzung</td><td>Kraft und Druck bei einer Berührung bleiben unter biomechanischen Grenzwerten (ISO/TS 15066)</td></tr>
+</table>
+<p class="small">Eine Risikobeurteilung der gesamten Anwendung bleibt Pflicht – auch ein Cobot mit spitzem Werkzeug oder schwerem Teil kann gefährlich sein.</p>
+
+<h3>Taktzeit und Linienabstimmung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Taktzeit (Soll)</td><td><span class="f">t<sub>T</sub> = T<sub>verf</sub> / Q<sub>Bedarf</sub></span></td><td>verfügbare Zeit je Periode durch geforderte Stückzahl</td></tr>
+<tr><td>Ausbringung</td><td><span class="f">Q = T<sub>verf</sub> · V / t<sub>T</sub></span></td><td>V = Verfügbarkeit der Anlage (0 … 1)</td></tr>
+<tr><td>Mindestanzahl Stationen</td><td><span class="f">m<sub>min</sub> = Σt<sub>i</sub> / t<sub>T</sub></span> (aufrunden)</td><td>Σt<sub>i</sub> = Summe aller Arbeitsinhalte</td></tr>
+<tr><td>Bandwirkungsgrad (Abstimmungsgrad)</td><td><span class="f">η<sub>B</sub> = Σt<sub>i</sub> / (m · t<sub>T</sub>)</span></td><td>Rest = Wartezeit durch ungleiche Stationen</td></tr>
+</table>
+<p><b>Beispiel.</b> Zwei Schichten zu 7,5 h, Verfügbarkeit 90 %, Taktzeit 24 s: Q = 2 · 7,5 · 3600 s · 0,9 / 24 s = 2025 Stück je Tag. Summe der Arbeitsinhalte 110 s → m<sub>min</sub> = 110 / 24 = 4,58 → 5 Stationen; η<sub>B</sub> = 110 / (5 · 24) = 0,917 = 91,7 %.</p>
+
+<h3>Ladungseinheiten: Paletten und Behälter</h3>
+<table>
+<tr><th>Ladungsträger</th><th class="c">Maße (L × B × H) in mm</th><th>Kennwerte / Hinweise</th></tr>
+<tr><td>Europalette (EN 13698-1)</td><td class="c">1200 × 800 × 144</td><td>Grundfläche 0,96 m²; Eigenmasse ca. 20–24 kg; ausgelegt für 1000 kg Punktlast bzw. 1500 kg gleichmäßig verteilt; 11 Bretter, 9 Klötze; Tauschpool möglich</td></tr>
+<tr><td>Industriepalette (EN 13698-2)</td><td class="c">1200 × 1000</td><td>breitere Variante, häufig in Chemie und Getränkeindustrie</td></tr>
+<tr><td>Aufsatzrahmen</td><td class="c">1200 × 800, Höhe je Rahmen ca. 200</td><td>stapelbare Holzrahmen, machen die Palette zur Kiste; Innenmaß = Außenmaß − 2 · Brettdicke</td></tr>
+<tr><td>Gitterbox</td><td class="c">ca. 1240 × 835 × 970</td><td>stapelbarer Stahlbehälter auf Palettenfuß, für Schütt- und Kleinteile (Richtwerte, Herstellerangaben prüfen)</td></tr>
+</table>
+<p><b>Packschema berechnen.</b> Kartons je Lage für beide Ausrichtungen prüfen: n = ⌊L<sub>Pal</sub> / l⌋ · ⌊B<sub>Pal</sub> / b⌋ bzw. ⌊L<sub>Pal</sub> / b⌋ · ⌊B<sub>Pal</sub> / l⌋, das Größere wählen. Mit Aufsatzrahmen die Innenmaße nehmen. Lagen = ⌊(zulässige Ladehöhe − Palettenhöhe) / Kartonhöhe⌋. Gemischte Lagen (Kartons teils gedreht) können mehr ergeben; Obergrenze ist die Flächenzahl ⌊0,96 m² / Kartonfläche⌋.</p>
+<p class="small">Beispiel: Karton 390 × 290 × 250 mm auf Europalette, Ladehöhe max. 1050 mm. Ausrichtung 1: 3 · 2 = 6; Ausrichtung 2: 4 · 2 = 8 → 8 je Lage (Flächengrenze 960 000 / 113 100 = 8,5 → mehr als 8 geht nicht). Lagen: (1050 − 144) / 250 = 3,6 → 3. Ergebnis 24 Kartons je Palette.</p>
+
+<h3>Flurförderzeuge</h3>
+<table>
+<tr><th>Gerät</th><th>Einsatz</th><th>Grenzen</th></tr>
+<tr><td>Handgabelhubwagen</td><td>kurze Wege, gelegentliche Transporte, Lkw-Entladen an Rampe</td><td>Muskelkraft, nur ebener Boden, keine Hubhöhe</td></tr>
+<tr><td>Elektro-Niederhubwagen (Mitgänger/Fahrerstand)</td><td>Horizontaltransport, Ver- und Entladen über Rampe</td><td>nicht für Regale</td></tr>
+<tr><td>Elektro-Hochhubwagen</td><td>Einstapeln in niedrige Regale, Bereitstellung</td><td>geringe Geschwindigkeit und Hubhöhe</td></tr>
+<tr><td>Frontgabelstapler (Elektro / Treibgas / Diesel)</td><td>universell, Lkw-Beladung von der Seite, Außenbereich</td><td>Fahrausweis und Unterweisung nötig; Verbrenner nicht in geschlossenen Hallen ohne Abgasbehandlung</td></tr>
+<tr><td>Schubmaststapler</td><td>Hochregallager, schmale Gänge, große Hubhöhen</td><td>glatter, ebener Boden</td></tr>
+<tr><td>Fahrerloses Transportfahrzeug (FTF)</td><td>wiederkehrende Routen zwischen Fertigung und Lager</td><td>hohe Investition, Wege müssen frei und gekennzeichnet sein</td></tr>
+</table>
+
+<h3>Ladungssicherung</h3>
+<p>Beim Bremsen, Ausweichen und Anfahren wirken Massenkräfte auf die Ladung. Für die Straße setzt DIN EN 12195-1 als Bemessungswerte an: <b>0,8 · g</b> in Fahrtrichtung, <b>0,5 · g</b> nach hinten und zur Seite. Die Reibung zwischen Ladung und Ladefläche hilft mit; den Rest müssen Sicherungsmittel aufnehmen.</p>
+<table>
+<tr><th>Art</th><th>Prinzip</th><th>Mittel</th></tr>
+<tr><td>formschlüssig</td><td>Ladung stützt sich gegen feste Teile ab, Lücken werden geschlossen</td><td>lückenlos an Stirnwand und Bordwände laden, Leerpaletten, Luftsäcke, Sperrbalken, Keile</td></tr>
+<tr><td>kraftschlüssig</td><td>Ladung wird durch Vorspannkraft auf die Ladefläche gedrückt, Reibung hält sie</td><td>Niederzurren mit Gurten, Antirutschmatten erhöhen die Reibung</td></tr>
+<tr><td>kombiniert</td><td>Form- und Kraftschluss zusammen</td><td>Standardfall in der Praxis</td></tr>
+</table>
+<p>Vereinfachte Abschätzung der nötigen Sicherungskraft: <span class="f">F<sub>S</sub> = (c − µ) · m · g</span> mit c = Beschleunigungsbeiwert, µ = Reibbeiwert.</p>
+<p class="small">Beispiel: Palette 600 kg, Fahrtrichtung c = 0,8. Ohne Matte, angenommen µ = 0,2: F<sub>S</sub> = 0,6 · 600 · 9,81 = 3532 N. Mit Antirutschmatte, angenommen µ = 0,6 (Herstellerwert maßgebend): F<sub>S</sub> = 0,2 · 600 · 9,81 = 1177 N. Für die Bemessung von Zurrgurten gelten VDI 2700 und DIN EN 12195-1 mit weiteren Faktoren; die Abschätzung zeigt nur, wie stark die Reibung entlastet. Verantwortlich sind Verlader, Fahrzeughalter und Fahrer.</p>

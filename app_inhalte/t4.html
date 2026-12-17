@@ -1,0 +1,74 @@
+<h2 class="pb">Werkstückkanten</h2>
+<p>Viele Kanten sollen weder scharf noch genau bemaßt sein: Sie sollen nur „gebrochen“, „gratfrei“ oder „mit kleinem Übergang“ ausgeführt werden. Für solche Kanten mit unbestimmter Gestalt legt ISO 13715 eine sprachunabhängige Angabe fest: ein Kantensymbol mit einem Maß und einem Vorzeichen. Kanten mit bestimmter Form (z. B. Fase 1 × 45°, Rundung R 2) werden dagegen normal nach ISO 129-1 bemaßt.</p>
+
+<h3>Begriffe</h3>
+<div class="two">
+<table>
+<tr><th>Begriff</th><th>Bedeutung</th></tr>
+<tr><td>Außenkante</td><td>Kante, an der der Werkstoff „nach außen“ zeigt (z. B. Stirnkante einer Welle)</td></tr>
+<tr><td>Innenkante</td><td>Ecke, die nach innen zeigt (z. B. Übergang Wellenabsatz – Schulter)</td></tr>
+<tr><td>Grat</td><td>Werkstoffüberstand an einer Außenkante, z. B. nach Fräsen, Stanzen, Sägen</td></tr>
+<tr><td>Übergang</td><td>Werkstoff bleibt in einer Innenkante stehen, z. B. Rundung durch Schneidenradius</td></tr>
+<tr><td>Abtragung</td><td>Werkstoff ist an der Kante unter die ideale Kontur entfernt (Fase, Rundung, Hinterschnitt)</td></tr>
+</table>
+<table>
+<tr><th>Angabe</th><th>Außenkante</th><th>Innenkante</th></tr>
+<tr><td class="c">+ a</td><td>Grat bis a zulässig, Abtragung nicht zulässig</td><td>Übergang bis a zulässig</td></tr>
+<tr><td class="c">− a</td><td>gratfrei, Abtragung bis a</td><td>Abtragung (Hinterschnitt) bis a</td></tr>
+<tr><td class="c">± a</td><td>Grat oder Abtragung bis a</td><td>Übergang oder Abtragung bis a</td></tr>
+<tr><td class="c">− a<sub>1</sub> / − a<sub>2</sub></td><td colspan="2">Bereich: Abtragung mindestens a<sub>1</sub>, höchstens a<sub>2</sub> (entsprechend mit +)</td></tr>
+</table>
+</div>
+<p class="small">Merkregel: „+“ bedeutet Werkstoff über die ideale Kontur hinaus, „−“ Werkstoff unter die ideale Kontur. Das Maß a gilt senkrecht zur jeweiligen Fläche. Bedeutung der Vorzeichen nach ISO 13715 (Fachwissen, deckt sich mit dem Hinweis im Kapitel „Bemaßung“).</p>
+
+<div class="figs f4">
+<figure><svg class="s" viewBox="0 0 100 80">
+<polyline class="b" points="10,70 10,25 70,25 70,70"/><polygon class="fill" points="63,25 72,15 70,25"/>
+<text x="16" y="45">Außenkante</text><text x="16" y="55">Grat bis +a</text>
+</svg>Außenkante mit Grat (+)</figure>
+<figure><svg class="s" viewBox="0 0 100 80">
+<polyline class="b" points="10,70 10,25 62,25 70,33 70,70"/>
+<polyline class="t d" points="62,25 70,25 70,33"/>
+<text x="16" y="45">Außenkante</text><text x="16" y="55">gratfrei, −a</text>
+</svg>Außenkante abgetragen (−)</figure>
+<figure><svg class="s" viewBox="0 0 100 80">
+<path class="b" d="M10,55 L42,55 Q50,55 50,47 L50,20 L90,20"/>
+<polyline class="t d" points="42,55 50,55 50,47"/>
+<text x="56" y="45">Innenkante</text><text x="56" y="55">Übergang</text><text x="56" y="65">bis +a</text>
+</svg>Innenkante mit Übergang (+)</figure>
+<figure><svg class="s" viewBox="0 0 100 80">
+<path class="b" d="M10,55 L44,55 A6,6 0 1 0 50,49 L50,20 L90,20"/>
+<polyline class="t d" points="44,55 50,55 50,49"/>
+<text x="58" y="45">Innenkante</text><text x="58" y="55">Hinter-</text><text x="58" y="65">schnitt −a</text>
+</svg>Innenkante abgetragen (−)</figure>
+</div>
+<p class="small">Eigene Prinzipskizzen, stark vergrößert und nicht maßstäblich; Strichlinie = ideale (gezeichnete) Kontur.</p>
+
+<h3>Eintragung in der Zeichnung</h3>
+<table>
+<tr><th>Art</th><th>Regel</th></tr>
+<tr><td>Einzelangabe</td><td>Kantensymbol an einer Hinweislinie, die auf die Kante zeigt; Maß mit Vorzeichen neben dem Symbol</td></tr>
+<tr><td>Sammelangabe</td><td>Symbol mit Maß in der Nähe des Schriftfelds: gilt für alle Kanten ohne eigene Angabe</td></tr>
+<tr><td>Ausnahmen zur Sammelangabe</td><td>abweichende Angaben hinter der Sammelangabe in Klammern wiederholen; die Kanten selbst tragen ihre Einzelangabe</td></tr>
+<tr><td>Richtung von Grat oder Abtragung</td><td>nur wenn wichtig: Lage des Maßes am Symbol zeigt, in welche Richtung der Grat bzw. die Abtragung gehen darf</td></tr>
+<tr><td>Innen- und Außenkanten getrennt</td><td>bei Sammelangaben können für Außen- und Innenkanten unterschiedliche Werte angegeben werden</td></tr>
+</table>
+<p class="small">Form und Abmessungen des Kantensymbols sind im Normanhang festgelegt und hier bewusst nicht nachgezeichnet. In CAD-Systemen steht das Symbol meist als Zeichnungsobjekt bereit.</p>
+
+<h3>Kantenmaße (Auswahl, Richtwerte)</h3>
+<table>
+<tr><th>Maß a in mm</th><td class="c">0,02</td><td class="c">0,05</td><td class="c">0,1</td><td class="c">0,3</td><td class="c">0,5</td><td class="c">1</td><td class="c">2,5</td></tr>
+</table>
+<p class="small">Gestufte Auswahl aus der früheren Ausgabe der Norm (empfohlene Kantenmaße, jeweils mit + oder −), nur aus Fachwissen, nicht an der aktuellen Ausgabe geprüft.</p>
+
+<h3>Anwendungsbeispiele</h3>
+<table>
+<tr><th>Angabe</th><th>Lesart</th><th>typische Anwendung</th></tr>
+<tr><td class="c">−0,3</td><td>Außenkanten gratfrei, bis 0,3 mm gebrochen</td><td>allgemeine Sammelangabe für Drehteile und Frästeile, Verletzungsschutz</td></tr>
+<tr><td class="c">−0,1 / −0,5</td><td>Abtragung mindestens 0,1, höchstens 0,5 mm</td><td>Kante soll sicher gebrochen sein, aber nicht zu stark (Montage, Dichtkanten)</td></tr>
+<tr><td class="c">+0,1</td><td>Grat bis 0,1 mm zulässig</td><td>Stanzteile, Kanten ohne Funktion</td></tr>
+<tr><td class="c">±0,05</td><td>praktisch scharfkantig</td><td>Abstreifkanten, Schneiden, Messkanten</td></tr>
+<tr><td class="c">+0,5 (Innenkante)</td><td>Übergang bis 0,5 mm erlaubt</td><td>Innenecken an Absätzen, wenn das Gegenstück eine Fase hat</td></tr>
+<tr><td class="c">−0,2 (Innenkante)</td><td>Hinterschnitt bis 0,2 mm erlaubt</td><td>Anlageschultern, an denen ein Teil plan anliegen muss</td></tr>
+</table>
+<p class="small">Beispiele eigene Zusammenstellung (Praxiswerte, Richtwerte). Wenn ein Gegenstück an einer Innenecke anliegen soll, muss sein Kantenmaß (Fase oder Abtragung) größer sein als der zulässige Übergang der Innenecke. Für genormte Hinterschnitte an Wellenabsätzen siehe Kapitel „Freistiche“.</p>

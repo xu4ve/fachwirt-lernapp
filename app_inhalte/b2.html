@@ -1,0 +1,46 @@
+<h2 class="pb">Arbeitsplanung und Zeitwirtschaft</h2>
+<p>Die Arbeitsplanung legt fest, <b>wie</b>, <b>womit</b> und <b>in welcher Zeit</b> ein Werkstück gefertigt wird. Vorgabezeiten sind Grundlage für Terminplanung, Kapazitätsplanung, Kalkulation und Leistungslohn. Den Aufbau eines Arbeitsplans und die Kurzformeln enthält das Kapitel „Kostenrechnung und Arbeitsplanung“; hier die Zeitgliederung nach REFA und die zugehörigen Kennzahlen.</p>
+
+<h3>Zeitgliederung nach REFA</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Mensch: Auftragszeit T</th></tr>
+<tr><td>Auftragszeit</td><td class="f">T = t<sub>r</sub> + t<sub>a</sub> = t<sub>r</sub> + m · t<sub>e</sub></td></tr>
+<tr><td>Rüstzeit</td><td class="f">t<sub>r</sub> = t<sub>rg</sub> + t<sub>rer</sub> + t<sub>rv</sub></td></tr>
+<tr><td>Zeit je Einheit</td><td class="f">t<sub>e</sub> = t<sub>g</sub> + t<sub>er</sub> + t<sub>v</sub></td></tr>
+<tr><td>Grundzeit</td><td class="f">t<sub>g</sub> = t<sub>t</sub> + t<sub>w</sub></td></tr>
+<tr><td>Zuschläge in %</td><td class="f">t<sub>e</sub> = t<sub>g</sub> · (1 + (z<sub>v</sub> + z<sub>er</sub>) / 100 %)</td></tr>
+<tr><td colspan="2" class="small">g = Grund-, er = Erholungs-, v = Verteilzeit; t = Tätigkeits-, w = Wartezeit. Verteilzeit: sachlich (Störungen, Späne entfernen) und persönlich (Bedürfnisse).</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Betriebsmittel: Belegungszeit T<sub>bB</sub></th></tr>
+<tr><td>Belegungszeit</td><td class="f">T<sub>bB</sub> = t<sub>rB</sub> + m · t<sub>eB</sub></td></tr>
+<tr><td>Zeit je Einheit (BM)</td><td class="f">t<sub>eB</sub> = t<sub>gB</sub> + t<sub>vB</sub></td></tr>
+<tr><td>Grundzeit (BM)</td><td class="f">t<sub>gB</sub> = t<sub>h</sub> + t<sub>n</sub> + t<sub>b</sub></td></tr>
+<tr><td colspan="2" class="small">t<sub>h</sub> Hauptnutzungszeit (Maschine arbeitet am Werkstück, z. B. spant), t<sub>n</sub> Nebennutzungszeit (Spannen, Werkzeugwechsel, Messen bei stehender Bearbeitung), t<sub>b</sub> Brachzeit (Maschine steht, z. B. Pause des Bedieners). Für Betriebsmittel gibt es keine Erholungszeit.</td></tr>
+</table>
+</div>
+
+<h3>Kennzahlen</h3>
+<table>
+<tr><th>Kennzahl</th><th>Formel</th><th>Bedeutung</th></tr>
+<tr><td>Leistungsgrad</td><td class="f">L = beobachtete Leistung / Bezugsleistung · 100 %</td><td>beim Zeitstudium geschätzt; Bezugsleistung = REFA-Normalleistung</td></tr>
+<tr><td>Normalzeit</td><td class="f">t<sub>Norm</sub> = t<sub>ist</sub> · L / 100 %</td><td>gemessene Zeit auf Normalleistung umgerechnet</td></tr>
+<tr><td>Zeitgrad</td><td class="f">Zeitgrad = t<sub>Vorgabe</sub> / t<sub>ist</sub> · 100 %</td><td>über 100 %: schneller als vorgegeben</td></tr>
+<tr><td>Nutzungsgrad</td><td class="f">genutzte Zeit / verfügbare Zeit · 100 %</td><td>Anteil der Planzeit, in der die Maschine tatsächlich produktiv ist</td></tr>
+<tr><td>Kapazitätsangebot</td><td class="f">K<sub>A</sub> = AT · S · h · M · Nutzungsgrad</td><td>AT Arbeitstage, S Schichten, h Stunden je Schicht, M Anzahl gleicher Maschinen</td></tr>
+<tr><td>Auslastung</td><td class="f">Auslastung = K<sub>B</sub> / K<sub>A</sub> · 100 %</td><td>K<sub>B</sub> = Summe der Belegungszeiten der Aufträge</td></tr>
+<tr><td>OEE (Gesamtanlageneffektivität)</td><td class="f">OEE = Verfügbarkeit · Leistungsrate · Qualitätsrate</td><td>Verfügbarkeit = Laufzeit / Planzeit; Leistungsrate = Ist-Menge / theoretisch mögliche Menge; Qualitätsrate = Gutteile / Gesamtteile</td></tr>
+<tr><td>Optimale Losgröße (Andler)</td><td class="f">x<sub>opt</sub> = √(200 · M · K<sub>r</sub> / (k · p<sub>L</sub>))</td><td>M Jahresbedarf, K<sub>r</sub> losfixe Kosten (Rüsten), k Herstellkosten je Stück, p<sub>L</sub> Lager- und Zinskostensatz in %</td></tr>
+<tr><td>Akkordlohn (Zeitakkord)</td><td class="f">Lohn = m · t<sub>e</sub> · Akkordrichtsatz / 60</td><td>Akkordrichtsatz = Grundlohn + Akkordzuschlag (€/h); Minutenfaktor = Akkordrichtsatz / 60</td></tr>
+</table>
+<p class="small">Die Verfügbarkeit in der OEE entspricht nicht der Verfügbarkeit aus MTBF/MTTR (Kapitel „Instandhaltung“), sondern bezieht sich auf die geplante Produktionszeit. OEE-Werte um 85 % gelten oft als sehr gut (Richtwert, branchenabhängig).</p>
+
+<h3>Beispiele</h3>
+<p><b>Auftragszeit:</b> Grundzeit t<sub>g</sub> = 3,5 min, Verteilzeitzuschlag 12 %, Erholungszeitzuschlag 8 % → t<sub>e</sub> = 3,5 · 1,20 = <b>4,2 min</b>. Mit t<sub>r</sub> = 30 min und m = 50 Stück: T = 30 + 50 · 4,2 = <b>240 min</b> = 4 h.<br>
+<b>Zeitstudie:</b> gemessen 1,20 min bei geschätztem Leistungsgrad 110 % → Normalzeit 1,20 · 1,10 = <b>1,32 min</b>.<br>
+<b>Zeitgrad und Akkord:</b> Vorgabe 200 Stück · 3 min = 600 min, Akkordrichtsatz 18 €/h (Minutenfaktor 0,30 €/min) → Lohn = <b>180 €</b>. Braucht der Mitarbeiter 480 min, ist der Zeitgrad 600 / 480 = 125 % und der Stundenverdienst 180 € / 8 h = 22,50 €/h.<br>
+<b>Kapazität:</b> 220 Tage · 2 Schichten · 8 h · 3 Maschinen · 85 % = <b>8976 h</b>. Bedarf 7200 h → Auslastung ≈ <b>80 %</b>.<br>
+<b>OEE:</b> 90 % · 95 % · 98 % ≈ <b>83,8 %</b>.<br>
+<b>Losgröße:</b> M = 12 000 Stück/Jahr, Rüstkosten 150 € je Los, k = 20 €, p<sub>L</sub> = 15 % → x<sub>opt</sub> = √(200 · 12 000 · 150 / (20 · 15)) ≈ <b>1095 Stück</b> (praktisch z. B. 1000 oder 1200, rund 11 Lose im Jahr).</p>
+<p class="small">Zeitgliederung sinngemäß nach REFA-Methodenlehre; Losgrößenformel nach Andler (klassisches Modell mit gleichmäßigem Verbrauch). Eigene Zusammenstellung.</p>

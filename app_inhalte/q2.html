@@ -1,0 +1,66 @@
+<h2 class="pb">Statistische Prozesslenkung (SPC) vertieft</h2>
+<p>Ziel der SPC: Ein Fertigungsprozess soll <b>beherrscht</b> (nur zufällige Streuung, stabile Lage) und <b>fähig</b> (Streuung passt sicher in die Toleranz) sein. Grundbegriffe, Normalverteilung und Eingriffsregeln stehen im Kapitel „Messtechnik und Qualitätssicherung“; hier folgen die Rechenformeln.</p>
+
+<h3>Kennwerte einer Stichprobe</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Mittelwert</td><td class="f">x̄ = Σx<sub>i</sub> / n</td><td>n = Stichprobenumfang (Regelkarte oft n = 5)</td></tr>
+<tr><td>Spannweite</td><td class="f">R = x<sub>max</sub> − x<sub>min</sub></td><td>je Stichprobe</td></tr>
+<tr><td>Gesamtmittelwert</td><td class="f">x̿ = Σx̄<sub>j</sub> / k</td><td>k = Anzahl der Stichproben (Vorlauf meist 20 – 25)</td></tr>
+<tr><td>Mittlere Spannweite</td><td class="f">R̄ = ΣR<sub>j</sub> / k</td><td></td></tr>
+<tr><td>Standardabweichung (geschätzt)</td><td class="f">σ̂ = R̄ / d<sub>2</sub></td><td>schnelle Schätzung ohne Taschenrechner-Statistik</td></tr>
+<tr><td>Streuung der Mittelwerte</td><td class="f">s<sub>x̄</sub> = s / √n</td><td>Mittelwerte streuen weniger als Einzelwerte</td></tr>
+<tr><td>Fehleranteil</td><td class="f">ppm = n<sub>f</sub> / N · 10<sup>6</sup></td><td>1 % = 10 000 ppm</td></tr>
+</table>
+
+<h3>Prozessfähigkeit</h3>
+<table>
+<tr><th>Kennwert</th><th>Formel</th><th>Aussage</th></tr>
+<tr><td>C<sub>p</sub></td><td class="f">C<sub>p</sub> = (OGW − UGW) / (6 · s)</td><td>nur Streuung (Rechner „Prozessfähigkeit C<sub>p</sub>“)</td></tr>
+<tr><td>C<sub>pk</sub> obere Seite</td><td class="f">C<sub>pko</sub> = (OGW − x̄) / (3 · s)</td><td rowspan="3">Streuung und Lage; maßgebend ist die Seite, an der der Mittelwert näher an der Grenze liegt</td></tr>
+<tr><td>C<sub>pk</sub> untere Seite</td><td class="f">C<sub>pku</sub> = (x̄ − UGW) / (3 · s)</td></tr>
+<tr><td>C<sub>pk</sub></td><td class="f">C<sub>pk</sub> = min(C<sub>pko</sub>; C<sub>pku</sub>)</td></tr>
+<tr><td>Toleranz aus C<sub>p</sub>-Ziel</td><td class="f">T<sub>min</sub> = 6 · s · C<sub>p,Ziel</sub></td><td>kleinste Toleranz, die der Prozess sicher hält</td></tr>
+<tr><td>Maschinenfähigkeit</td><td class="f">C<sub>m</sub>, C<sub>mk</sub></td><td>gleiche Formeln wie C<sub>p</sub>/C<sub>pk</sub>, aber Kurzzeituntersuchung an einer Maschine (üblich ≥ 50 Teile in Folge, gleiche Bedingungen)</td></tr>
+</table>
+<p class="small">Übliche Mindestwerte (Richtwerte, Kundenvorgabe geht vor): Prozess C<sub>pk</sub> ≥ 1,33, Maschine C<sub>m</sub>/C<sub>mk</sub> ≥ 1,67 (manche Firmen 2,0). C<sub>p</sub> = C<sub>pk</sub> bedeutet: Prozess genau in Toleranzmitte. C<sub>pk</sub> = 1,33 entspricht einem Abstand von 4 s zwischen Mittelwert und nächster Grenze.</p>
+<p><b>Beispiel:</b> Welle Ø 20 ± 0,05 mm, x̄ = 20,01 mm, s = 0,008 mm.<br>
+C<sub>p</sub> = 0,10 / (6 · 0,008) = 2,08; C<sub>pko</sub> = (20,05 − 20,01) / 0,024 = 1,67; C<sub>pku</sub> = (20,01 − 19,95) / 0,024 = 2,50 → <b>C<sub>pk</sub> = 1,67</b>. Der Prozess ist fähig; durch Verschieben der Lage um −0,01 mm auf Toleranzmitte stiege C<sub>pk</sub> auf 2,08.</p>
+
+<h3>Qualitätsregelkarte x̄-R (Shewhart)</h3>
+<div class="two">
+<table>
+<tr><th>Karte</th><th>Formel</th></tr>
+<tr><td>x̄-Karte Mittellinie</td><td class="f">M = x̿</td></tr>
+<tr><td>x̄-Karte obere Eingriffsgrenze</td><td class="f">OEG = x̿ + A<sub>2</sub> · R̄</td></tr>
+<tr><td>x̄-Karte untere Eingriffsgrenze</td><td class="f">UEG = x̿ − A<sub>2</sub> · R̄</td></tr>
+<tr><td>R-Karte obere Eingriffsgrenze</td><td class="f">OEG<sub>R</sub> = D<sub>4</sub> · R̄</td></tr>
+<tr><td>R-Karte untere Eingriffsgrenze</td><td class="f">UEG<sub>R</sub> = D<sub>3</sub> · R̄</td></tr>
+<tr><td colspan="2" class="small">Grenzen liegen bei ± 3 Standardabweichungen der Mittelwerte: A<sub>2</sub> = 3 / (d<sub>2</sub> · √n). Eingriffsgrenzen werden aus dem Prozess berechnet, nicht aus der Toleranz.</td></tr>
+</table>
+<table>
+<tr><th class="c">n</th><th class="c">A<sub>2</sub></th><th class="c">d<sub>2</sub></th><th class="c">D<sub>3</sub></th><th class="c">D<sub>4</sub></th></tr>
+<tr><td class="c">2</td><td class="c">1,880</td><td class="c">1,128</td><td class="c">0</td><td class="c">3,267</td></tr>
+<tr><td class="c">3</td><td class="c">1,023</td><td class="c">1,693</td><td class="c">0</td><td class="c">2,574</td></tr>
+<tr><td class="c">4</td><td class="c">0,729</td><td class="c">2,059</td><td class="c">0</td><td class="c">2,282</td></tr>
+<tr><td class="c">5</td><td class="c">0,577</td><td class="c">2,326</td><td class="c">0</td><td class="c">2,114</td></tr>
+<tr><td class="c">6</td><td class="c">0,483</td><td class="c">2,534</td><td class="c">0</td><td class="c">2,004</td></tr>
+<tr><td class="c">7</td><td class="c">0,419</td><td class="c">2,704</td><td class="c">0,076</td><td class="c">1,924</td></tr>
+<tr><td class="c">8</td><td class="c">0,373</td><td class="c">2,847</td><td class="c">0,136</td><td class="c">1,864</td></tr>
+<tr><td class="c">9</td><td class="c">0,337</td><td class="c">2,970</td><td class="c">0,184</td><td class="c">1,816</td></tr>
+<tr><td class="c">10</td><td class="c">0,308</td><td class="c">3,078</td><td class="c">0,223</td><td class="c">1,777</td></tr>
+</table>
+</div>
+<p class="small">Faktoren für 3-σ-Grenzen nach Shewhart (ISO 7870-2), mit zwei veröffentlichten Faktortabellen (SAS-Dokumentation, Tabellenanhang O'Reilly) abgeglichen; letzte Stelle kann je nach Rundung um 1 abweichen. In deutschen Regelwerken werden teils 99-%-Grenzen (± 2,58 σ) und 95-%-Warngrenzen (± 1,96 σ) verwendet.</p>
+<p><b>Beispiel:</b> 25 Stichproben zu n = 5, x̿ = 20,010 mm, R̄ = 0,0186 mm.<br>
+σ̂ = 0,0186 / 2,326 ≈ 0,0080 mm; OEG = 20,010 + 0,577 · 0,0186 ≈ <b>20,021 mm</b>; UEG ≈ <b>19,999 mm</b>; OEG<sub>R</sub> = 2,114 · 0,0186 ≈ <b>0,039 mm</b>; UEG<sub>R</sub> = 0.</p>
+
+<h3>Messmittelfähigkeit (Verfahren 1)</h3>
+<p>Ein Normal mit bekanntem Referenzwert x<sub>m</sub> wird mit dem Messmittel wiederholt gemessen (üblich 50, mindestens 25 Messungen). Aus Mittelwert x̄<sub>g</sub> und Standardabweichung s<sub>g</sub> folgen:</p>
+<table>
+<tr><th>Kennwert</th><th>Formel</th><th>Aussage</th></tr>
+<tr><td>C<sub>g</sub></td><td class="f">C<sub>g</sub> = 0,2 · T / (6 · s<sub>g</sub>)</td><td>Wiederholstreuung im Vergleich zu 20 % der Toleranz</td></tr>
+<tr><td>C<sub>gk</sub></td><td class="f">C<sub>gk</sub> = (0,1 · T − |x̄<sub>g</sub> − x<sub>m</sub>|) / (3 · s<sub>g</sub>)</td><td>zusätzlich systematische Messabweichung</td></tr>
+</table>
+<p class="small">Mindestwert üblich C<sub>g</sub>, C<sub>gk</sub> ≥ 1,33 (Richtwert nach verbreiteten Firmenrichtlinien, z. B. Bosch Heft 10; Auflösung des Messmittels ≤ 5 % der Toleranz). Die Verfahren 2 und 3 (%GRR) prüfen zusätzlich den Einfluss von Prüfern und Teilen.</p>
+<p><b>Beispiel:</b> T = 0,1 mm, s<sub>g</sub> = 0,0015 mm, |x̄<sub>g</sub> − x<sub>m</sub>| = 0,002 mm → C<sub>g</sub> = 0,02 / 0,009 = <b>2,22</b>; C<sub>gk</sub> = (0,010 − 0,002) / 0,0045 = <b>1,78</b> → Messmittel geeignet.</p>

@@ -1,0 +1,62 @@
+<h2 class="pb">Winkelfunktionen</h2>
+<p class="small">sin, cos, tan im rechtwinkligen Dreieck und Pythagoras stehen im Kapitel „Geometrie“. Hier: Bogenmaß, allgemeines (schiefwinkliges) Dreieck, Kreisteilungen.</p>
+
+<h3>Bogenmaß und wichtige Werte</h3>
+<div class="two">
+<table>
+<tr><th>Größe</th><th>Formel</th></tr>
+<tr><td>Bogenmaß</td><td><span class="f">α̂ = α · π / 180°</span></td></tr>
+<tr><td>Gradmaß</td><td><span class="f">α = α̂ · 180° / π</span></td></tr>
+<tr><td>Bogenlänge</td><td><span class="f">l<sub>B</sub> = r · α̂</span></td></tr>
+<tr><td>Zusammenhang</td><td><span class="f">tan α = sin α / cos α;  sin²α + cos²α = 1</span></td></tr>
+</table>
+<table>
+<tr><th class="c">α</th><th class="c">α̂</th><th class="c">sin α</th><th class="c">cos α</th><th class="c">tan α</th></tr>
+<tr><td class="c">0°</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="c">0</td></tr>
+<tr><td class="c">30°</td><td class="c">0,5236</td><td class="c">0,5</td><td class="c">0,8660</td><td class="c">0,5774</td></tr>
+<tr><td class="c">45°</td><td class="c">0,7854</td><td class="c">0,7071</td><td class="c">0,7071</td><td class="c">1</td></tr>
+<tr><td class="c">60°</td><td class="c">1,0472</td><td class="c">0,8660</td><td class="c">0,5</td><td class="c">1,7321</td></tr>
+<tr><td class="c">90°</td><td class="c">1,5708</td><td class="c">1</td><td class="c">0</td><td class="c">–</td></tr>
+</table>
+</div>
+
+<h3>Allgemeines Dreieck</h3>
+<div class="figs">
+<figure class="s">
+<svg viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12">
+<polygon points="20,120 200,120 140,25" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<text x="10" y="135">A</text><text x="202" y="135">B</text><text x="140" y="18">C</text>
+<text x="110" y="134">c</text><text x="175" y="72">a</text><text x="68" y="68">b</text>
+<text x="38" y="114">α</text><text x="180" y="114">β</text><text x="135" y="45">γ</text>
+</svg>
+<figcaption>Seite a liegt dem Winkel α gegenüber usw.</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Satz</th><th>Formel</th><th>anwenden, wenn gegeben</th></tr>
+<tr><td>Winkelsumme</td><td><span class="f">α + β + γ = 180°</span></td><td>immer</td></tr>
+<tr><td>Sinussatz</td><td><span class="f">a / sin α = b / sin β = c / sin γ</span></td><td>zwei Winkel und eine Seite, oder zwei Seiten und ein gegenüberliegender Winkel (Vorsicht: dann evtl. zwei Lösungen)</td></tr>
+<tr><td>Kosinussatz</td><td><span class="f">c² = a² + b² − 2·a·b·cos γ</span></td><td>zwei Seiten und eingeschlossener Winkel, oder alle drei Seiten; bei γ = 90° wird er zum Pythagoras</td></tr>
+<tr><td>Fläche</td><td><span class="f">A = a·b·sin γ / 2</span></td><td>zwei Seiten und eingeschlossener Winkel</td></tr>
+</table>
+
+<h3>Kreisteilungen</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Sehne (Mittelpunktswinkel α)</td><td><span class="f">s = d · sin(α/2)</span></td><td></td></tr>
+<tr><td>Lochabstand auf dem Lochkreis</td><td><span class="f">s = d · sin(180° / n)</span></td><td>n gleichmäßig verteilte Bohrungen</td></tr>
+<tr><td>Bogenhöhe</td><td><span class="f">h = d/2 · (1 − cos(α/2))</span></td><td></td></tr>
+<tr><td>Fläche Kreisabschnitt</td><td><span class="f">A = d²/8 · (α̂ − sin α)</span></td><td>Kreisausschnitt minus Dreieck</td></tr>
+</table>
+<table>
+<tr><th class="c">Bohrungen n</th><th class="c">3</th><th class="c">4</th><th class="c">5</th><th class="c">6</th><th class="c">8</th><th class="c">10</th><th class="c">12</th></tr>
+<tr><td class="c">s / d = sin(180°/n)</td><td class="c">0,8660</td><td class="c">0,7071</td><td class="c">0,5878</td><td class="c">0,5</td><td class="c">0,3827</td><td class="c">0,3090</td><td class="c">0,2588</td></tr>
+</table>
+<p class="small">Werte berechnet. Lochabstand = Faktor · Lochkreisdurchmesser.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Schiefwinkliges Dreieck:</b> a = 40 mm, b = 60 mm, eingeschlossener Winkel γ = 50°.<br>
+<span class="f">c = √(40² + 60² − 2·40·60·cos 50°) = 46,0 mm</span>; <span class="f">A = 40·60·sin 50°/2 = 919 mm²</span>.<br>
+Sinussatz: b = 50 mm, α = 40°, β = 60° → <span class="f">a = 50·sin 40°/sin 60° = 37,1 mm</span>.</p>
+<p><b>2. Lochkreis:</b> 8 Bohrungen auf d = 120 mm: <span class="f">s = 120·sin 22,5° = 45,9 mm</span>.<br>
+Kreisabschnitt d = 100 mm, α = 90°: Sehne 70,7 mm, Bogenhöhe 14,6 mm, <span class="f">A = 100²/8·(1,5708 − 1) = 713 mm²</span>.</p>

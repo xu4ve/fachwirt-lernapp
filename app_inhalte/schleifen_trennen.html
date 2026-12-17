@@ -1,0 +1,143 @@
+<h2 class="pb">Schleifen und thermisches Trennen</h2>
+
+<h3>Bezeichnung von Schleifkörpern (nach ISO 525)</h3>
+<p>Ein Schleifkörper aus gebundenem Schleifmittel wird durch eine Folge von Kurzzeichen beschrieben. Sie stehen immer in derselben Reihenfolge:</p>
+<p><span class="f">Form – Maße D × T × H – Schleifmittel – Körnung – Härtegrad – Gefüge – Bindung – Arbeitshöchstgeschwindigkeit</span></p>
+<table>
+<tr><th>Merkmal</th><th>Kurzzeichen</th><th>Bedeutung</th></tr>
+<tr><td>Schleifmittel (Kornart)</td><td class="c">A</td><td>Korund (Aluminiumoxid) – Stahl, Stahlguss, zähe Werkstoffe</td></tr>
+<tr><td></td><td class="c">C</td><td>Siliciumcarbid – Gusseisen, Hartmetall (Vorschliff), NE-Metalle, Stein, Glas</td></tr>
+<tr><td></td><td class="c">B / D</td><td>kubisches Bornitrid (CBN) / Diamant – nur als Schleifbelag auf Grundkörper (eigene Norm ISO 6104)</td></tr>
+<tr><td>Körnung</td><td class="c">F4 … F220<br>F230 … F2000</td><td>Makrokörnung bzw. Mikrokörnung; je größer die Zahl, desto feiner das Korn</td></tr>
+<tr><td>Härtegrad</td><td class="c">A … Z</td><td>Festigkeit, mit der die Bindung das Korn hält; A = äußerst weich, Z = äußerst hart</td></tr>
+<tr><td>Gefüge</td><td class="c">0 … 14 (und höher)</td><td>Abstand der Körner; kleine Zahl = dichtes Gefüge, große Zahl = offenes, porenreiches Gefüge</td></tr>
+<tr><td>Bindung</td><td class="c">V</td><td>keramisch</td></tr>
+<tr><td></td><td class="c">B / BF</td><td>Kunstharz / Kunstharz faserstoffverstärkt</td></tr>
+<tr><td></td><td class="c">R / RF</td><td>Gummi / Gummi faserstoffverstärkt</td></tr>
+<tr><td></td><td class="c">Mg</td><td>Magnesit</td></tr>
+</table>
+<p class="small">Kurzzeichen für Schleifmittel und Bindung nach ISO 525 (zitiert in DGUV Information 209-002). Hersteller ergänzen oft eigene Kennzahlen vor dem Kornartbuchstaben (z. B. für Edelkorund-Sorten) oder hinter der Bindung.</p>
+
+<div class="two">
+<table>
+<tr><th colspan="2">Körnung – grobe Einteilung (Richtwerte)</th></tr>
+<tr><td>grob</td><td class="c">F8 … F24</td></tr>
+<tr><td>mittel</td><td class="c">F30 … F60</td></tr>
+<tr><td>fein</td><td class="c">F70 … F220</td></tr>
+<tr><td>sehr fein</td><td class="c">ab F230</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Härtegrad – Gruppen</th></tr>
+<tr><td>äußerst weich</td><td class="c">A … D</td></tr>
+<tr><td>sehr weich</td><td class="c">E … G</td></tr>
+<tr><td>weich</td><td class="c">H … K</td></tr>
+<tr><td>mittel</td><td class="c">L … O</td></tr>
+<tr><td>hart</td><td class="c">P … S</td></tr>
+<tr><td>sehr hart</td><td class="c">T … W</td></tr>
+<tr><td>äußerst hart</td><td class="c">X … Z</td></tr>
+</table>
+</div>
+<p class="small">„Härte“ meint die Bindung, nicht das Korn. Faustregel: harter Werkstoff → weichere Scheibe (stumpfe Körner brechen rechtzeitig aus, Scheibe schärft sich selbst); weicher Werkstoff → härtere Scheibe. Große Kontaktfläche (Flachschleifen) → weicher und offener; kleine Kontaktfläche (Rundschleifen) → härter.</p>
+
+<h3>Beispiel: 1 – 300 × 40 × 76,2 – A 60 K 5 V – 50 m/s</h3>
+<table>
+<tr><th>Teil</th><th>Bedeutung</th></tr>
+<tr><td class="c">1</td><td>Form 1 = gerade Schleifscheibe</td></tr>
+<tr><td class="c">300 × 40 × 76,2</td><td>Außendurchmesser D = 300 mm, Breite T = 40 mm, Bohrung H = 76,2 mm</td></tr>
+<tr><td class="c">A</td><td>Korund – geeignet für Stahl</td></tr>
+<tr><td class="c">60</td><td>Körnung F60, mittel – übliche Körnung für allgemeines Schleifen</td></tr>
+<tr><td class="c">K</td><td>Härtegrad K, weich</td></tr>
+<tr><td class="c">5</td><td>Gefüge 5, mitteldicht</td></tr>
+<tr><td class="c">V</td><td>keramische Bindung</td></tr>
+<tr><td class="c">50 m/s</td><td>Arbeitshöchstgeschwindigkeit v<sub>s</sub>, darf nie überschritten werden</td></tr>
+</table>
+
+<h3>Umfangsgeschwindigkeit und Drehzahl</h3>
+<p><span class="f">v<sub>s</sub> = π·d·n / (1000·60)</span> &nbsp; bzw. &nbsp; <span class="f">n<sub>max</sub> = v<sub>s,max</sub>·60 000 / (π·d)</span> &nbsp; (v<sub>s</sub> in m/s, d in mm, n in 1/min)</p>
+<p>Jedes rotierende Schleifwerkzeug muss die Arbeitshöchstgeschwindigkeit und/oder die zulässige Drehzahl tragen. Die Leerlaufdrehzahl der Maschine darf die zulässige Drehzahl des Werkzeugs nicht überschreiten. Weil v<sub>s</sub> mit dem Durchmesser sinkt, darf eine abgenutzte Scheibe trotzdem nicht schneller als zugelassen gedreht werden – maßgebend ist die Drehzahlangabe.</p>
+<p class="small"><b>Achtung:</b> Die folgende Tabelle gilt nur als Rechenbeispiel für faserverstärkte Trennschleifscheiben (Winkelschleifer bis 230 mm mit 80 m/s, Trennschleifer ab 300 mm mit 100 m/s). Schleifscheiben für Schleifböcke und Ständermaschinen sind meist nur für 35 bis 50 m/s zugelassen. Verbindlich ist immer die Angabe auf der Scheibe.</p>
+<div class="two">
+<table>
+<tr><th class="c">d in mm</th><th class="c">v<sub>s,max</sub> in m/s</th><th class="c">n<sub>max</sub> in 1/min</th></tr>
+<tr><td class="c">115</td><td class="c">80</td><td class="c">≈ 13 290</td></tr>
+<tr><td class="c">125</td><td class="c">80</td><td class="c">≈ 12 220</td></tr>
+<tr><td class="c">150</td><td class="c">80</td><td class="c">≈ 10 190</td></tr>
+<tr><td class="c">180</td><td class="c">80</td><td class="c">≈ 8 490</td></tr>
+<tr><td class="c">230</td><td class="c">80</td><td class="c">≈ 6 640</td></tr>
+<tr><td class="c">300</td><td class="c">100</td><td class="c">≈ 6 370</td></tr>
+<tr><td class="c">350</td><td class="c">100</td><td class="c">≈ 5 460</td></tr>
+<tr><td class="c">400</td><td class="c">100</td><td class="c">≈ 4 770</td></tr>
+</table>
+<table>
+<tr><th class="c">v<sub>s,max</sub> in m/s</th><th>Farbstreifen</th></tr>
+<tr><td class="c">50</td><td>1 × blau</td></tr>
+<tr><td class="c">63</td><td>1 × gelb</td></tr>
+<tr><td class="c">80</td><td>1 × rot</td></tr>
+<tr><td class="c">100</td><td>1 × grün</td></tr>
+<tr><td class="c">125</td><td>blau + gelb</td></tr>
+<tr><td class="c">140</td><td>blau + rot</td></tr>
+<tr><td class="c">160</td><td>blau + grün</td></tr>
+<tr><td class="c">180</td><td>gelb + rot</td></tr>
+<tr><td class="c">200</td><td>gelb + grün</td></tr>
+<tr><td class="c">225</td><td>rot + grün</td></tr>
+<tr><td class="c">250</td><td>2 × blau</td></tr>
+<tr><td class="c">280</td><td>2 × gelb</td></tr>
+<tr><td class="c">320</td><td>2 × rot</td></tr>
+</table>
+</div>
+<p class="small">Links: mit der Formel berechnet (80 m/s ist bei Scheiben für Winkelschleifer üblich, 100 m/s bei vielen Trennscheiben für Trennschleifer – im Einzelfall gilt die Aufschrift). Rechts: Farbkennzeichnung nach DGUV Information 209-002 (Basis EN 12413); die Farbstreifen sind nur eine zusätzliche, freiwillige Kennzeichnung ab 50 m/s – verbindlich ist die aufgedruckte Geschwindigkeit bzw. Drehzahl.</p>
+
+<h3>Kennzeichnung – weitere Angaben</h3>
+<table>
+<tr><th>Angabe</th><th>Hinweis</th></tr>
+<tr><td>Sicherheitsnorm</td><td>EN 12413 (gebundenes Schleifmittel), EN 13236 (Diamant/CBN), EN 13743 (Schleifmittel auf Unterlagen); ein CE-Zeichen ist auf Schleifwerkzeugen <b>nicht</b> zulässig</td></tr>
+<tr><td>Verfallsdatum</td><td>kunstharzgebundene Scheiben (mit/ohne Faserverstärkung) für Handmaschinen: Nutzung bis 3 Jahre nach Herstellung; Angabe meist auf dem Metallring in der Bohrung (Monat/Jahr)</td></tr>
+<tr><td>Verwendungseinschränkungen (Auswahl)</td><td>VE 1 nicht für Freihandschleifen · VE 3 nicht für Nassschleifen · VE 4 nur geschlossener Arbeitsbereich · VE 6 nicht für Seitenschleifen · VE 8 nur mit Stützteller · VE 10 nur Nasstrennschleifen</td></tr>
+<tr><td>Maßangabe</td><td>Außendurchmesser D × Breite T × Bohrung H; bei D ≤ 80 mm darf das Etikett der Verpackung beiliegen</td></tr>
+</table>
+<p class="small">nach DGUV Information 209-002 „Schleifen“.</p>
+
+<h3>Sicherheitsregeln beim Schleifen</h3>
+<div class="figs">
+<figure class="s">
+<svg viewBox="0 0 220 160" width="220" height="160" xmlns="http://www.w3.org/2000/svg" font-size="10" font-family="sans-serif">
+<circle cx="90" cy="80" r="50" fill="#ddd" stroke="#000"/>
+<circle cx="90" cy="80" r="6" fill="#fff" stroke="#000"/>
+<path d="M 147 64 A 58 58 0 1 0 147 96" fill="none" stroke="#000" stroke-width="4"/>
+<rect x="143" y="84" width="50" height="8" fill="#999" stroke="#000"/>
+<line x1="140" y1="70" x2="140" y2="60" stroke="#c00"/>
+<text x="150" y="40">Haube</text>
+<text x="150" y="52" fill="#c00">Spalt ≤ 5 mm</text>
+<text x="150" y="110">Auflage</text>
+<text x="150" y="122" fill="#c00">Spalt ≤ 3 mm</text>
+<text x="40" y="150">Schleifbock, Seitenansicht</text>
+</svg>
+<figcaption>Nachstellbare Haube und Werkstückauflage</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Thema</th><th>Regel</th></tr>
+<tr><td>Vor dem Aufspannen</td><td>Scheibe auf Beschädigung prüfen; Aufschrift (v<sub>s</sub>/Drehzahl, Maße, Verfallsdatum, VE) mit Maschine und Arbeitsaufgabe vergleichen; keramische Scheiben ggf. Klangprobe</td></tr>
+<tr><td>Spannflansche</td><td>beide Flansche gleich groß und auf der Anlageseite gleich geformt; Hinterdrehung bzw. Freistich, damit der Bohrungsrand frei bleibt; plane, saubere Anlageflächen; Scheibe muss leicht auf die Spindel passen (nicht aufzwingen)</td></tr>
+<tr><td>Flanschdurchmesser (Richtwert)</td><td>gerade Scheiben auf ortsfesten Maschinen: mindestens ca. ⅓ von D (bei Bohrung H ≤ 0,2·D); Ausnahmen und Sonderfälle siehe DGUV 209-002</td></tr>
+<tr><td>Zwischenlagen</td><td>bei keramisch gebundenen Scheiben vorgeschrieben (Pappe, Filz, Gummi, Kunststoff), mindestens so groß wie die Flanschanlagefläche; Etikettringe aus Pappe übernehmen oft diese Aufgabe; beim Nassschleifen Kunststoff statt Pappe; nicht nötig z. B. bei gekröpften Schrupp- und faserverstärkten Trennscheiben auf Handmaschinen</td></tr>
+<tr><td>Probelauf</td><td>nach jedem Aufspannen mit Betriebsdrehzahl (bei regelbarem Antrieb mit der höchsten zulässigen Drehzahl); Dauer mindestens <b>30 s</b> (Hand- und ortsfeste Maschinen), <b>5 min</b> bei magnesitgebundenen Scheiben über 1000 mm auf ortsfesten Maschinen; niemand im Streubereich, Schutzhaube in Schutzstellung; entfällt bei D ≤ 80 mm und bei vollständig geschlossenem Arbeitsraum</td></tr>
+<tr><td>Schutzhaube</td><td>muss Bruchstücke auffangen; nur mit Werkzeug zu öffnen oder verriegelt; Öffnungswinkel je Maschinenart begrenzt; an Tisch- und Ständerschleifmaschinen nachstellen: Spalt Scheibe–Haube ≤ <b>5 mm</b></td></tr>
+<tr><td>Werkstückauflage</td><td>allseitig nachstellbar; Spalt Scheibe–Auflage ≤ <b>3 mm</b> (sonst kann das Werkstück eingezogen werden); einteilige U-förmige Auflagen unzulässig</td></tr>
+<tr><td>Hohe Geschwindigkeit</td><td>bei v<sub>s</sub> &gt; 50 m/s an ortsfesten Maschinen zusätzlich geschlossener Arbeitsraum oder selbsttätige Auffangeinrichtung</td></tr>
+<tr><td>Abrichten</td><td>nach dem Aufspannen und regelmäßig; nur mit geeignetem Abrichtwerkzeug, kleine Zustellung, Schutzeinrichtung geschlossen</td></tr>
+<tr><td>Persönliche Schutzausrüstung</td><td>Schutzbrille bzw. Gesichtsschutz, Gehörschutz, ggf. Atemschutz; Handschuhe empfohlen, aber verboten, wenn Aufwickelgefahr besteht (z. B. Geradschleifer)</td></tr>
+</table>
+<p class="small">Zusammengefasst nach DGUV Information 209-002 „Schleifen“. Betriebsanweisung und Herstellerangaben haben Vorrang.</p>
+
+<h3>Thermisches Trennen und Wasserstrahlschneiden im Vergleich</h3>
+<table>
+<tr><th>Merkmal</th><th>Brennschneiden (autogen)</th><th>Plasmaschneiden</th><th>Laserschneiden</th><th>Wasserstrahlschneiden (mit Abrasiv)</th></tr>
+<tr><td>Prinzip</td><td>Werkstoff wird auf Zündtemperatur erwärmt und im Sauerstoffstrahl verbrannt; Schlacke wird ausgeblasen</td><td>elektrischer Lichtbogen schnürt ein Gas zu einem sehr heißen Plasmastrahl ein, der den Werkstoff schmilzt und ausbläst</td><td>gebündelter Laserstrahl schmilzt bzw. verdampft den Werkstoff; Schneidgas (O<sub>2</sub> oder N<sub>2</sub>) bläst aus</td><td>Wasser unter sehr hohem Druck mit Schleifmittel trägt den Werkstoff mechanisch ab (kein thermisches Verfahren)</td></tr>
+<tr><td>Werkstoffe</td><td>nur un- und niedriglegierter Stahl</td><td>alle elektrisch leitfähigen Metalle (Stahl, Edelstahl, Aluminium, Kupfer)</td><td>Stahl, Edelstahl, Aluminium; auch Nichtmetalle (Kunststoff, Holz)</td><td>nahezu alle Werkstoffe: Metalle, Stein, Glas, Keramik, Verbundwerkstoffe</td></tr>
+<tr><td>Dickenbereich (Richtwerte)</td><td class="c">ca. 3 bis 150 mm üblich, Sonderanlagen weit darüber</td><td class="c">ca. 0,5 bis 160 mm (anlagenabhängig)</td><td class="c">ca. 0,5 bis 25 mm Stahl, mit hoher Laserleistung mehr</td><td class="c">bis ca. 100 bis 200 mm, aber langsam</td></tr>
+<tr><td>Schnittfuge (Richtwerte)</td><td class="c">ca. 1 bis 3 mm und mehr</td><td class="c">ca. 1 bis 4 mm (dicken- und stromabhängig)</td><td class="c">ca. 0,1 bis 0,5 mm</td><td class="c">ca. 0,8 bis 1,5 mm</td></tr>
+<tr><td>Wärmeeinfluss</td><td>groß; Kante kann aufhärten, Verzug möglich</td><td>mittel bis gering</td><td>sehr gering, schmale Wärmeeinflusszone</td><td>keiner</td></tr>
+<tr><td>Typischer Einsatz</td><td>dicke Baustahlbleche, Baustelle, Schrott</td><td>mittlere Dicken, auch NE-Metalle, wirtschaftlich</td><td>Dünn- und Mittelblech, hohe Genauigkeit, feine Konturen</td><td>wärmeempfindliche und nichtmetallische Werkstoffe, dicke Teile ohne Gefügeänderung</td></tr>
+</table>
+<p class="small">Richtwerte nach Herstellerangaben und Fachveröffentlichungen (u. a. Trumpf, Hypertherm, Kjellberg); die Werte schwanken stark mit Anlage, Leistung und Werkstoff. Voraussetzung für Brennschneiden: Zündtemperatur unter der Schmelztemperatur und Oxide schmelzen leichter als der Grundwerkstoff – das erfüllen Edelstahl, Aluminium und Kupfer nicht.</p>

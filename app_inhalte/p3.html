@@ -1,0 +1,78 @@
+<h2 class="pb">Prozent, Dreisatz, Interpolation</h2>
+
+<h3>Prozentrechnung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Beispiel</th></tr>
+<tr><td>Prozentwert W</td><td><span class="f">W = G · p / 100</span></td><td>12 % von 250 kg = 30 kg</td></tr>
+<tr><td>Grundwert G</td><td><span class="f">G = 100 · W / p</span></td><td>30 kg sind 12 % → G = 250 kg</td></tr>
+<tr><td>Prozentsatz p</td><td><span class="f">p = 100 · W / G</span></td><td>30 von 250 → 12 %</td></tr>
+<tr><td>Vermehrter Grundwert</td><td><span class="f">G<sub>neu</sub> = G · (1 + p/100)</span></td><td>1250 € + 19 % = 1487,50 €</td></tr>
+<tr><td>Verminderter Grundwert</td><td><span class="f">G<sub>neu</sub> = G · (1 − p/100)</span></td><td>80 € − 15 % Rabatt = 68 €</td></tr>
+<tr><td>Rückrechnung auf 100 %</td><td><span class="f">G = G<sub>neu</sub> / (1 ± p/100)</span></td><td>1487,50 € brutto / 1,19 = 1250 € netto</td></tr>
+<tr><td>Änderung in Prozent</td><td><span class="f">p = (G<sub>neu</sub>/G − 1) · 100</span></td><td>von 80 auf 68 → −15 %</td></tr>
+<tr><td>Promille</td><td><span class="f">W = G · p / 1000</span></td><td>1 ‰ = 0,1 %</td></tr>
+</table>
+<p class="small"><b>Prozent und Prozentpunkte:</b> Steigt der Ausschuss von 2 % auf 3 %, ist das eine Zunahme um 1 Prozentpunkt, aber um 50 Prozent. <b>Kein Addieren von Prozenten nacheinander:</b> +10 % und danach −10 % ergibt 1,1 · 0,9 = 0,99, also −1 %. Für Zinseszins siehe Rechner „Barwert“.</p>
+
+<h3>Dreisatz und Verhältnisgleichung</h3>
+<table>
+<tr><th>Art</th><th>Kennzeichen</th><th>Formel</th><th>Beispiel</th></tr>
+<tr><td>proportional (gerades Verhältnis)</td><td>je mehr, desto mehr: y/x = konstant</td><td><span class="f">y<sub>2</sub> = y<sub>1</sub> · x<sub>2</sub> / x<sub>1</sub></span></td><td>5 Teile kosten 12,50 € → 8 Teile kosten 20 €</td></tr>
+<tr><td>umgekehrt proportional</td><td>je mehr, desto weniger: x · y = konstant</td><td><span class="f">y<sub>2</sub> = y<sub>1</sub> · x<sub>1</sub> / x<sub>2</sub></span></td><td>4 Maschinen brauchen 15 h → 6 Maschinen 10 h</td></tr>
+<tr><td>zusammengesetzt</td><td>mehrere Einflussgrößen nacheinander</td><td>jeden Schritt einzeln als gerades oder umgekehrtes Verhältnis</td><td>3 Personen, 8 h/Tag, 10 Tage → 4 Personen, 6 h/Tag: 10 · 3/4 · 8/6 = 10 Tage</td></tr>
+</table>
+<p>Verhältnisgleichung: <span class="f">a : b = c : d &nbsp;⇔&nbsp; a · d = b · c</span> (Produkt der Außenglieder = Produkt der Innenglieder). Anwendungen: Maßstab, Übersetzungen (i = d<sub>2</sub>/d<sub>1</sub> = n<sub>1</sub>/n<sub>2</sub>), Hebelgesetz, Kegelverjüngung.</p>
+
+<h3>Lineare Interpolation</h3>
+<div class="figs">
+<figure class="t">
+<svg viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<line x1="30" y1="130" x2="210" y2="130" stroke="#000"/>
+<line x1="30" y1="130" x2="30" y2="10" stroke="#000"/>
+<line x1="60" y1="100" x2="180" y2="30" stroke="#1240e0" stroke-width="2"/>
+<circle cx="60" cy="100" r="3"/>
+<circle cx="180" cy="30" r="3"/>
+<circle cx="120" cy="65" r="4" fill="#c00"/>
+<line x1="120" y1="130" x2="120" y2="65" stroke="#c00" stroke-dasharray="3,2"/>
+<line x1="30" y1="65" x2="120" y2="65" stroke="#c00" stroke-dasharray="3,2"/>
+<text x="55" y="145">x₁</text><text x="116" y="145">x</text><text x="175" y="145">x₂</text>
+<text x="8" y="104">y₁</text><text x="10" y="69">y</text><text x="8" y="34">y₂</text>
+</svg>
+<figcaption>Zwischenwert y auf der Geraden zwischen zwei Tabellenpunkten</figcaption>
+</figure>
+</div>
+<p><span class="f">y = y<sub>1</sub> + (x − x<sub>1</sub>) · (y<sub>2</sub> − y<sub>1</sub>) / (x<sub>2</sub> − x<sub>1</sub>)</span></p>
+<p class="small">Gilt, wenn sich die Tabellengröße zwischen den Stützstellen annähernd linear ändert (enge Tabellenschritte). Außerhalb der Tabelle (Extrapolation) nur mit Vorsicht. Bei Tabellen mit zwei Eingangsgrößen zweimal nacheinander interpolieren (erst in der Zeile, dann in der Spalte).</p>
+<p><b>Beispiel</b> (Kapitel „Wälzlager“, Axialfaktor Y): f<sub>0</sub> · F<sub>a</sub>/C<sub>0</sub> = 1,205 liegt zwischen 1,03 (Y = 1,55) und 1,38 (Y = 1,45):
+<span class="f">Y = 1,55 + (1,205 − 1,03) · (1,45 − 1,55)/(1,38 − 1,03) = 1,50</span>.</p>
+
+<h3>Lineare Skalierung von Messsignalen</h3>
+<p>Ein Messumformer bildet den Messbereich y<sub>min</sub> … y<sub>max</sub> linear auf 4 … 20 mA ab (Sonderfall der Interpolation):</p>
+<p><span class="f">y = y<sub>min</sub> + (I − 4 mA) / 16 mA · (y<sub>max</sub> − y<sub>min</sub>)</span></p>
+<p class="small">Beispiel: Temperaturbereich −50 … 150 °C, gemessen 12 mA → y = −50 + 8/16 · 200 = 50 °C. Ein Strom unter ca. 4 mA zeigt Drahtbruch an („Live Zero“). Bei 0 – 10 V gilt entsprechend y = y<sub>min</sub> + U/10 V · (y<sub>max</sub> − y<sub>min</sub>).</p>
+
+<h3>Mischungsrechnung</h3>
+<p><span class="f">c = (m<sub>1</sub> · c<sub>1</sub> + m<sub>2</sub> · c<sub>2</sub>) / (m<sub>1</sub> + m<sub>2</sub>)</span> &nbsp; (gewichteter Mittelwert; c = Gehalt in %, m = Menge)</p>
+<p class="small">Beispiel: 30 kg mit 60 % und 20 kg mit 20 % ergeben (1800 + 400)/50 = 44 %. Mischungskreuz: Mengenverhältnis m<sub>1</sub> : m<sub>2</sub> = (c − c<sub>2</sub>) : (c<sub>1</sub> − c). Für Kühlschmierstoff-Konzentrate gibt es den eigenen Rechner „Nachmischen Kühlschmierstoff“.</p>
+
+<h3>Steigung und Gefälle</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Steigung in Prozent</td><td><span class="f">p = 100 · Δh / Δl = 100 · tan α</span></td><td>Δl waagerecht gemessen</td></tr>
+<tr><td>Neigungswinkel</td><td><span class="f">α = arctan(p / 100)</span></td><td>100 % entsprechen 45°</td></tr>
+<tr><td>Verhältnisangabe</td><td>1 : n entspricht p = 100/n %</td><td>Kegel 1 : 50 meint dagegen Durchmesseränderung je Länge</td></tr>
+</table>
+<p class="small">Beispiel: 5° Neigung → p = 100 · tan 5° ≈ 8,75 %; 2 % Gefälle → α ≈ 1,15°.</p>
+
+<h3>Diagrammarten</h3>
+<table>
+<tr><th>Diagramm</th><th>geeignet für</th><th>Beispiel aus der Metalltechnik</th></tr>
+<tr><td>Liniendiagramm (x-y)</td><td>Abhängigkeit zweier Größen, Verläufe über der Zeit</td><td>Spannungs-Dehnungs-Diagramm, Kennlinien, Temperaturverlauf</td></tr>
+<tr><td>Säulen- / Balkendiagramm</td><td>Vergleich von Mengen oder Kategorien</td><td>Stückzahlen je Monat, Kosten je Kostenstelle</td></tr>
+<tr><td>Kreis- (Torten-)diagramm</td><td>Anteile an einem Ganzen (100 %)</td><td>Kostenstruktur, Fehleranteile</td></tr>
+<tr><td>Punkt- (Streu-)diagramm</td><td>Zusammenhang zweier Messgrößen</td><td>Korrelation Härte – Festigkeit</td></tr>
+<tr><td>Histogramm</td><td>Häufigkeitsverteilung von Messwerten in Klassen</td><td>Maßstreuung einer Serie (Kapitel SPC)</td></tr>
+<tr><td>Pareto-Diagramm</td><td>nach Häufigkeit sortierte Säulen mit Summenlinie</td><td>wichtigste Fehlerursachen</td></tr>
+<tr><td>Logarithmische Achsen</td><td>Größen über mehrere Zehnerpotenzen</td><td>Wöhlerkurve, Standzeitgerade (Taylor)</td></tr>
+</table>
+<p class="small">Achsen immer mit Größe und Einheit beschriften, z. B. „F in kN“; Nullpunkt kennzeichnen, wenn die Achse nicht bei null beginnt.</p>

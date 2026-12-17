@@ -1,0 +1,161 @@
+<h2 class="pb">Finanzmathematik, Kostenrechnung und Kennzahlen (Vertiefung)</h2>
+<p>Dieses Kapitel ergänzt die Wirtschaftskapitel um Rechenwege, die in Prüfungen für Technische Fachwirte und Industriemeister häufig vorkommen: Zinseszins- und Rentenrechnung, Kredite und Tilgungspläne, Leasing, Näherung des internen Zinsfußes, Sonderformen der Kostenrechnung, Kennzahlen zu Umlaufvermögen und Ergebnis sowie einfache Prognoseverfahren. Barwert, Kapitalwert und Annuität stehen im Kapitel „Kalkulation und Investitionsrechnung“, Bilanzkennzahlen im Kapitel „Finanzierung und Bilanzkennzahlen“, die flexible Plankostenrechnung im Kapitel „Kostenrechnung Vollkosten“.</p>
+<p class="small">Zinssätze in den Formeln als Dezimalzahl (i = p / 100), sofern nicht „p in %“ dasteht. q = 1 + i ist der Zinsfaktor. Kaufmännische Zinsrechnung mit 360 Tagen. Alle Beispielzahlen frei gewählt und nachgerechnet.</p>
+
+<h3>Zinseszins und Rentenrechnung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Bedeutung</th></tr>
+<tr><td>Aufzinsen (Endwert)</td><td><span class="f">K<sub>n</sub> = K<sub>0</sub> · q<sup>n</sup></span></td><td>Wert eines heutigen Betrags nach n Jahren; Umkehrung = Barwert (Abzinsen)</td></tr>
+<tr><td>Rentenendwert, nachschüssig</td><td><span class="f">R<sub>n</sub> = r · (q<sup>n</sup> − 1) / i</span></td><td>Summe gleicher Zahlungen r am Ende jedes Jahres samt Zinseszins, z. B. Sparplan, Rücklage für eine Ersatzinvestition</td></tr>
+<tr><td>Rentenendwert, vorschüssig</td><td><span class="f">R<sub>n</sub> = r · q · (q<sup>n</sup> − 1) / i</span></td><td>Zahlung jeweils am Jahresanfang: jede Rate wird ein Jahr länger verzinst</td></tr>
+<tr><td>Rentenbarwert</td><td><span class="f">R<sub>0</sub> = r · RBF</span></td><td>heutiger Wert gleicher Zahlungen; RBF siehe Kapitel „Kalkulation und Investitionsrechnung“ (Rechner Annuität bzw. Kapitalwert)</td></tr>
+<tr><td>Ewige Rente</td><td><span class="f">R<sub>0</sub> = r / i</span></td><td>Grenzfall unbegrenzter Laufzeit; Näherung für den Ertragswert eines dauerhaft gleichen Überschusses</td></tr>
+<tr><td>Effektiver Jahreszins bei unterjähriger Verzinsung</td><td><span class="f">i<sub>eff</sub> = (1 + i<sub>nom</sub> / m)<sup>m</sup> − 1</span></td><td>m Zinsperioden je Jahr (12 monatlich, 4 vierteljährlich); Zinsen auf Zinsen innerhalb des Jahres</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Zins</th><th class="c">n</th><th class="c">Aufzinsungs­faktor q<sup>n</sup></th><th class="c">Abzinsungs­faktor q<sup>−n</sup></th><th class="c">Rentenend­wertfaktor</th></tr>
+<tr><td>4 %</td><td class="c">5</td><td class="c">1,2167</td><td class="c">0,8219</td><td class="c">5,4163</td></tr>
+<tr><td>4 %</td><td class="c">10</td><td class="c">1,4802</td><td class="c">0,6756</td><td class="c">12,0061</td></tr>
+<tr><td>6 %</td><td class="c">5</td><td class="c">1,3382</td><td class="c">0,7473</td><td class="c">5,6371</td></tr>
+<tr><td>6 %</td><td class="c">10</td><td class="c">1,7908</td><td class="c">0,5584</td><td class="c">13,1808</td></tr>
+<tr><td>8 %</td><td class="c">5</td><td class="c">1,4693</td><td class="c">0,6806</td><td class="c">5,8666</td></tr>
+<tr><td>8 %</td><td class="c">10</td><td class="c">2,1589</td><td class="c">0,4632</td><td class="c">14,4866</td></tr>
+</table>
+<table>
+<tr><th>Zins</th><th class="c">n</th><th class="c">Rentenbar­wertfaktor RBF</th><th class="c">Annuitäten­faktor ANF = 1 / RBF</th></tr>
+<tr><td>4 %</td><td class="c">5</td><td class="c">4,4518</td><td class="c">0,2246</td></tr>
+<tr><td>4 %</td><td class="c">10</td><td class="c">8,1109</td><td class="c">0,1233</td></tr>
+<tr><td>6 %</td><td class="c">5</td><td class="c">4,2124</td><td class="c">0,2374</td></tr>
+<tr><td>6 %</td><td class="c">10</td><td class="c">7,3601</td><td class="c">0,1359</td></tr>
+<tr><td>8 %</td><td class="c">5</td><td class="c">3,9927</td><td class="c">0,2505</td></tr>
+<tr><td>8 %</td><td class="c">10</td><td class="c">6,7101</td><td class="c">0,1490</td></tr>
+</table>
+</div>
+<p class="small">Faktoren selbst berechnet (auf 4 Stellen gerundet). Mit der Tabelle lassen sich Aufgaben ohne Taschenrechner-Potenzen lösen: Endwert = Betrag · Aufzinsungsfaktor, Rentenendwert = Rate · Rentenendwertfaktor.</p>
+<p><b>Beispiele:</b> Ein Betrieb legt für eine Ersatzinvestition 10 Jahre lang am Jahresende 2 400 € zu 3 % zurück: R<sub>n</sub> = 2 400 · (1,03<sup>10</sup> − 1) / 0,03 ≈ 27 513 €; bei Zahlung jeweils am Jahresanfang ≈ 28 339 €. – Ein dauerhafter Überschuss von 24 000 €/Jahr ist bei 6 % Kalkulationszins als ewige Rente 24 000 / 0,06 = 400 000 € wert. – 6 % nominal bei monatlicher Zinsgutschrift entsprechen (1 + 0,005)<sup>12</sup> − 1 ≈ 6,17 % effektiv.</p>
+
+<h3>Kredite: Effektivzins und Tilgung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Effektivzins mit Disagio (Näherung, endfälliges Darlehen)</td><td><span class="f">p<sub>eff</sub> ≈ (p + d / n) / (100 − d) · 100</span></td><td>p Nominalzins in %, d Disagio in % (Auszahlung 100 − d), n Laufzeit bzw. Zinsbindung in Jahren; das Disagio wird gleichmäßig auf die Jahre verteilt</td></tr>
+<tr><td>Effektivzins Ratenkredit (Uniform-Näherung)</td><td><span class="f">p<sub>eff</sub> ≈ K<sub>K</sub> / K · 24 / (m + 1) · 100</span></td><td>K<sub>K</sub> Kreditkosten (Zinsen, Gebühren, Disagio), K ausgezahlter Betrag, m Laufzeit in Monaten bei gleichen Monatsraten</td></tr>
+<tr><td>Annuität aus Anfangstilgung</td><td><span class="f">A = K<sub>0</sub> · (p + t) / 100</span></td><td>t anfänglicher Tilgungssatz in % (z. B. 2 %); typische Angabe bei Bau- und Investitionsdarlehen</td></tr>
+<tr><td>Laufzeit bis zur vollständigen Tilgung</td><td><span class="f">n = ln(1 + p / t) / ln(1 + p / 100)</span></td><td>folgt aus Zins- und Anfangstilgungssatz, unabhängig von der Darlehenshöhe</td></tr>
+<tr><td>Restschuld Annuitätendarlehen nach k Jahren</td><td><span class="f">R<sub>k</sub> = K<sub>0</sub> · q<sup>k</sup> − A · (q<sup>k</sup> − 1) / i</span></td><td>wichtig für das Ende der Zinsbindung (Anschlussfinanzierung)</td></tr>
+<tr><td>Tilgungsanteil Annuitätendarlehen im Jahr k</td><td><span class="f">T<sub>k</sub> = (A − K<sub>0</sub> · i) · q<sup>k − 1</sup></span></td><td>die Tilgung wächst jedes Jahr mit dem Zinsfaktor, weil der Zinsanteil sinkt</td></tr>
+<tr><td>Restschuld Ratentilgung nach k Jahren</td><td><span class="f">R<sub>k</sub> = K<sub>0</sub> · (1 − k / n)</span></td><td>gleich hohe Tilgung K<sub>0</sub> / n; die Gesamtrate sinkt jährlich</td></tr>
+<tr><td>Zinsen Ratentilgung im Jahr k</td><td><span class="f">Z<sub>k</sub> = K<sub>0</sub> · (1 − (k − 1) / n) · i</span></td><td>Zinsen auf die Restschuld zu Jahresbeginn</td></tr>
+<tr><td>Zinsen Ratentilgung gesamt</td><td><span class="f">Z<sub>ges</sub> = K<sub>0</sub> · i · (n + 1) / 2</span></td><td>im Mittel ist gut die Hälfte des Darlehens gebunden</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="5">Annuitätendarlehen 200 000 €, 4 %, 2 % Anfangstilgung (A = 12 000 €)</th></tr>
+<tr><th class="c">Jahr</th><th class="c">Schuld Anfang</th><th class="c">Zinsen</th><th class="c">Tilgung</th><th class="c">Schuld Ende</th></tr>
+<tr><td class="c">1</td><td class="c">200 000,00</td><td class="c">8 000,00</td><td class="c">4 000,00</td><td class="c">196 000,00</td></tr>
+<tr><td class="c">2</td><td class="c">196 000,00</td><td class="c">7 840,00</td><td class="c">4 160,00</td><td class="c">191 840,00</td></tr>
+<tr><td class="c">3</td><td class="c">191 840,00</td><td class="c">7 673,60</td><td class="c">4 326,40</td><td class="c">187 513,60</td></tr>
+<tr><td class="c">10</td><td class="c">–</td><td class="c">6 306,75</td><td class="c">5 693,25</td><td class="c">151 975,57</td></tr>
+</table>
+<table>
+<tr><th colspan="5">Ratendarlehen 120 000 €, 5 %, 8 Jahre (Tilgung 15 000 €/Jahr)</th></tr>
+<tr><th class="c">Jahr</th><th class="c">Schuld Anfang</th><th class="c">Zinsen</th><th class="c">Rate</th><th class="c">Schuld Ende</th></tr>
+<tr><td class="c">1</td><td class="c">120 000</td><td class="c">6 000</td><td class="c">21 000</td><td class="c">105 000</td></tr>
+<tr><td class="c">2</td><td class="c">105 000</td><td class="c">5 250</td><td class="c">20 250</td><td class="c">90 000</td></tr>
+<tr><td class="c">3</td><td class="c">90 000</td><td class="c">4 500</td><td class="c">19 500</td><td class="c">75 000</td></tr>
+<tr><td class="c">8</td><td class="c">15 000</td><td class="c">750</td><td class="c">15 750</td><td class="c">0</td></tr>
+</table>
+</div>
+<p class="small">Tilgungspläne selbst berechnet. Das Annuitätendarlehen ist nach rund 28 Jahren getilgt (n = ln 3 / ln 1,04 ≈ 28,0); Gesamtzinsen des Ratendarlehens 120 000 · 0,05 · 9 / 2 = 27 000 €.</p>
+<p><b>Disagio:</b> 100 000 € zu 5 % nominal, Auszahlung 96 %, endfällig nach 5 Jahren: p<sub>eff</sub> ≈ (5 + 4 / 5) / 96 · 100 ≈ 6,04 %; die genaue Rechnung über den internen Zinsfuß der Zahlungsreihe ergibt ≈ 5,95 %. <b>Ratenkredit:</b> 10 000 € auf 36 Monate mit 800 € Kosten: p<sub>eff</sub> ≈ 800 / 10 000 · 24 / 37 · 100 ≈ 5,19 % (genau ≈ 5,18 %). Beide Formeln sind Näherungen für Übungs- und Vergleichszwecke; maßgeblich ist der nach Preisangabenverordnung angegebene effektive Jahreszins des Kreditgebers.</p>
+
+<h3>Leasing und Lieferantenkredit</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Leasingfaktor</td><td><span class="f">LF = (R<sub>L</sub> + S / n) / P · 100</span></td><td>R<sub>L</sub> Monatsrate, S Sonderzahlung, n Laufzeit in Monaten, P Anschaffungs- bzw. Listenpreis; Vergleichszahl für Angebote: je kleiner, desto günstiger</td></tr>
+<tr><td>Gesamtaufwand Leasing</td><td><span class="f">K<sub>L</sub> = S + n · R<sub>L</sub> + K<sub>RW</sub></span></td><td>K<sub>RW</sub> Restkaufpreis bzw. Andienungsbetrag, falls das Objekt übernommen wird (sonst 0); Vergleich mit Kreditkauf (Kaufpreis + Kreditzinsen) über den gleichen Zeitraum</td></tr>
+<tr><td>Finanzierungsgewinn durch Skontoabzug</td><td><span class="f">G = B · s − B · (1 − s) · p<sub>K</sub> · (t<sub>Z</sub> − t<sub>S</sub>) / 360</span></td><td>B Rechnungsbetrag, s Skontosatz und p<sub>K</sub> Kreditzinssatz als Dezimalzahl, t<sub>Z</sub> Zahlungsziel, t<sub>S</sub> Skontofrist; Kredit nur für die Tage zwischen Skontofrist und Zahlungsziel</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Merkmal</th><th>Leasing</th><th>Kreditkauf</th></tr>
+<tr><td>Eigentum</td><td>bleibt beim Leasinggeber</td><td>geht auf den Käufer über</td></tr>
+<tr><td>Bilanz (HGB, bei üblichen Verträgen)</td><td>nicht beim Leasingnehmer, Raten sind Aufwand</td><td>Anlage aktiviert, Abschreibung und Zinsaufwand</td></tr>
+<tr><td>Liquidität</td><td>schont Eigenmittel, gleichmäßige Raten</td><td>Kreditrahmen wird belastet, ggf. Eigenanteil</td></tr>
+<tr><td>Kosten</td><td>meist höher (Marge, Risiko, Service des Leasinggebers)</td><td>Zinsen meist günstiger</td></tr>
+</table>
+<table>
+<tr><th>Beispiele</th></tr>
+<tr><td>Maschine 60 000 €, Rate 690 €/Monat, Sonderzahlung 6 000 €, 36 Monate: LF = (690 + 6 000 / 36) / 60 000 · 100 ≈ 1,43; Gesamtaufwand ohne Übernahme 6 000 + 36 · 690 = 30 840 €.</td></tr>
+<tr><td>Rechnung 50 000 €, 2 % Skonto bei Zahlung in 10 Tagen, Ziel 30 Tage, Kontokorrent 11 %: G = 1 000 − 49 000 · 0,11 · 20 / 360 ≈ 700,56 € – Skonto ziehen lohnt.</td></tr>
+</table>
+</div>
+<p class="small">Leasingfaktor nach Definition von Verbraucher- und Leasingportalen (Rate in Prozent des Preises; Sonderzahlung auf die Laufzeit verteilt). Die Bilanzierung beim Leasingnehmer hängt von den Vertragsbedingungen (Leasingerlasse) ab; nach IFRS 16 werden Leasingverhältnisse grundsätzlich beim Leasingnehmer bilanziert.</p>
+
+<h3>Dynamische Investitionsrechnung ergänzt</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Interner Zinsfuß (lineare Interpolation)</td><td><span class="f">r ≈ i<sub>1</sub> − C<sub>1</sub> · (i<sub>2</sub> − i<sub>1</sub>) / (C<sub>2</sub> − C<sub>1</sub>)</span></td><td>C<sub>1</sub> &gt; 0 Kapitalwert beim Versuchszins i<sub>1</sub>, C<sub>2</sub> &lt; 0 beim Versuchszins i<sub>2</sub>; je enger i<sub>1</sub> und i<sub>2</sub>, desto genauer</td></tr>
+<tr><td>Dynamische Amortisationsdauer (gleiche Rückflüsse)</td><td><span class="f">n = −ln(1 − I · i / R) / ln(1 + i)</span></td><td>Zeit, bis die abgezinsten Rückflüsse R die Investition I decken; nur lösbar, wenn R &gt; I · i. Im Rechner „Annuität“ mit A<sub>n</sub> = R und K<sub>0</sub> = I nach n auflösen.</td></tr>
+</table>
+<p><b>Beispiel:</b> I = 100 000 €, Rückfluss 25 000 €/Jahr, 5 Jahre. Kapitalwert bei 6 %: +5 309 €, bei 8 %: −182 € → r ≈ 6 − 5 309 · 2 / (−182 − 5 309) ≈ 7,93 % (genau 7,93 %). Die dynamische Amortisationsdauer bei 6 % beträgt −ln(1 − 0,24) / ln 1,06 ≈ 4,7 Jahre (statisch 4 Jahre).</p>
+
+<h3>Kostenrechnung: Sonderverfahren</h3>
+<table>
+<tr><th>Verfahren</th><th>Formel</th><th>Anwendung</th></tr>
+<tr><td>Kuppelkalkulation (Restwertmethode)</td><td><span class="f">k<sub>H</sub> = (K − E<sub>N</sub> + K<sub>W</sub>) / x<sub>H</sub></span></td><td>ein Hauptprodukt, dazu Nebenprodukte (z. B. Späne, Schlacke, Abwärme); deren Erlöse E<sub>N</sub> abzüglich Weiterverarbeitungskosten K<sub>W</sub> mindern die Kosten des Hauptprodukts</td></tr>
+<tr><td>Verrechnete Plankosten</td><td><span class="f">K<sub>verr</sub> = K<sub>plan</sub> · B<sub>ist</sub> / B<sub>plan</sub></span></td><td>Plankostenverrechnungssatz mal Istbeschäftigung; Grundlage der Beschäftigungsabweichung</td></tr>
+<tr><td>Verbrauchsabweichung</td><td><span class="f">VA = K<sub>ist</sub> − K<sub>soll</sub></span></td><td>positiv: Kostenstelle hat mehr verbraucht als bei Istbeschäftigung erlaubt</td></tr>
+<tr><td>Prozesskostensatz (leistungsmengeninduziert)</td><td><span class="f">PKS<sub>lmi</sub> = K<sub>lmi</sub> / M</span></td><td>Kosten eines Prozesses (z. B. „Bestellung abwickeln“) je Prozessdurchführung M (Kostentreiber)</td></tr>
+<tr><td>Gesamtprozesskostensatz mit Umlage</td><td><span class="f">PKS<sub>ges</sub> = PKS<sub>lmi</sub> · (1 + K<sub>lmn</sub> / K<sub>lmi</sub>)</span></td><td>leistungsmengenneutrale Kosten (Leitung der Kostenstelle) im Verhältnis der lmi-Kosten aufschlagen</td></tr>
+<tr><td>Zielkosten (Target Costing, Market into Company)</td><td><span class="f">Z<sub>K</sub> = P<sub>Z</sub> · (1 − g / 100)</span></td><td>vom erzielbaren Marktpreis P<sub>Z</sub> die geplante Umsatzrendite g abziehen = vom Markt erlaubte Kosten</td></tr>
+<tr><td>Zielkostenindex einer Komponente</td><td><span class="f">ZI = N / K<sub>A</sub></span></td><td>N Nutzenanteil (Teilgewicht aus Kundensicht) in %, K<sub>A</sub> Kostenanteil in %; ZI &lt; 1: Komponente zu teuer, ZI &gt; 1: eher zu einfach oder Spielraum für Verbesserung; Ziel ZI ≈ 1</td></tr>
+<tr><td>Kalkulatorischer Wagniszuschlag</td><td><span class="f">w = W<sub>Ø</sub> / B · 100 %</span></td><td>W<sub>Ø</sub> durchschnittliche Wagnisverluste mehrerer Jahre (Ausschuss, Gewährleistung, Forderungsausfall), B Bezugsgröße (z. B. Herstellkosten, Umsatz)</td></tr>
+</table>
+<p><b>Beispiele:</b> Gießerei: Kosten 480 000 €, Erlös aus Nebenprodukten 60 000 €, deren Aufbereitung 12 000 €, 20 000 Gussteile → k<sub>H</sub> = 432 000 / 20 000 = 21,60 €/Stück. – Einkauf: Prozess „Bestellung abwickeln“ 180 000 € bei 1 200 Bestellungen → 150 €/Bestellung; Leitung 27 000 € als Umlage → 172,50 €/Bestellung. – Zielpreis 250 €, Zielrendite 12 % → Zielkosten 220 €. Ein Bauteil mit 30 % Nutzenanteil und 40 % Kostenanteil hat ZI = 0,75 → Kosten senken. – Gewährleistungsverluste der letzten drei Jahre 24 000, 30 000 und 27 000 €, Herstellkosten 4,5 Mio. € → Wagniszuschlag 27 000 / 4 500 000 = 0,6 %.</p>
+<p class="small">Kalkulatorische Kosten im Überblick: Der kalkulatorische Unternehmerlohn (nur bei Einzelunternehmen und Personengesellschaften) wird mit dem Gehalt angesetzt, das eine angestellte Führungskraft für die gleiche Tätigkeit bekäme. Kalkulatorische Wagnisse ersetzen die zufällig anfallenden tatsächlichen Verluste durch einen gleichmäßigen Durchschnitt; das allgemeine Unternehmerrisiko ist durch den Gewinn abgegolten. Plan- und Sollkosten, Beschäftigungsabweichung siehe Kapitel „Kostenrechnung Vollkosten“.</p>
+
+<h3>Kennzahlen zu Umlaufvermögen, Ergebnis und Wirtschaftlichkeit</h3>
+<table>
+<tr><th>Kennzahl</th><th>Formel</th><th>Deutung</th></tr>
+<tr><td>Working Capital</td><td><span class="f">WC = UV − FK<sub>kurz</sub></span></td><td>positiv: Teil des Umlaufvermögens ist langfristig finanziert; zu hoch: Kapital in Vorräten und Forderungen gebunden</td></tr>
+<tr><td>Debitorenlaufzeit (Kundenziel, DSO)</td><td><span class="f">DSO = F / U · 360</span></td><td>durchschnittliche Tage bis zum Zahlungseingang; F Forderungen aus Lieferungen und Leistungen, U Umsatz auf gleicher Basis (Forderungen enthalten Umsatzsteuer → Bruttoumsatz)</td></tr>
+<tr><td>Kreditorenlaufzeit (Lieferantenziel, DPO)</td><td><span class="f">DPO = V / M · 360</span></td><td>V Verbindlichkeiten aus Lieferungen und Leistungen, M Materialaufwand bzw. Wareneinkauf (gleiche Basis)</td></tr>
+<tr><td>Geldumschlagsdauer (Cash Conversion Cycle)</td><td><span class="f">CCC = DIO + DSO − DPO</span></td><td>DIO Lagerdauer in Tagen; Tage, die das Unternehmen vom Bezahlen des Materials bis zum Geldeingang vorfinanziert</td></tr>
+<tr><td>EBIT (Ergebnis vor Zinsen und Steuern)</td><td><span class="f">EBIT = JÜ + St + Z<sub>A</sub> − Z<sub>E</sub></span></td><td>JÜ Jahresüberschuss, St Ertragsteuern, Z<sub>A</sub> Zinsaufwand, Z<sub>E</sub> Zinserträge; vereinfachte Herleitung ohne Sondereinflüsse</td></tr>
+<tr><td>EBIT-Marge</td><td><span class="f">m<sub>EBIT</sub> = EBIT / U · 100 %</span></td><td>operative Umsatzrendite, unabhängig von Finanzierung und Steuern</td></tr>
+<tr><td>EBITDA-Marge</td><td><span class="f">m<sub>EBITDA</sub> = (EBIT + AfA) / U · 100 %</span></td><td>zusätzlich ohne Abschreibungen; Näherung für die operative Finanzkraft</td></tr>
+<tr><td>Anlagenintensität</td><td><span class="f">AI = AV / GV · 100 %</span></td><td>Anteil des Anlagevermögens am Gesamtvermögen; hoch = hohe Fixkosten, geringe Anpassungsfähigkeit</td></tr>
+<tr><td>Wirtschaftlichkeit</td><td><span class="f">W = Leistung / Kosten</span></td><td>W &gt; 1: Leistungen übersteigen die Kosten (auch Ertrag / Aufwand); nicht verwechseln mit Produktivität (Mengenverhältnis) und Rentabilität (Gewinn zu Kapital)</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Beispiel (Zahlen wie im Kapitel „Finanzierung und Bilanzkennzahlen“)</th><th class="c">Ergebnis</th></tr>
+<tr><td>WC = (250 + 180 + 70) − 300 T€</td><td class="c">200 T€</td></tr>
+<tr><td>DSO = 180 / (2 000 · 1,19) · 360</td><td class="c">≈ 27,2 d</td></tr>
+<tr><td>DPO = 120 / 900 · 360 (V 120 T€, Material 900 T€)</td><td class="c">48 d</td></tr>
+<tr><td>DIO = 250 / 900 · 360</td><td class="c">100 d</td></tr>
+<tr><td>CCC = 100 + 27,2 − 48</td><td class="c">≈ 79 d</td></tr>
+</table>
+<table>
+<tr><th>Beispiel Ergebnis</th><th class="c">Ergebnis</th></tr>
+<tr><td>EBIT = 77 + 40 + 33 − 0 T€</td><td class="c">150 T€</td></tr>
+<tr><td>EBIT-Marge 150 / 2 000</td><td class="c">7,5 %</td></tr>
+<tr><td>EBITDA-Marge (150 + 90) / 2 000</td><td class="c">12,0 %</td></tr>
+<tr><td>Anlagenintensität 600 / 1 100</td><td class="c">≈ 54,5 %</td></tr>
+</table>
+</div>
+<p class="small">Kennzahldefinitionen nach allgemeiner Bilanzanalyse; Ertragsteuern (40 T€), Verbindlichkeiten aus Lieferungen (120 T€) und Materialaufwand (900 T€) für das Beispiel ergänzt. Manche Unternehmen rechnen mit 365 Tagen; innerhalb eines Vergleichs immer dieselbe Basis verwenden.</p>
+
+<h3>Statistik für Planung und Prognose</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Anwendung</th></tr>
+<tr><td>Gewogenes arithmetisches Mittel</td><td><span class="f">x̄ = (x<sub>1</sub> · g<sub>1</sub> + x<sub>2</sub> · g<sub>2</sub> + x<sub>3</sub> · g<sub>3</sub>) / (g<sub>1</sub> + g<sub>2</sub> + g<sub>3</sub>)</span></td><td>Durchschnittspreis verschiedener Lieferungen, mittlerer Lohnsatz, Durchschnittszins mehrerer Kredite</td></tr>
+<tr><td>Messzahl (einfacher Index)</td><td><span class="f">I = x<sub>t</sub> / x<sub>0</sub> · 100</span></td><td>Entwicklung einer Größe gegenüber dem Basisjahr (Basis = 100)</td></tr>
+<tr><td>Umbasierung</td><td><span class="f">I<sub>neu</sub> = I<sub>t</sub> / I<sub>B</sub> · 100</span></td><td>Indexreihe auf ein neues Basisjahr B beziehen (Indexwert dieses Jahres = 100)</td></tr>
+<tr><td>Preisindex nach Laspeyres (zwei Güter)</td><td><span class="f">P<sub>L</sub> = (p<sub>1t</sub> · q<sub>10</sub> + p<sub>2t</sub> · q<sub>20</sub>) / (p<sub>10</sub> · q<sub>10</sub> + p<sub>20</sub> · q<sub>20</sub>) · 100</span></td><td>Preise heute und früher mit den Mengen der Basiszeit gewichtet (fester Warenkorb, wie beim Verbraucherpreisindex); Paasche gewichtet mit den Mengen der Berichtszeit</td></tr>
+<tr><td>Gleitender Durchschnitt (3 Perioden)</td><td><span class="f">V = (x<sub>1</sub> + x<sub>2</sub> + x<sub>3</sub>) / 3</span></td><td>Prognose für die nächste Periode aus den letzten drei Werten; glättet Zufallsschwankungen, reagiert verzögert auf Trends</td></tr>
+<tr><td>Exponentielle Glättung 1. Ordnung</td><td><span class="f">V<sub>neu</sub> = V<sub>alt</sub> + α · (x − V<sub>alt</sub>)</span></td><td>alte Prognose um den Anteil α des Prognosefehlers korrigieren; α klein (ca. 0,1 – 0,3, Richtwert) = ruhige Prognose, α groß = schnelle Reaktion</td></tr>
+</table>
+<p><b>Beispiele:</b> Lieferungen 400 kg zu 2,50 €, 600 kg zu 2,80 € und 1 000 kg zu 2,65 € → Durchschnittspreis 5 330 / 2 000 = 2,665 €/kg. – Ein Index steigt von 110 (Jahr B) auf 126,5 → umbasiert 115. – Stahlblech 3,00 → 3,30 €/kg (500 kg), Rundstahl 12,00 → 12,60 €/m (200 m): P<sub>L</sub> = 4 170 / 3 900 · 100 ≈ 106,9. – Bedarfsprognose 1 000 Stück, tatsächlicher Verbrauch 1 100, α = 0,3 → neue Prognose 1 030 Stück; folgen 1 050 und 1 200, wird daraus 1 036 und 1 085,2.</p>
+<p class="small">Eigene Zusammenstellung nach allgemeiner Finanzmathematik, Kosten- und Leistungsrechnung, Bilanzanalyse und Wirtschaftsstatistik (Lehrbuchstandard); Effektivzins-Näherungen gegen die exakte Rechnung (interner Zinsfuß) geprüft. Alle Beispiele mit Python nachgerechnet. Keine Finanz- oder Steuerberatung.</p>

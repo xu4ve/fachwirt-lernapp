@@ -1,0 +1,90 @@
+<h2 class="pb">Prüfplanung und Messunsicherheit</h2>
+<p>Ein Messergebnis ist erst vollständig, wenn bekannt ist, wie genau es ist. Die Prüfplanung legt fest, welche Merkmale womit, wie oft und von wem geprüft werden; die Messunsicherheit sagt, ob das gewählte Prüfmittel für die Toleranz überhaupt geeignet ist. Begriffe wie systematische und zufällige Abweichung stehen kurz im Kapitel „Messtechnik und Qualitätssicherung“, die Statistik (x̄, s, Regelkarten, C<sub>g</sub>) im Kapitel „Statistische Prozesslenkung“.</p>
+
+<h3>Prüfplan – Inhalt</h3>
+<table>
+<tr><th>Frage</th><th>Eintrag im Prüfplan</th><th>Beispiel</th></tr>
+<tr><td>Was?</td><td>Prüfmerkmal mit Nennmaß und Toleranz, Merkmalsart (kritisch, Haupt-, Nebenmerkmal)</td><td>Lagersitz Ø 25 k6, Hauptmerkmal</td></tr>
+<tr><td>Womit?</td><td>Prüfmittel mit Inventarnummer, ggf. Einstellmeister</td><td>Bügelmessschraube 0 – 25 mm, digital 0,001</td></tr>
+<tr><td>Wie?</td><td>Prüfmethode, Messstellen, Messkraft, Temperatur</td><td>2 Ebenen × 2 Richtungen, Werkstück auf Raumtemperatur</td></tr>
+<tr><td>Wie viel / wie oft?</td><td>100-%-Prüfung oder Stichprobe (Umfang, Intervall)</td><td>5 Teile je Stunde, Regelkarte</td></tr>
+<tr><td>Wann?</td><td>Erstteil, Zwischenprüfung, Endprüfung, Wareneingang</td><td>Erstteil nach jedem Rüsten</td></tr>
+<tr><td>Wer?</td><td>Werker (Selbstprüfung), Qualitätsstelle, Messraum</td><td>Werker, Messraum wöchentlich</td></tr>
+<tr><td>Dokumentation / Reaktion</td><td>Prüfprotokoll, Regelkarte, CAQ; was tun bei Abweichung</td><td>Maschine anhalten, Teile seit letzter i.-O.-Prüfung sperren</td></tr>
+</table>
+<p class="small">Gliederung nach üblicher Praxis (W-Fragen), eigene Zusammenstellung. Prüfmittel müssen überwacht werden (Kalibrierintervall, Prüfmittelkennzeichnung).</p>
+
+<h3>Messabweichung und Korrektion</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Beispiel</th></tr>
+<tr><td>Messabweichung</td><td><span class="f">e = x<sub>a</sub> − x<sub>r</sub></span></td><td>Anzeige 25,012 mm am Endmaß 25,000 mm → e = +0,012 mm</td></tr>
+<tr><td>relative Messabweichung</td><td><span class="f">e<sub>rel</sub> = (x<sub>a</sub> − x<sub>r</sub>) / x<sub>r</sub> · 100 %</span></td><td>0,012 / 25 → 0,048 %</td></tr>
+<tr><td>Korrektion (bekannte systematische Abweichung)</td><td><span class="f">K = −e</span></td><td>künftige Messwerte um 0,012 mm verringern bzw. Gerät neu nullen</td></tr>
+</table>
+<p class="small">x<sub>a</sub> angezeigter Wert, x<sub>r</sub> richtiger Wert (Normal, Endmaß, Einstellring). Zufällige Abweichungen lassen sich nicht korrigieren, nur durch Mittelung mehrerer Messungen verkleinern (Rechner <i>smittel</i>). Rechner: <i>messabw</i>, <i>relabw</i>.</p>
+
+<h3>Temperatur: Umrechnung auf 20 °C</h3>
+<p>Maße in Zeichnungen gelten bei 20 °C (ISO 1). Haben Werkstück und Messgerät andere Temperaturen und unterschiedliche Ausdehnungskoeffizienten, weicht der Messwert vom Maß bei 20 °C ab.</p>
+<div class="two">
+<table>
+<tr><th>Größe</th><th>Formel</th></tr>
+<tr><td>Länge bei 20 °C</td><td><span class="f">l<sub>20</sub> = l<sub>m</sub> · (1 + α<sub>M</sub> · (t<sub>M</sub> − 20 °C)) / (1 + α<sub>W</sub> · (t<sub>W</sub> − 20 °C))</span></td></tr>
+<tr><td>Näherung</td><td><span class="f">l<sub>20</sub> ≈ l<sub>m</sub> · [1 + α<sub>M</sub> · (t<sub>M</sub> − 20) − α<sub>W</sub> · (t<sub>W</sub> − 20)]</span></td></tr>
+<tr><td colspan="2" class="small">Beispiel: Aluminiumteil 26 °C, Stahl-Messschraube 22 °C, Messwert 200,000 mm → l<sub>20</sub> = 199,976 mm. Das Teil ist bei 20 °C also 24 µm kürzer als gemessen. Rechner: <i>tkorr20</i>.</td></tr>
+</table>
+<table>
+<tr><th>Werkstoff</th><th class="c">α in 10⁻⁶/K (Richtwert)</th></tr>
+<tr><td>Stahl (auch Endmaße, Messschrauben)</td><td class="c">11 – 12</td></tr>
+<tr><td>Gusseisen GJL</td><td class="c">ca. 10</td></tr>
+<tr><td>nichtrostender Stahl, austenitisch</td><td class="c">ca. 16</td></tr>
+<tr><td>Messing CuZn</td><td class="c">ca. 18 – 19</td></tr>
+<tr><td>Aluminiumlegierungen</td><td class="c">ca. 23 – 24</td></tr>
+<tr><td>Hartmetall</td><td class="c">ca. 5 – 7</td></tr>
+</table>
+</div>
+<p class="small">α-Werte als Richtwerte (abgestimmt mit den Werkstoffkapiteln W5, W7, W8 und dem Kapitel „Wärmelehre“). Formel aus der Längenausdehnung hergeleitet, Beispiel mit Python gerechnet. Gleiche Temperatur bei gleichem Werkstoff (Stahlteil, Stahlmessgerät) hebt sich weitgehend auf – deshalb Teile vor dem Messen temperieren.</p>
+
+<h3>Messunsicherheit (Grundzüge nach GUM)</h3>
+<table>
+<tr><th>Schritt</th><th>Inhalt</th><th>Formel</th></tr>
+<tr><td>1. Einflüsse sammeln</td><td>Gerät (Kalibrierung, Auflösung), Werkstück (Form, Rauheit), Umgebung (Temperatur), Bediener, Methode</td><td>–</td></tr>
+<tr><td>2a. Typ A (statistisch)</td><td>aus Wiederholmessungen: Standardabweichung s; für den Mittelwert aus n Messungen s / √n</td><td><span class="f">u = s / √n</span></td></tr>
+<tr><td>2b. Typ B (andere Kenntnisse)</td><td>Kalibrierschein (U und k angegeben), Grenzwerte ± a aus Datenblatt, Auflösung d (a = d/2)</td><td><span class="f">u = U<sub>Kal</sub> / k</span>; <span class="f">u = a / √3</span></td></tr>
+<tr><td>3. Kombinieren</td><td>unabhängige Beiträge quadratisch addieren</td><td><span class="f">u<sub>c</sub> = √(u<sub>1</sub>² + u<sub>2</sub>² + …)</span></td></tr>
+<tr><td>4. Erweitern</td><td>mit k = 2 liegt der wahre Wert mit ca. 95 % Wahrscheinlichkeit im Bereich ± U</td><td><span class="f">U = k · u<sub>c</sub></span></td></tr>
+<tr><td>5. Angeben</td><td>Ergebnis mit Unsicherheit und k</td><td>z. B. 24,996 mm ± 0,003 mm (k = 2)</td></tr>
+</table>
+<p class="small">Vorgehen nach dem „Leitfaden zur Angabe der Unsicherheit beim Messen“ (GUM, ISO/IEC Guide 98-3), vereinfacht; Fachwissen. Rechteckverteilung: Jeder Wert zwischen −a und +a ist gleich wahrscheinlich. Rechner: <i>urect</i>, <i>ukomb3</i>, <i>uerw</i>; Typ A: <i>smittel</i>.</p>
+
+<h3>Beispiel: Unsicherheitsbudget Bügelmessschraube</h3>
+<table>
+<tr><th>Beitrag</th><th>Angabe</th><th class="c">u in µm</th></tr>
+<tr><td>u<sub>1</sub> Wiederholbarkeit (Einzelmessung)</td><td>s = 1,2 µm aus 10 Wiederholungen am Endmaß</td><td class="c">1,2</td></tr>
+<tr><td>u<sub>2</sub> Kalibrierung</td><td>Kalibrierschein U = 1,2 µm, k = 2</td><td class="c">0,6</td></tr>
+<tr><td>u<sub>3</sub> Temperatur</td><td>Grenzen ± 0,7 µm, Rechteckverteilung</td><td class="c">0,4</td></tr>
+<tr><td>kombiniert</td><td>√(1,2² + 0,6² + 0,4²)</td><td class="c">1,4</td></tr>
+<tr><td>erweitert (k = 2)</td><td>U = 2 · 1,4</td><td class="c">2,8 ≈ 3</td></tr>
+</table>
+<p class="small">Eigenes Rechenbeispiel (Zahlen frei gewählt, plausibel für eine digitale Messschraube mit 0,001 mm Ziffernschritt). Die Auflösung (0,29 µm) ist hier gegenüber der Wiederholbarkeit vernachlässigbar.</p>
+
+<h3>Eignung und Konformität</h3>
+<table>
+<tr><th>Regel</th><th>Formel</th><th>Beispiel T = 0,05 mm, U = 0,003 mm</th></tr>
+<tr><td>Goldene Regel der Messtechnik</td><td><span class="f">U ≤ T / 10</span> (höchstens T / 5)</td><td>U<sub>zul</sub> = 0,005 mm → geeignet</td></tr>
+<tr><td>Eignungskennwert (VDA 5)</td><td><span class="f">Q = 2 · U / T · 100 %</span></td><td>Q = 12 % → Messsystem geeignet (Grenze 15 %)</td></tr>
+<tr><td>Übereinstimmungsbereich (Lieferant weist Einhaltung nach)</td><td><span class="f">T<sub>Ü</sub> = T − 2 · U</span></td><td>T<sub>Ü</sub> = 0,044 mm: nur Messwerte, die mindestens U innerhalb der Grenzwerte liegen, gelten sicher als „i. O.“</td></tr>
+<tr><td>Nichtübereinstimmung (Kunde weist Fehler nach)</td><td>Messwert mehr als U außerhalb der Grenzwerte</td><td>erst dann ist das Teil sicher „n. i. O.“</td></tr>
+</table>
+<p class="small">Goldene Regel: übliche Faustregel (auch im Altkapitel). VDA Band 5: Q<sub>MS</sub> (Messsystem) Grenzwert 15 %, Q<sub>MP</sub> (Messprozess) Grenzwert 30 % (unter 20 % „hohe Anforderungen“) laut Fachberichten zum VDA-Band; die Formel 2U/T ist Fachwissen. Entscheidungsregel nach ISO 14253-1 (Fachwissen): Zwischen Übereinstimmungs- und Nichtübereinstimmungsbereich liegt der Unsicherheitsbereich, in dem keine sichere Aussage möglich ist. Rechner: <i>goldregel</i>, <i>qms</i>, <i>konfber</i>.</p>
+<div class="figs">
+<figure class="b"><svg class="s" viewBox="0 0 300 70">
+<line class="t" x1="10" y1="40" x2="290" y2="40"/>
+<line class="b" x1="70" y1="20" x2="70" y2="50"/><line class="b" x1="230" y1="20" x2="230" y2="50"/>
+<rect x="56" y="32" width="28" height="16" class="t" style="stroke-dasharray:2 1.5"/><rect x="216" y="32" width="28" height="16" class="t" style="stroke-dasharray:2 1.5"/>
+<text x="62" y="16">UGW</text><text x="222" y="16">OGW</text>
+<text x="105" y="36">Übereinstimmung (i. O.)</text>
+<text x="125" y="62">← T − 2U →</text>
+<text x="12" y="36">n. i. O.</text><text x="255" y="36">n. i. O.</text>
+<text x="40" y="62" style="font-size:6px">± U</text><text x="236" y="62" style="font-size:6px">± U</text>
+</svg>Toleranz mit Unsicherheitsbereichen ± U an beiden Grenzwerten (eigene Skizze, nicht maßstäblich)</figure>
+</div>

@@ -1,0 +1,108 @@
+<h2 class="pb">Löten: Lote, Flussmittel, Spalte, Berechnung</h2>
+<p class="small">Grundbegriffe (Weich-/Hart-/Hochtemperaturlöten, Aufgabe des Flussmittels) stehen im Kapitel „Fügetechnik“. Dieses Kapitel ergänzt Lotbezeichnungen, Temperaturen, Spaltmaße und Festigkeitsrechnung.</p>
+
+<h3>Begriffe</h3>
+<table>
+<tr><th>Begriff</th><th>Bedeutung</th></tr>
+<tr><td>Solidus / Liquidus</td><td>Temperatur, bei der das Lot zu schmelzen beginnt bzw. vollständig flüssig ist; dazwischen liegt der Schmelzbereich (eutektische Lote haben einen Schmelzpunkt)</td></tr>
+<tr><td>Arbeitstemperatur</td><td>niedrigste Oberflächentemperatur am Bauteil, bei der das Lot benetzt, fließt und sich bindet; liegt meist nahe oder etwas unter der Liquidustemperatur</td></tr>
+<tr><td>Wirktemperaturbereich</td><td>Bereich, in dem das Flussmittel Oxide löst; die Arbeitstemperatur des Lots muss darin liegen</td></tr>
+<tr><td>Spaltlöten / Fugenlöten</td><td>Spaltlöten: enger Spalt, Lot wird durch Kapillarwirkung gezogen. Fugenlöten: breite Fuge (über ca. 0,5 mm), wird ähnlich wie beim Gasschweißen gefüllt, z. B. mit Messinglot</td></tr>
+<tr><td>Grenze Weich / Hart</td><td>Liquidus unter 450 °C: Weichlöten; über 450 °C: Hartlöten; über ca. 900 °C ohne Flussmittel unter Schutzgas oder Vakuum: Hochtemperaturlöten</td></tr>
+</table>
+
+<h3>Weichlote (ISO 9453), Auswahl</h3>
+<table>
+<tr><th>Kurzzeichen</th><th class="c">Schmelzbereich °C</th><th>Verwendung</th></tr>
+<tr><td>S-Sn99Cu1</td><td class="c">227 (eutektisch)</td><td>bleifreie Elektronik, Kupferrohr Trinkwasser</td></tr>
+<tr><td>S-Sn97Cu3</td><td class="c">230 – 250</td><td>Kupferrohr (Wasser, Heizung), Dachrinnen aus Kupfer</td></tr>
+<tr><td>S-Sn96Ag4 (Sn96,5Ag3,5)</td><td class="c">ca. 221</td><td>höhere Festigkeit und Temperatur, Edelstahl, Kälte</td></tr>
+<tr><td>Sn96,5Ag3,0Cu0,5 (SAC)</td><td class="c">ca. 217 – 220</td><td>bleifreie Elektronik (Reflow, Welle)</td></tr>
+<tr><td>S-Sn60Pb40</td><td class="c">183 – 190</td><td>bleihaltig, nur noch wo zulässig (Reparatur, Ausnahmen RoHS)</td></tr>
+<tr><td>S-Pb50Sn50, S-Pb60Sn40</td><td class="c">183 – 215 / 183 – 235</td><td>Klempnerlote (Zink-, Bleiblech), breiter Schmelzbereich zum „Wischen“</td></tr>
+</table>
+<p class="small">Schmelzbereiche nach Herstellerkatalogen (Felder, RS) und Fachwissen, gerundet. Bleihaltige Lote nicht für Trinkwasser und nicht für Elektrogeräte im Geltungsbereich der RoHS-Richtlinie. Kurzzeichen: S = Weichlot (soft), danach Elemente mit Massenanteil in %.</p>
+
+<h3>Hartlote (ISO 17672), Auswahl</h3>
+<table>
+<tr><th>ISO 17672</th><th>alte DIN 8513</th><th class="c">Schmelzbereich °C</th><th class="c">Arbeitstemp. °C</th><th>Einsatz</th></tr>
+<tr><td>Ag 155</td><td>L-Ag55Sn</td><td class="c">630 – 660</td><td class="c">650</td><td>Edelstahl, Kupfer, Messing; niedrigste Temperatur, dünnflüssig</td></tr>
+<tr><td>Ag 145</td><td>L-Ag45Sn</td><td class="c">640 – 680</td><td class="c">670</td><td>Universal-Silberlot, Stahl, Cu, Ni-Legierungen</td></tr>
+<tr><td>Ag 140</td><td>L-Ag40Sn</td><td class="c">650 – 710</td><td class="c">690</td><td>wie Ag 145, günstiger</td></tr>
+<tr><td>Ag 134</td><td>L-Ag34Sn</td><td class="c">630 – 730</td><td class="c">710</td><td>Stahl, Kupfer, Messing; breiter Schmelzbereich, auch Spaltüberbrückung</td></tr>
+<tr><td>Ag 244</td><td>L-Ag44</td><td class="c">675 – 735</td><td class="c">730</td><td>cadmiumfrei, ohne Sn; Stahl, Cu</td></tr>
+<tr><td>Ag 230</td><td>L-Ag30</td><td class="c">680 – 765</td><td class="c">750</td><td>Stahl, Cu, Messing</td></tr>
+<tr><td>CuP 284</td><td>L-Ag15P</td><td class="c">645 – 800</td><td class="c">700</td><td rowspan="4">Kupfer auf Kupfer <b>ohne</b> Flussmittel (Phosphor wirkt selbst desoxidierend); auf Messing/Bronze mit Flussmittel. Nicht für Stahl und Ni-haltige Werkstoffe (spröde Phosphide)</td></tr>
+<tr><td>CuP 279</td><td>L-Ag2P</td><td class="c">645 – 825</td><td class="c">740</td></tr>
+<tr><td>CuP 179</td><td>L-CuP6</td><td class="c">710 – 890</td><td class="c">760</td></tr>
+<tr><td>CuP 386</td><td>L-CuSnP7</td><td class="c">650 – 700</td><td class="c">700</td></tr>
+<tr><td>Al 112</td><td>L-AlSi12</td><td class="c">575 – 585</td><td class="c">590</td><td>Aluminium (nur Legierungen mit Solidus deutlich über 600 °C)</td></tr>
+</table>
+<p class="small">Temperaturen nach Herstellerangaben (voestalpine Böhler Welding, Felder), gerundet; Zusammensetzung im Kurzzeichen: Ag 1xx = Ag-Cu-Zn-Sn, Ag 2xx = Ag-Cu-Zn, CuP = Kupfer-Phosphor (mit Ag). Messinglot (z. B. Cu 470a, CuZn40) schmilzt erst bei ca. 875 – 895 °C und wird für Fugenlöten von Stahl und Guss verwendet (Richtwert). Cadmiumhaltige Silberlote sind wegen der Giftigkeit der Dämpfe in der EU weitgehend verboten.</p>
+
+<h3>Flussmittel</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Weichlöten (ISO 9454-1), Aufbau des Codes</th></tr>
+<tr><td>1. Ziffer Typ</td><td>1 Harz (Kolophonium), 2 organisch, 3 anorganisch</td></tr>
+<tr><td>2. Ziffer Basis</td><td>Typ 3: 1 Salze, 2 Säuren, 3 alkalisch</td></tr>
+<tr><td>3. Ziffer Aktivator</td><td>z. B. 1 ohne, 2 halogenhaltig, 3 halogenfrei (Typ 1/2); bei Salzen 1 mit, 2 ohne Ammoniumchlorid</td></tr>
+<tr><td>Buchstabe Form</td><td>A flüssig, B fest, C Paste</td></tr>
+<tr><td>Beispiel 3.1.1.C</td><td>anorganische Salze mit Ammoniumchlorid als Paste: Klempner, Kupferrohr; Rückstände stark korrosiv, abwaschen</td></tr>
+<tr><td>Beispiel 1.1.1</td><td>Kolophonium ohne Aktivator: Elektronik, Rückstände unkritisch</td></tr>
+</table>
+<table>
+<tr><th>Hartlöten (ISO 18496, früher EN 1045)</th><th class="c">Wirkbereich °C</th></tr>
+<tr><td>FH10 – Mehrzweck für Silberlote</td><td class="c">ca. 550 – 800</td></tr>
+<tr><td>FH11 – Kupfer-Aluminium-Legierungen</td><td class="c">ca. 550 – 800</td></tr>
+<tr><td>FH12 – nichtrostender Stahl, Hartmetall</td><td class="c">ca. 550 – 850</td></tr>
+<tr><td>FH20 / FH21 – Mehrzweck, höhere Temperatur (Messinglot)</td><td class="c">ca. 700 – 1100</td></tr>
+<tr><td>FH30 – Kupfer- und Nickellote</td><td class="c">über ca. 1000</td></tr>
+<tr><td>FH40 – borfrei (chlorid-/fluoridhaltig)</td><td class="c">ca. 600 – 1000</td></tr>
+<tr><td>FL10 / FL20 – Aluminium (FL20 nicht korrosiv)</td><td class="c">Al-Lote</td></tr>
+</table>
+</div>
+<p class="small">Klassen nach ISO 18496 (ersetzt EN 1045, Typen bestätigt; die Temperaturbereiche sind Richtwerte aus Fachwissen und Herstellerangaben, offen). Wahl: Arbeitstemperatur des Lots muss im Wirkbereich liegen; Rückstände fluoridhaltiger Mittel mit heißem Wasser entfernen.</p>
+
+<h3>Spaltbreiten und Gestaltung</h3>
+<table>
+<tr><th>Lötart</th><th class="c">Spaltbreite mm</th><th>Hinweis</th></tr>
+<tr><td>Weichlöten Kapillarspalt</td><td class="c">0,05 – 0,2</td><td>Kupferrohr mit Fitting: Spiel durch Rohr- und Fittingtoleranz vorgegeben</td></tr>
+<tr><td>Silberlot (Ag), Flamme</td><td class="c">0,05 – 0,15</td><td>bestes Fließen um 0,05 – 0,1 mm</td></tr>
+<tr><td>Kupfer-Phosphor-Lot (CuP)</td><td class="c">0,05 – 0,2</td><td>Lote mit breitem Schmelzbereich überbrücken auch größere Spalte</td></tr>
+<tr><td>Hochtemperaturlöten im Ofen (Cu, Ni)</td><td class="c">0 – 0,05</td><td>sehr eng, oft Presssitz</td></tr>
+<tr><td>Fugenlöten (Messinglot)</td><td class="c">über 0,5</td><td>keine Kapillarwirkung, Fuge wird aufgefüllt</td></tr>
+</table>
+<p class="small">Richtwerte (Fachwissen; vgl. „Fügetechnik“: 0,05 – 0,2 mm). Die Spaltbreite gilt bei Löttemperatur: unterschiedliche Wärmeausdehnung (z. B. Messing außen auf Stahl innen) öffnet oder schließt den Spalt beim Erwärmen. Lötgerecht gestalten: Überlappung statt Stumpfstoß, Kraft als Schub in die Naht, Lot an einer Seite anlegen und durch den Spalt ziehen lassen, Entlüftung bei geschlossenen Hohlräumen.</p>
+
+<h3>Festigkeit und Berechnung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Scherspannung in der Überlappung</td><td><span class="f">τ = F / (b · l<sub>ü</sub>)</span></td><td>b = Nahtbreite, l<sub>ü</sub> = Überlappungslänge</td></tr>
+<tr><td>Überlappung gleichfest zum Blech</td><td><span class="f">l<sub>ü</sub> = s · R<sub>m</sub> / τ<sub>B</sub></span></td><td>aus F = R<sub>m</sub> · b · s = τ<sub>B</sub> · b · l<sub>ü</sub></td></tr>
+<tr><td>Einstecktiefe Rohr gleichfest</td><td><span class="f">l = R<sub>m</sub> · s · (D − s) / (D · τ<sub>B</sub>)</span></td><td>Rohrquerschnitt π·s·(D − s) gleich Lötfläche π·D·l mal τ</td></tr>
+<tr><td>Lotbedarf</td><td><span class="f">m = A · s<sub>p</sub> · ρ · (1 + z/100 %) / 1000</span></td><td>m in g, A in mm², s<sub>p</sub> in mm, ρ in g/cm³; z für Kehle und Verlust</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Lot (auf Stahl bzw. Kupfer)</th><th class="c">τ<sub>B</sub> N/mm²</th></tr>
+<tr><td>Zinn-Weichlot (kurzzeitig, Raumtemp.)</td><td class="c">ca. 20 – 40</td></tr>
+<tr><td>Kupfer-Phosphor-Lot auf Kupfer</td><td class="c">ca. 100 – 150</td></tr>
+<tr><td>Silberlot auf Stahl</td><td class="c">ca. 150 – 250</td></tr>
+<tr><td>Messinglot auf Stahl</td><td class="c">ca. 200 – 300</td></tr>
+</table>
+<table>
+<tr><th>Lot</th><th class="c">Dichte g/cm³</th></tr>
+<tr><td>Zinnlot Sn-Cu / Sn-Ag</td><td class="c">ca. 7,3 – 7,4</td></tr>
+<tr><td>Silberlot Ag 30 – 55 %</td><td class="c">ca. 8,8 – 9,5</td></tr>
+<tr><td>Kupfer-Phosphor-Lot</td><td class="c">ca. 8,1 – 8,4</td></tr>
+<tr><td>Messinglot CuZn40</td><td class="c">ca. 8,4</td></tr>
+</table>
+</div>
+<p class="small">Richtwerte (Fachwissen, offen). Die Lötnaht trägt bei engem Spalt mehr, als das Lot allein vermuten lässt (Stützwirkung). Weichlötverbindungen kriechen unter Dauerlast; nicht für tragende Verbindungen rechnen, sondern Kraft formschlüssig aufnehmen. Praxis: Überlappung beim Hartlöten etwa 3 – 6 · s; Sicherheit gegenüber τ<sub>B</sub> ansetzen.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>Blech</b> s = 1,5 mm, R<sub>m</sub> = 400 N/mm², Silberlot τ<sub>B</sub> = 150 N/mm²: <span class="f">l<sub>ü</sub> = 1,5 · 400/150 = 4 mm</span> (gleichfest) – praktisch 5 – 9 mm wählen.<br>
+Überlappung 20 mm breit, 5 mm lang, F = 6 kN: <span class="f">τ = 6000/(20 · 5) = 60 N/mm²</span>.<br>
+<b>Kupferrohr</b> 22 × 1, R<sub>m</sub> = 250 N/mm², Weichlot τ<sub>B</sub> = 30 N/mm²: <span class="f">l = 250 · 1 · 21/(22 · 30) ≈ 8 mm</span>; übliche Einstecktiefe der Fittings liegt deutlich darüber (Sicherheit, Kriechen).<br>
+Lot für 20 mm Einstecktiefe: <span class="f">A = π · 22 · 20 ≈ 1382 mm²</span>; Spalt 0,1 mm, ρ = 7,3 g/cm³, 30 % Zuschlag: <span class="f">m ≈ 1382 · 0,1 · 7,3 · 1,3/1000 ≈ 1,3 g</span>.</p>

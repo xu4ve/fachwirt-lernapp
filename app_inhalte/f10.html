@@ -1,0 +1,70 @@
+<h2 class="pb">Additive Fertigung (3D-Druck): FDM, SLS, LPBF</h2>
+
+<h3>Verfahrensgruppen (ISO/ASTM 52900)</h3>
+<table>
+<tr><th>Gruppe</th><th>Verfahren (Kurzname)</th><th>Prinzip</th><th>Werkstoffe</th></tr>
+<tr><td>Materialextrusion</td><td>FDM / FFF</td><td>Kunststoffstrang (Filament) wird in einer beheizten Düse aufgeschmolzen und bahnweise abgelegt</td><td>PLA, PETG, ABS, ASA, PA, TPU, PC, faserverstärkt</td></tr>
+<tr><td>Pulverbettbasiertes Schmelzen, Kunststoff</td><td>SLS (Lasersintern), MJF</td><td>Laser bzw. Wärmestrahlung verschmilzt Pulver Schicht für Schicht; umgebendes Pulver stützt, keine Stützen nötig</td><td>PA12, PA11, TPU, PP</td></tr>
+<tr><td>Pulverbettbasiertes Schmelzen, Metall</td><td>LPBF (SLM, DMLS), EBM</td><td>Laser (bzw. Elektronenstrahl) schmilzt Metallpulver vollständig auf; Stützen zur Wärmeableitung und gegen Verzug</td><td>1.4404 (316L), 1.2709 (Maraging), Ti6Al4V, AlSi10Mg, Inconel 718, CuCrZr</td></tr>
+<tr><td>Badbasierte Photopolymerisation</td><td>SLA, DLP</td><td>flüssiges Harz härtet unter UV-Licht schichtweise aus</td><td>Photopolymere (Standard, zäh, gießbar, dental)</td></tr>
+<tr><td>Freistrahl-Bindemittelauftrag</td><td>Binder Jetting</td><td>Bindemittel verklebt Pulver, Metall danach entbindern und sintern (Schwindung beachten)</td><td>Stahl, Sand (Gießformen), Keramik</td></tr>
+<tr><td>Materialauftrag mit gerichteter Energie</td><td>DED, WAAM (Lichtbogen-Draht)</td><td>Pulver oder Draht wird im Laser- bzw. Lichtbogen aufgetragen; große Teile, Reparatur</td><td>Stahl, Ti, Ni-Legierungen, Al</td></tr>
+</table>
+<p class="small">Gliederung nach ISO/ASTM 52900 (Fachwissen, Gruppennamen sinngemäß); Werkstoffbeispiele nach Herstellerangaben.</p>
+
+<h3>Kennwerte der drei Hauptverfahren (Richtwerte)</h3>
+<table>
+<tr><th>Merkmal</th><th>FDM</th><th>SLS (PA12)</th><th>LPBF (Metall)</th></tr>
+<tr><td>Schichtdicke</td><td class="c">0,1 – 0,3 mm (Düse 0,4 mm)</td><td class="c">ca. 0,08 – 0,12 mm</td><td class="c">ca. 0,02 – 0,06 mm</td></tr>
+<tr><td>Kleinste Wand</td><td class="c">ca. 0,8 mm (2 Bahnen)</td><td class="c">ca. 0,6 – 1 mm</td><td class="c">ca. 0,4 – 0,5 mm</td></tr>
+<tr><td>Genauigkeit</td><td class="c">ca. ± 0,2 – 0,5 mm</td><td class="c">ca. ± 0,3 % (min. ± 0,3 mm)</td><td class="c">ca. ± 0,05 – 0,1 mm</td></tr>
+<tr><td>Stützstrukturen</td><td>bei Überhängen über ca. 45°</td><td>nicht nötig (Pulverbett)</td><td>bei Überhängen über ca. 45°, auch zur Wärmeableitung</td></tr>
+<tr><td>Nacharbeit</td><td>Stützen entfernen, ggf. schleifen</td><td>Entpulvern, Strahlen, Färben</td><td>Spannungsarmglühen, Abtrennen von der Platte, Stützen entfernen, Funktionsflächen spanend nacharbeiten</td></tr>
+<tr><td>Eigenschaften</td><td>stark richtungsabhängig, in Aufbaurichtung (z) deutlich schwächer</td><td>nahezu isotrop, leicht porös</td><td>Dichte über 99,5 % erreichbar, Festigkeit ähnlich oder höher als Guss</td></tr>
+</table>
+<p class="small">Wandstärken nach Anbieterübersichten (FDM 0,8, SLS 0,7, PBF-LB/M 0,4 mm; Formlabs SLS vertikal 0,6 mm); übrige Werte Fachwissen (offen). Maße und Toleranzen hängen stark von Maschine, Werkstoff und Bauteillage ab.</p>
+
+<h3>Konstruktionsregeln</h3>
+<table>
+<tr><th>Regel</th><th>Richtwert, Hinweis</th></tr>
+<tr><td>Überhänge</td><td>Flächen flacher als ca. 45° zur Bauplatte (Downskin) brauchen Stützen; Fasen statt waagerechter Absätze</td></tr>
+<tr><td>Bohrungen quer zur Aufbaurichtung</td><td>klein halten oder Tropfen-/Rautenform (Spitze oben) wählen, um Stützen im Inneren zu vermeiden; Passbohrungen mit Aufmaß drucken und nacharbeiten</td></tr>
+<tr><td>Spiel zwischen beweglichen Teilen</td><td>SLS ca. 0,2 – 0,4 mm (Hersteller Formlabs: unter 20 mm² 0,2 mm, darüber 0,4 mm); FDM eher 0,3 – 0,5 mm</td></tr>
+<tr><td>Pulver entfernen</td><td>Hohlräume brauchen Austrittsöffnungen; enge, lange Kanäle vermeiden</td></tr>
+<tr><td>Bauteillage</td><td>Kraftrichtung möglichst in der Schichtebene (FDM), große ebene Flächen nicht parallel zur Platte (Verzug bei LPBF), Funktionsflächen nach oben (Upskin) legen</td></tr>
+<tr><td>Wandstärken gleichmäßig</td><td>Materialanhäufungen vermeiden (Verzug, Eigenspannungen), Übergänge verrunden</td></tr>
+<tr><td>Nacharbeitsaufmaß (Metall)</td><td>Funktionsflächen ca. 0,3 – 1 mm Aufmaß, Spannflächen für die Nachbearbeitung vorsehen</td></tr>
+<tr><td>Leichtbau</td><td>Gitterstrukturen, Topologieoptimierung, innenliegende Kühlkanäle nutzen – das ist der Hauptvorteil des Verfahrens</td></tr>
+</table>
+<p class="small">Überhang-Grenze 45° und Spaltmaße nach Hochschul- und Herstellerunterlagen (TU-Freiberg-Lehrmaterial, Dassault Systèmes, Formlabs); weitere Regeln Fachwissen (VDI 3405 sinngemäß, offen).</p>
+
+<h3>FDM-Filamente (Richtwerte)</h3>
+<table>
+<tr><th>Werkstoff</th><th class="c">Düse °C</th><th class="c">Bett °C</th><th class="c">Dichte g/cm³</th><th>Eigenschaft</th></tr>
+<tr><td>PLA</td><td class="c">190 – 230</td><td class="c">45 – 60</td><td class="c">ca. 1,24</td><td>einfach, steif, nur bis ca. 55 °C formstabil</td></tr>
+<tr><td>PETG</td><td class="c">230 – 250</td><td class="c">60 – 80</td><td class="c">ca. 1,27</td><td>zäh, chemikalienbeständiger</td></tr>
+<tr><td>ABS</td><td class="c">230 – 260</td><td class="c">90 – 110</td><td class="c">ca. 1,04</td><td>wärmebeständiger, verzieht, geschlossener Bauraum</td></tr>
+<tr><td>ASA</td><td class="c">240 – 270</td><td class="c">90 – 110</td><td class="c">ca. 1,07</td><td>wie ABS, UV- und witterungsbeständig</td></tr>
+<tr><td>PA (Nylon)</td><td class="c">250 – 290</td><td class="c">60 – 100</td><td class="c">ca. 1,0 – 1,1</td><td>zäh, verschleißfest, nimmt Feuchte auf (trocknen)</td></tr>
+<tr><td>TPU</td><td class="c">210 – 240</td><td class="c">30 – 60</td><td class="c">ca. 1,2</td><td>gummielastisch, langsam drucken</td></tr>
+</table>
+<p class="small">Temperaturen nach Hersteller- und Druckerprofilen (Prusa, Creality, Polymaker, Würth), gerundet; Dichten Fachwissen (offen). Spulenangaben haben Vorrang. Metallpulver-Dichten: 316L ca. 7,9; Ti6Al4V ca. 4,4; AlSi10Mg ca. 2,7 g/cm³.</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Einheiten / Hinweis</th></tr>
+<tr><td>Volumenenergiedichte LPBF</td><td><span class="f">E<sub>V</sub> = P / (v<sub>s</sub> · h<sub>s</sub> · t)</span></td><td>J/mm³; P in W, v<sub>s</sub> in mm/s, h<sub>s</sub> Spurabstand und t Schichtdicke in mm. Stahl 316L meist ca. 50 – 100 J/mm³ (Richtwert); allein kein Gütemaß</td></tr>
+<tr><td>Aufbaurate (theoretisch)</td><td><span class="f">V̇ = 3,6 · t · v<sub>s</sub> · h<sub>s</sub></span></td><td>cm³/h (Faktor 3,6: mm³/s → cm³/h); je Laser</td></tr>
+<tr><td>Bauzeit Pulverbett</td><td><span class="f">t<sub>B</sub> = V / V̇ + (H / t) · t<sub>R</sub> / 3600</span></td><td>h; Belichtung plus Beschichten je Schicht (t<sub>R</sub> in s)</td></tr>
+<tr><td>Bauzeit aus Schichtzahl</td><td><span class="f">t<sub>B</sub> = (H / t) · t<sub>S</sub> / 3600</span></td><td>Schichtzahl n = H / t, t<sub>S</sub> mittlere Zeit je Schicht in s</td></tr>
+<tr><td>Volumenstrom FDM</td><td><span class="f">Q = b · t · v</span></td><td>mm³/s; Standard-Hotends schaffen ca. 10 – 15 mm³/s, Hochleistungs-Hotends deutlich mehr (Richtwert)</td></tr>
+<tr><td>Filamentvorschub</td><td><span class="f">v<sub>F</sub> = 4 · b · t · v / (π · d<sub>F</sub>²)</span></td><td>d<sub>F</sub> = 1,75 oder 2,85 mm</td></tr>
+<tr><td>Materialbedarf je Teil</td><td><span class="f">m = ρ · V · f/100 % · (1 + s/100 %)</span></td><td>m in g, V in cm³; f = effektiver Füllgrad (Wände + Infill, massiv 100 %)</td></tr>
+<tr><td>Kosten je Teil</td><td><span class="f">K = m · k<sub>M</sub> / 1000 + t<sub>B</sub> · k<sub>h</sub> / n</span></td><td>n = Teile je Bauauftrag; Nacharbeit und Rüsten zusätzlich</td></tr>
+</table>
+<p class="small">Definitionsgleichungen und eigene Herleitungen. E<sub>V</sub>-Formel und die Aussage, dass gleiche Energiedichte nicht gleiche Bauteilqualität bedeutet, nach Greco et al. (Int. J. Adv. Manuf. Technol. 2020). Filamentlänge einer Spule: Rechner „Drahtlänge einer Spule“ mit der Kunststoffdichte (1 kg PLA Ø 1,75 ≈ 335 m). Schwindung (SLS, Binder Jetting): Rechner „Modellmaß aus Schwindmaß“.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>LPBF:</b> P = 200 W, v<sub>s</sub> = 1000 mm/s, h<sub>s</sub> = 0,1 mm, t = 0,03 mm: <span class="f">E<sub>V</sub> ≈ 66,7 J/mm³</span>; <span class="f">V̇ = 3,6 · 0,03 · 1000 · 0,1 = 10,8 cm³/h</span>. Bauteil 50 cm³, Bauhöhe 60 mm, 10 s Beschichten: <span class="f">t<sub>B</sub> = 4,63 h + 2000 · 10/3600 h ≈ 10,2 h</span>.<br>
+<b>FDM:</b> Strang 0,45 × 0,2 mm bei 60 mm/s: <span class="f">Q = 5,4 mm³/s</span>, Filament 1,75 mm <span class="f">v<sub>F</sub> ≈ 2,25 mm/s</span>. Höhe 40 mm, 45 s je Schicht: <span class="f">n = 200</span>, <span class="f">t<sub>B</sub> = 2,5 h</span>.<br>
+PLA-Teil V = 50 cm³, Füllgrad 40 %, 10 % Stützen: <span class="f">m ≈ 27,3 g</span>; bei 25 €/kg, 10 h Bauauftrag mit 4 Teilen und 3 €/h: <span class="f">K ≈ 0,68 + 7,50 ≈ 8,18 € je Teil</span>.</p>

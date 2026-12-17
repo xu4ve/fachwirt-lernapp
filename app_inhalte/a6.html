@@ -1,0 +1,59 @@
+<h2 class="pb">Elektromotoren und Antriebe</h2>
+<p>Der Drehstrom-Asynchronmotor mit Käfigläufer ist der Standardantrieb im Maschinenbau: robust, wartungsarm, preiswert. Das Drehfeld im Ständer läuft mit der Synchrondrehzahl um; der Läufer bleibt etwas zurück (Schlupf), nur so wird in ihm Strom induziert und ein Moment erzeugt. Grundformeln (P = √3 · U · I · cos φ, Stern/Dreieck allgemein) stehen im Kapitel „Elektrische Grundlagen“, das Moment aus Leistung und Drehzahl im Rechner „Leistung aus Drehmoment“ (M = 9550 · P / n mit P in kW).</p>
+
+<h3>Formelübersicht</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Synchrondrehzahl</td><td class="f">n<sub>s</sub> = 60 · f / p</td><td>p = Polpaarzahl, f in Hz, n in 1/min</td></tr>
+<tr><td>Schlupf</td><td class="f">s = (n<sub>s</sub> − n) / n<sub>s</sub> · 100 %</td><td>Nennschlupf ca. 2 – 8 % (kleine Motoren größer)</td></tr>
+<tr><td>Scheinleistung</td><td class="f">S = √3 · U · I</td><td>VA; bestimmt Leitung und Sicherung</td></tr>
+<tr><td>Aufgenommene Wirkleistung</td><td class="f">P<sub>zu</sub> = √3 · U · I · cos φ</td><td>W</td></tr>
+<tr><td>Blindleistung</td><td class="f">Q = √(S² − P²) = √3 · U · I · sin φ</td><td>var; Magnetisierung</td></tr>
+<tr><td>Leistungsfaktor</td><td class="f">cos φ = P / S</td><td>Typenschild, bei Teillast deutlich kleiner</td></tr>
+<tr><td>Abgegebene Leistung</td><td class="f">P<sub>ab</sub> = √3 · U · I · cos φ · η</td><td>steht auf dem Typenschild (mechanisch an der Welle)</td></tr>
+<tr><td>Sternschaltung (Y)</td><td class="f">U<sub>Str</sub> = U / √3;  I<sub>Str</sub> = I</td><td>400 V Netz → 230 V je Wicklung</td></tr>
+<tr><td>Dreieckschaltung (Δ)</td><td class="f">U<sub>Str</sub> = U;  I<sub>Str</sub> = I / √3</td><td></td></tr>
+<tr><td>Stern-Dreieck-Anlauf</td><td class="f">I<sub>A,Y</sub> = I<sub>A,Δ</sub> / 3;  M<sub>A,Y</sub> = M<sub>A,Δ</sub> / 3</td><td>nur für Motoren, die im Betrieb in Δ laufen (400/690 V am 400-V-Netz); Anlauf ohne große Last</td></tr>
+<tr><td>U/f-Kennlinie (Umrichter)</td><td class="f">U = U<sub>N</sub> · f / f<sub>N</sub></td><td>konstanter Fluss → volles Moment bis f<sub>N</sub>; darüber Feldschwächung, Moment sinkt etwa mit f<sub>N</sub>/f</td></tr>
+<tr><td>Leitungsquerschnitt (Drehstrom)</td><td class="f">A = √3 · l · I · cos φ / (γ · ΔU)</td><td>l = einfache Länge; Kupfer γ = 56 m/(Ω·mm²)</td></tr>
+</table>
+
+<div class="two">
+<table>
+<tr><th class="c">Polpaare p</th><th class="c">Polzahl</th><th class="c">n<sub>s</sub> bei 50 Hz</th><th class="c">n Nenn ca.</th></tr>
+<tr><td class="c">1</td><td class="c">2</td><td class="c">3000</td><td class="c">2850 – 2950</td></tr>
+<tr><td class="c">2</td><td class="c">4</td><td class="c">1500</td><td class="c">1400 – 1480</td></tr>
+<tr><td class="c">3</td><td class="c">6</td><td class="c">1000</td><td class="c">930 – 980</td></tr>
+<tr><td class="c">4</td><td class="c">8</td><td class="c">750</td><td class="c">690 – 730</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Typenschild lesen (Beispiel)</th></tr>
+<tr><td>400/690 V Δ/Y</td><td>am 400-V-Netz in Δ betreiben, Y-Δ-Anlauf möglich</td></tr>
+<tr><td>230/400 V Δ/Y</td><td>am 400-V-Netz in Y betreiben, kein Y-Δ-Anlauf</td></tr>
+<tr><td>7,5 kW, 1450 1/min</td><td>abgegebene Leistung, Nenndrehzahl (4-polig)</td></tr>
+<tr><td>cos φ 0,82; IE3</td><td>Leistungsfaktor; Effizienzklasse</td></tr>
+<tr><td>S1, IP55, Iso.-Kl. F</td><td>Dauerbetrieb, Schutzart, Wicklungsisolation bis 155 °C</td></tr>
+</table>
+</div>
+<p class="small">Nenndrehzahlen und Schlupf als Richtwerte für Normmotoren. Anlaufstrom bei Direkteinschaltung typisch das 5- bis 8-Fache des Nennstroms (Datenblattwert I<sub>A</sub>/I<sub>N</sub>). Effizienzklassen IE1 – IE4 nach IEC 60034-30-1; in der EU gilt für die meisten Drehstrommotoren 0,75 – 1000 kW mindestens IE3, für 75 – 200 kW seit Juli 2023 IE4 (Verordnung (EU) 2019/1781, Ausnahmen beachten).</p>
+
+<h3>Beispiele</h3>
+<p><b>Motordaten:</b> 4-poliger Motor am 400-V-Netz, I = 16 A, cos φ = 0,85, η = 0,90, n = 1440 1/min.<br>
+n<sub>s</sub> = 60 · 50 / 2 = 1500 1/min; s = (1500 − 1440) / 1500 = <b>4 %</b>.<br>
+S = √3 · 400 · 16 ≈ <b>11,1 kVA</b>; P<sub>zu</sub> = S · 0,85 ≈ 9,42 kW; Q = √(11,09² − 9,42²) ≈ <b>5,8 kvar</b>.<br>
+P<sub>ab</sub> = 9,42 kW · 0,90 ≈ <b>8,48 kW</b>; Moment M = 9550 · 8,48 / 1440 ≈ <b>56 N·m</b>.<br>
+<b>Stern-Dreieck:</b> I<sub>A</sub>/I<sub>N</sub> = 7 → direkt 112 A, in Stern ≈ <b>37 A</b> (Moment ebenfalls nur ein Drittel).<br>
+<b>Strangwerte:</b> Stern: U<sub>Str</sub> = 400 / √3 ≈ 231 V; Dreieck mit I = 16 A: I<sub>Str</sub> = 16 / √3 ≈ 9,2 A.<br>
+<b>Umrichter:</b> Betrieb mit 35 Hz → U = 400 · 35 / 50 = <b>280 V</b>, n<sub>s</sub> = 60 · 35 / 2 = 1050 1/min.<br>
+<b>Zuleitung:</b> l = 50 m, I = 16 A, zulässiger Spannungsfall 3 % (12 V) → A = √3 · 50 · 16 · 0,85 / (56 · 12) ≈ 1,75 mm² → gewählt <b>2,5 mm²</b> (zusätzlich Strombelastbarkeit und Abschaltbedingung prüfen).</p>
+
+<h3>Anlassverfahren und Drehzahlstellung</h3>
+<table>
+<tr><th>Verfahren</th><th>Wirkung</th><th>Einsatz</th></tr>
+<tr><td>Direkteinschaltung</td><td>voller Anlaufstrom und volles Anlaufmoment</td><td>kleine Motoren, sofern das Netz es zulässt</td></tr>
+<tr><td>Stern-Dreieck</td><td>Strom und Moment auf ein Drittel</td><td>Lüfter, Pumpen, leer anlaufende Maschinen</td></tr>
+<tr><td>Sanftanlauf (Softstarter)</td><td>Spannung wird hochgefahren, Strom begrenzt</td><td>Förderbänder, Pumpen (weniger Druckstöße)</td></tr>
+<tr><td>Frequenzumrichter</td><td>Drehzahl stufenlos über f, Anlauf mit Nennstrom und hohem Moment</td><td>Werkzeugmaschinen, Förder- und Positionierantriebe, Energiesparen bei Pumpen/Lüftern</td></tr>
+<tr><td>Polumschaltung (Dahlander)</td><td>zwei feste Drehzahlen 1 : 2</td><td>ältere Maschinen, Lüfter</td></tr>
+</table>
+<p class="small">Drehrichtungsumkehr: zwei Außenleiter tauschen. Servomotoren (permanenterregte Synchronmotoren mit Geber) laufen ohne Schlupf genau mit n = 60 · f / p. Eigene Zusammenstellung; Formeln hergeleitet und nachgerechnet.</p>

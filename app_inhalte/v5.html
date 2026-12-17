@@ -1,0 +1,90 @@
+<h2 class="pb">Kostenrechnung Vollkosten: BAB, Zuschlagssätze, Abweichungen</h2>
+<p>Die Vollkostenrechnung verteilt <b>alle</b> Kosten einer Periode auf die Produkte. Sie läuft in drei Stufen: Kostenarten (welche Kosten?), Kostenstellen (wo angefallen?), Kostenträger (wofür?). Das Kalkulationsschema bis zum Listenpreis steht im Kapitel „Kalkulation und Investitionsrechnung“, die Grundbegriffe im Kapitel „Kostenrechnung und Arbeitsplanung“.</p>
+
+<h3>Kostenartenrechnung</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Gliederung nach Zurechenbarkeit</th></tr>
+<tr><td>Einzelkosten</td><td>direkt einem Produkt zurechenbar: Fertigungsmaterial (MEK), Fertigungslohn (FLK), Sondereinzelkosten (Modell, Vorrichtung, Fracht)</td></tr>
+<tr><td>Gemeinkosten</td><td>für mehrere Produkte gemeinsam; Verteilung über Kostenstellen und Zuschläge</td></tr>
+<tr><td>unechte Gemeinkosten</td><td>wären zurechenbar, Erfassung lohnt sich aber nicht (Schrauben, Kleinmaterial)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Kalkulatorische Kosten</th></tr>
+<tr><td>Abschreibung</td><td>vom Wiederbeschaffungswert, über die tatsächliche Nutzungsdauer</td></tr>
+<tr><td>Zinsen</td><td>auf das betriebsnotwendige Kapital (auch Eigenkapital)</td></tr>
+<tr><td>Unternehmerlohn</td><td>bei Einzelunternehmen und Personengesellschaften</td></tr>
+<tr><td>Wagnisse</td><td>Einzelwagnisse (Ausschuss, Gewährleistung, Forderungsausfall)</td></tr>
+<tr><td>Miete</td><td>für betrieblich genutzte eigene Räume</td></tr>
+</table>
+</div>
+<p class="small">Kalkulatorische Kosten weichen vom Aufwand der Buchhaltung ab (Anderskosten) oder haben dort kein Gegenstück (Zusatzkosten). Neutrale Aufwendungen (betriebsfremd, periodenfremd, außerordentlich) gehören nicht in die Kostenrechnung.</p>
+
+<h3>Betriebsabrechnungsbogen (BAB)</h3>
+<p>Ablauf: (1) primäre Gemeinkosten nach Belegen oder Schlüsseln auf die Stellen verteilen, (2) Hilfskostenstellen auf die Hauptkostenstellen umlegen, (3) Zuschlagssätze bilden, (4) Ist- mit Normalzuschlägen vergleichen.</p>
+<table>
+<tr><th>Verfahren der Umlage</th><th>Vorgehen</th><th>Einsatz</th></tr>
+<tr><td>Anbauverfahren</td><td>Hilfsstellen geben nur an Hauptstellen ab; gegenseitige Leistungen werden ignoriert</td><td>einfach, Standard in Prüfungen</td></tr>
+<tr><td>Stufenleiterverfahren (Treppe)</td><td>Hilfsstellen nacheinander; jede gibt an alle folgenden Stellen ab, nicht zurück</td><td>wenn Leistungen überwiegend in eine Richtung fließen</td></tr>
+<tr><td>Gleichungsverfahren</td><td>gegenseitige Leistungen exakt über ein Gleichungssystem</td><td>genau, aufwendig</td></tr>
+<tr><td colspan="3" class="f">Umlage auf Stelle i: U<sub>i</sub> = K<sub>Hilfsstelle</sub> · s<sub>i</sub> / Σs &nbsp; (s = Schlüsselgröße, z. B. Stunden, m², kWh)</td></tr>
+</table>
+
+<p><b>Beispiel BAB</b> (Anbauverfahren; der technische Dienst wird nach geleisteten Stunden 1 : 8 : 2 : 1 umgelegt):</p>
+<table>
+<tr><th>€</th><th class="c">Techn. Dienst</th><th class="c">Material</th><th class="c">Fertigung</th><th class="c">Verwaltung</th><th class="c">Vertrieb</th></tr>
+<tr><td>Primäre Gemeinkosten (Summe 180 000)</td><td class="c">12 000</td><td class="c">18 000</td><td class="c">96 000</td><td class="c">36 000</td><td class="c">18 000</td></tr>
+<tr><td>Umlage technischer Dienst</td><td class="c">−12 000</td><td class="c">1 000</td><td class="c">8 000</td><td class="c">2 000</td><td class="c">1 000</td></tr>
+<tr><th>Ist-Gemeinkosten Hauptstellen</th><th class="c">0</th><th class="c">19 000</th><th class="c">104 000</th><th class="c">38 000</th><th class="c">19 000</th></tr>
+<tr><td>Zuschlagsbasis</td><td class="c">–</td><td class="c">MEK 190 000</td><td class="c">FLK 80 000</td><td class="c">HKU 380 000</td><td class="c">HKU 380 000</td></tr>
+<tr><th>Ist-Zuschlagssatz</th><th class="c">–</th><th class="c">10 %</th><th class="c">130 %</th><th class="c">10 %</th><th class="c">5 %</th></tr>
+<tr><td>Normalzuschlagssatz (Vorgabe)</td><td class="c">–</td><td class="c">9 %</td><td class="c">135 %</td><td class="c">10 %</td><td class="c">6 %</td></tr>
+<tr><td>Normal-Gemeinkosten</td><td class="c">–</td><td class="c">17 100</td><td class="c">108 000</td><td class="c">38 210</td><td class="c">22 926</td></tr>
+<tr><th>Über- (+) / Unterdeckung (−)</th><th class="c">–</th><th class="c">−1 900</th><th class="c">+4 000</th><th class="c">+210</th><th class="c">+3 926</th></tr>
+</table>
+<p class="small">Herstellkosten der Erzeugung HK<sub>E</sub> = 190 000 + 19 000 + 80 000 + 104 000 = 393 000 €; der Lagerbestand an fertigen und unfertigen Erzeugnissen stieg um 13 000 € → Herstellkosten des Umsatzes HKU = 380 000 €. Verwaltungs- und Vertriebsgemeinkosten werden auf die HKU bezogen, weil nur verkaufte Erzeugnisse sie tragen sollen. Normal-HKU = 190 000 + 17 100 + 80 000 + 108 000 − 13 000 = 382 100 €. Summe Überdeckung +6 236 €.</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Herstellkosten der Erzeugung</td><td class="f">HK<sub>E</sub> = MEK + MGK + FLK + FGK (+ SEKF)</td><td>Fertigungsstellen ggf. mit Maschinenstundensatz</td></tr>
+<tr><td>Herstellkosten des Umsatzes</td><td class="f">HKU = HK<sub>E</sub> − Bestandsmehrung + Bestandsminderung</td><td>Bestand an fertigen und unfertigen Erzeugnissen</td></tr>
+<tr><td>Zuschlag Verwaltung / Vertrieb</td><td class="f">z = VwGK (bzw. VtGK) / HKU · 100 %</td><td>übrige Zuschläge siehe „Kalkulation und Investitionsrechnung“</td></tr>
+<tr><td>Über-/Unterdeckung</td><td class="f">D = Ist-Basis · z<sub>normal</sub> / 100 % − Ist-GK</td><td>D &gt; 0 Überdeckung: es wurde mehr verrechnet als angefallen</td></tr>
+<tr><td>Umsatzergebnis</td><td class="f">UE = Umsatzerlöse − Selbstkosten des Umsatzes (normal)</td><td>Ergebnis der Kalkulation mit Normalkosten</td></tr>
+<tr><td>Betriebsergebnis</td><td class="f">BE = UE + Überdeckung − Unterdeckung</td><td>entspricht Erlöse − Ist-Selbstkosten</td></tr>
+</table>
+<p><b>Ergebnis zum Beispiel:</b> Umsatzerlöse 450 000 €. Selbstkosten normal = 382 100 + 38 210 + 22 926 = 443 236 € → Umsatzergebnis 6 764 €; + Überdeckung 6 236 € → <b>Betriebsergebnis 13 000 €</b>. Kontrolle mit Istkosten: 450 000 − (380 000 + 38 000 + 19 000) = 13 000 €.</p>
+
+<h3>Kostenträgerstückrechnung ohne Zuschläge</h3>
+<table>
+<tr><th>Verfahren</th><th>Formel</th><th>Einsatz</th></tr>
+<tr><td>Einstufige Divisionskalkulation</td><td class="f">k = K / x</td><td>ein Produkt, keine Lagerbestandsänderung</td></tr>
+<tr><td>Zweistufige Divisionskalkulation</td><td class="f">k = HK / x<sub>prod</sub> + VwVt / x<sub>abges</sub></td><td>ein Produkt, Produktions- und Absatzmenge verschieden</td></tr>
+<tr><td>Äquivalenzziffernkalkulation</td><td class="f">k<sub>i</sub> = K / Σ(x<sub>j</sub> · a<sub>j</sub>) · a<sub>i</sub></td><td>Sorten eines Grundprodukts (Bleche verschiedener Dicke, Drahtsorten); a = Kostenverhältnis zur Einheitssorte (a = 1)</td></tr>
+</table>
+<p><b>Beispiele:</b> HK 360 000 € für 12 000 produzierte Stück, VwVt 54 000 € für 10 000 verkaufte Stück → k = 30,00 + 5,40 = <b>35,40 €/Stück</b>.<br>
+Gesamtkosten 105 000 €; Sorte 1: 2 000 Stück, a = 1; Sorte 2: 1 000 Stück, a = 1,5 → 3 500 Recheneinheiten, 30 €/RE → <b>k<sub>1</sub> = 30 €, k<sub>2</sub> = 45 €</b>.</p>
+
+<h3>Ist-, Normal- und Plankosten, Abweichungen</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Kostenrechnungssysteme</th></tr>
+<tr><td>Istkosten</td><td>tatsächlich angefallen, vergangenheitsbezogen; schwankende Zuschläge</td></tr>
+<tr><td>Normalkosten</td><td>Durchschnitt mehrerer Perioden; stabile Zuschläge für die Angebotskalkulation; Abweichung = Über-/Unterdeckung</td></tr>
+<tr><td>Plankosten</td><td>vorausgeplant je Kostenstelle und Bezugsgröße; Grundlage der Kostenkontrolle</td></tr>
+<tr><td>flexibel</td><td>Plankosten in fixe und variable Anteile getrennt (Sollkosten)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Flexible Plankostenrechnung (Vollkosten)</th></tr>
+<tr><td>Sollkosten</td><td class="f">K<sub>soll</sub> = K<sub>f</sub> + K<sub>v,plan</sub> · B<sub>ist</sub> / B<sub>plan</sub></td></tr>
+<tr><td>Verrechnete Plankosten</td><td class="f">K<sub>verr</sub> = K<sub>plan</sub> · B<sub>ist</sub> / B<sub>plan</sub></td></tr>
+<tr><td>Verbrauchsabweichung</td><td class="f">VA = K<sub>ist</sub> − K<sub>soll</sub></td></tr>
+<tr><td>Beschäftigungsabweichung</td><td class="f">BA = K<sub>soll</sub> − K<sub>verr</sub> = K<sub>f</sub> · (1 − B<sub>ist</sub> / B<sub>plan</sub>)</td></tr>
+</table>
+</div>
+<p class="small">K<sub>ist</sub> zu Planpreisen bewertet; Preisabweichungen werden vorher getrennt. Die Verbrauchsabweichung verantwortet der Kostenstellenleiter, die Beschäftigungsabweichung entsteht durch nicht genutzte Kapazität (Leerkosten). Manche Lehrwerke rechnen BA mit umgekehrtem Vorzeichen (verrechnete Plankosten − Sollkosten); Vorzeichen in Aufgaben daher immer verbal deuten.</p>
+<p><b>Beispiel:</b> Kostenstelle Fräserei, Planbeschäftigung 1 000 h, Plankosten 100 000 € (davon fix 40 000 €), Ist-Beschäftigung 800 h, Istkosten 91 000 €.<br>
+K<sub>soll</sub> = 40 000 + 60 000 · 0,8 = 88 000 €; K<sub>verr</sub> = 100 000 · 0,8 = 80 000 €.<br>
+Verbrauchsabweichung 91 000 − 88 000 = <b>3 000 € (unwirtschaftlich)</b>; Beschäftigungsabweichung 88 000 − 80 000 = <b>8 000 € Leerkosten</b> (= 40 000 · 0,2); Gesamtabweichung 11 000 €.</p>
+<p class="small">Eigene Zusammenstellung nach allgemeiner Kosten- und Leistungsrechnung (Lehrbuchstandard); Vorzeichenkonvention der Abweichungen wie Haufe-Lexikon. Alle Zahlen frei gewählt und mit Python nachgerechnet.</p>

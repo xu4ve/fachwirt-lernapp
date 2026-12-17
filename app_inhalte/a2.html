@@ -1,0 +1,143 @@
+<h2 class="pb">SPS-Grundlagen (IEC 61131-3)</h2>
+<p class="small">Die Kurzübersicht (Operanden, Sprachen, SR/RS, Flanken) steht im Kapitel „Elektrische und elektronische Bauelemente“, die vollständigen Wahrheitstabellen aller Grundfunktionen im Kapitel „Zahlensysteme und Logik“. Hier folgen Arbeitsweise, Sprachen, Datentypen, die Standardbausteine mit Zeitdiagrammen, Analogwerte und Rechner.</p>
+
+<h3>Zyklische Arbeitsweise</h3>
+<table>
+<tr><th class="c">Phase</th><th>Was passiert</th></tr>
+<tr><td class="c">1</td><td>Eingänge lesen: Signalzustände aller Eingänge werden in das <b>Prozessabbild der Eingänge</b> (PAE) kopiert</td></tr>
+<tr><td class="c">2</td><td>Programm bearbeiten: Anweisungen von oben nach unten, gerechnet wird nur mit dem Prozessabbild, Ergebnisse gehen in das <b>Prozessabbild der Ausgänge</b> (PAA)</td></tr>
+<tr><td class="c">3</td><td>Ausgänge schreiben: PAA wird auf die Ausgangsbaugruppen übertragen</td></tr>
+<tr><td class="c">4</td><td>Betriebssystem: Kommunikation, Diagnose, Zykluszeitüberwachung (Watchdog), dann wieder Phase 1</td></tr>
+</table>
+<p class="small">Folge: Ein Eingangswechsel kurz nach dem Lesen wird erst im nächsten Zyklus erkannt; ungünstigster Fall also fast zwei Zyklen bis zum Ausgang (siehe Reaktionszeit). Wird ein Ausgang im Programm mehrfach beschrieben, gilt nur die letzte Zuweisung. Impulse kürzer als eine Zykluszeit können verloren gehen → schnelle Zählereingänge oder Alarmeingänge verwenden.</p>
+
+<h3>Programmiersprachen</h3>
+<table>
+<tr><th>Sprache</th><th>deutsch / englisch</th><th>Art</th><th>typischer Einsatz</th></tr>
+<tr><td>KOP</td><td>Kontaktplan / LD (Ladder Diagram)</td><td>grafisch: Stromlaufplan mit Kontakten und Spulen</td><td>einfache Verknüpfungen, Elektriker-nahe Darstellung</td></tr>
+<tr><td>FUP</td><td>Funktionsplan / FBD (Function Block Diagram)</td><td>grafisch: Kästen (&amp;, ≥1, SR, TON …) mit Linien</td><td>Verknüpfungen, Bausteinaufrufe, Regelung</td></tr>
+<tr><td>ST</td><td>Strukturierter Text / ST (bei Siemens SCL)</td><td>textuell, Pascal-ähnlich (IF, CASE, FOR, WHILE)</td><td>Berechnungen, Datenverarbeitung, Schrittketten mit CASE</td></tr>
+<tr><td>AS</td><td>Ablaufsprache / SFC (Sequential Function Chart)</td><td>grafisch: Schritte und Transitionen, GRAFCET-ähnlich</td><td>Ablaufsteuerungen</td></tr>
+<tr><td>AWL</td><td>Anweisungsliste / IL (Instruction List)</td><td>textuell, assemblerähnlich</td><td>nur noch Altanlagen: in Ausgabe 3 (2013) als veraltet markiert, in Ausgabe 4 (2025) entfallen</td></tr>
+</table>
+<p class="small">Nach IEC 61131-3 (Ausgaben 2013 und 2025, Inhaltsangaben und Sekundärquellen). Herstellerdialekte weichen ab (z. B. Siemens „S7-GRAPH“ für AS, „SCL“ für ST).</p>
+
+<h3>Elementare Datentypen (Auswahl)</h3>
+<table>
+<tr><th>Typ</th><th class="c">Bit</th><th>Wertebereich</th><th>Beispiel</th></tr>
+<tr><td>BOOL</td><td class="c">1</td><td>FALSE / TRUE (0 / 1)</td><td>Eingang, Merker</td></tr>
+<tr><td>BYTE / WORD / DWORD</td><td class="c">8 / 16 / 32</td><td>Bitfolge (keine Zahl), hex 16#FF</td><td>Statuswort, Maskieren</td></tr>
+<tr><td>USINT / UINT / UDINT</td><td class="c">8 / 16 / 32</td><td>0 … 255 / 0 … 65 535 / 0 … 4 294 967 295</td><td>Stückzahl</td></tr>
+<tr><td>SINT / INT / DINT</td><td class="c">8 / 16 / 32</td><td>−128 … 127 / −32 768 … 32 767 / −2 147 483 648 … 2 147 483 647</td><td>Analog-Rohwert (INT)</td></tr>
+<tr><td>REAL / LREAL</td><td class="c">32 / 64</td><td>Gleitkomma, ca. 7 bzw. 15 gültige Stellen</td><td>skalierte Messwerte</td></tr>
+<tr><td>TIME</td><td class="c">32 (meist)</td><td>Zeitdauer, z. B. T#2s, T#1m30s, T#500ms</td><td>Zeitvorgabe PT</td></tr>
+<tr><td>STRING</td><td class="c">–</td><td>Zeichenkette</td><td>Meldetext</td></tr>
+</table>
+<p class="small">Wertebereiche aus der Bitbreite berechnet (Zweierkomplement: −2<sup>n−1</sup> … 2<sup>n−1</sup> − 1). Adressierung nach IEC: %I (Eingang), %Q (Ausgang), %M (Merker), Bit-Adresse Byte.Bit, z. B. %I2.5; Wort %IW64. Deutsche Siemens-Mnemonik: E, A, M.</p>
+
+<h3>Grundverknüpfungen in KOP, FUP und ST</h3>
+<table>
+<tr><th>Funktion</th><th>KOP</th><th>FUP</th><th>ST</th><th class="c">00</th><th class="c">01</th><th class="c">10</th><th class="c">11</th></tr>
+<tr><td>UND</td><td>Schließer in Reihe</td><td>&amp;</td><td>Q := A AND B;</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="c">1</td></tr>
+<tr><td>ODER</td><td>Schließer parallel</td><td>≥1</td><td>Q := A OR B;</td><td class="c">0</td><td class="c">1</td><td class="c">1</td><td class="c">1</td></tr>
+<tr><td>XOR</td><td>A·¬B parallel zu ¬A·B</td><td>=1</td><td>Q := A XOR B;</td><td class="c">0</td><td class="c">1</td><td class="c">1</td><td class="c">0</td></tr>
+<tr><td>UND-NICHT</td><td>Schließer A, Öffnerkontakt B</td><td>&amp; mit Negationskreis an B</td><td>Q := A AND NOT B;</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td class="c">0</td></tr>
+<tr><td>NICHT</td><td>Öffnerkontakt (abfragend)</td><td>Negationskreis</td><td>Q := NOT A;</td><td colspan="4" class="c">A = 0 → 1; A = 1 → 0</td></tr>
+</table>
+<p class="small">Spalten 00 … 11 = Zustände von A und B. <b>Achtung Öffner:</b> Ein im Feld als Öffner verdrahteter Taster (z. B. Stopp, Not-Halt-Hilfskontakt) liefert im Ruhezustand 1. Im Programm wird er deshalb mit einem <i>Schließer</i>-Symbol abgefragt („1 = nicht betätigt“). So führt ein Drahtbruch zur sicheren Abschaltung.</p>
+
+<h3>Speicher (Flipflops) und Flanken</h3>
+<div class="two">
+<table>
+<tr><th class="c">S</th><th class="c">R</th><th class="c">Q bei SR (setzdominant)</th><th class="c">Q bei RS (rücksetzdominant)</th></tr>
+<tr><td class="c">0</td><td class="c">0</td><td class="c">bleibt</td><td class="c">bleibt</td></tr>
+<tr><td class="c">1</td><td class="c">0</td><td class="c">1</td><td class="c">1</td></tr>
+<tr><td class="c">0</td><td class="c">1</td><td class="c">0</td><td class="c">0</td></tr>
+<tr><td class="c">1</td><td class="c">1</td><td class="c">1</td><td class="c">0</td></tr>
+</table>
+<table>
+<tr><th>Baustein</th><th>Ausgang Q</th></tr>
+<tr><td>R_TRIG (positive Flanke)</td><td>für genau einen Zyklus 1, wenn CLK von 0 auf 1 wechselt</td></tr>
+<tr><td>F_TRIG (negative Flanke)</td><td>für genau einen Zyklus 1, wenn CLK von 1 auf 0 wechselt</td></tr>
+<tr><td>ST-Kurzform</td><td>Flankenmerker: Q := A AND NOT A_alt; A_alt := A;</td></tr>
+</table>
+</div>
+<p class="small">In IEC 61131-3 heißt der dominante Eingang S1 (bei SR) bzw. R1 (bei RS). Für Abschaltfunktionen (Stopp, Störung) wird der rücksetzdominante Speicher verwendet. Bei Spannungsausfall verliert ein normaler Speicher seinen Zustand, „remanente“ Merker behalten ihn – für Anlaufverhalten bewusst wählen.</p>
+
+<h3>Zeitglieder TON, TOF, TP</h3>
+<div class="figs f3">
+<figure class="w3"><svg viewBox="0 0 315 105"><g class="s">
+<text x="3" y="30">IN</text><text x="3" y="72">Q</text>
+<text x="40" y="12">TON</text><text x="140" y="12">TOF</text><text x="245" y="12">TP</text>
+<path d="M18 38 H23 V26 H58 V38 H83 V26 H88 V38 H113"/>
+<path class="b" d="M18 80 H38 V68 H58 V80 H113"/>
+<path class="t d" d="M23 84 V88 M38 84 V88"/><text x="24" y="97">PT</text>
+<path d="M118 38 H123 V26 H158 V38 H183 V26 H188 V38 H213"/>
+<path class="b" d="M118 80 H123 V68 H173 V80 H183 V68 H203 V80 H213"/>
+<path class="t d" d="M158 84 V88 M173 84 V88"/><text x="159" y="97">PT</text>
+<path d="M218 38 H223 V26 H258 V38 H283 V26 H288 V38 H313"/>
+<path class="b" d="M218 80 H223 V68 H238 V80 H283 V68 H298 V80 H313"/>
+<path class="t d" d="M223 84 V88 M238 84 V88"/><text x="224" y="97">PT</text>
+</g></svg>Zeitdiagramme: langer und kurzer Eingangsimpuls (kürzer als PT), eigene Skizze</figure>
+</div>
+<table>
+<tr><th>Baustein</th><th>Verhalten</th><th>kurzer Impuls am IN (&lt; PT)</th><th>typischer Einsatz</th></tr>
+<tr><td>TON Einschaltverzögerung</td><td>Q wird PT nach der steigenden Flanke von IN zu 1, fällt mit IN sofort ab</td><td>kein Ausgang</td><td>Entprellen, Wartezeit, Überwachungszeit</td></tr>
+<tr><td>TOF Ausschaltverzögerung</td><td>Q folgt IN sofort auf 1, bleibt nach der fallenden Flanke noch PT lang 1</td><td>Q verlängert auf Impuls + PT</td><td>Nachlauf (Lüfter, Späneförderer)</td></tr>
+<tr><td>TP Impuls</td><td>mit steigender Flanke von IN ist Q genau PT lang 1, unabhängig von der Impulsdauer am IN; während des Impulses nicht nachtriggerbar</td><td>Q trotzdem PT lang</td><td>fester Ansteuerimpuls, Schmierimpuls</td></tr>
+</table>
+<p class="small">Anschlüsse: IN (Start), PT (Vorgabe, Typ TIME), Q (Ausgang), ET (abgelaufene Zeit). Die Zeitgenauigkeit hängt von der Zykluszeit ab (Abweichung bis etwa eine Zykluszeit). Herstellerspezifische Zeiten (z. B. S5-Timer mit Zeitbasis 10 ms … 10 s) verhalten sich anders.</p>
+
+<h3>Zähler CTU, CTD, CTUD</h3>
+<table>
+<tr><th>Baustein</th><th>Eingänge</th><th>Verhalten</th><th>Ausgang Q</th></tr>
+<tr><td>CTU vorwärts</td><td>CU (Zählimpuls), R (Rücksetzen), PV (Vorgabe)</td><td>jede steigende Flanke an CU: CV := CV + 1; R setzt CV := 0</td><td>1, wenn CV ≥ PV</td></tr>
+<tr><td>CTD rückwärts</td><td>CD (Zählimpuls), LD (Laden), PV</td><td>LD lädt CV := PV; jede steigende Flanke an CD: CV := CV − 1</td><td>1, wenn CV ≤ 0</td></tr>
+<tr><td>CTUD vor/rück</td><td>CU, CD, R, LD, PV</td><td>beide Zählrichtungen; Ausgänge QU (CV ≥ PV) und QD (CV ≤ 0)</td><td>QU / QD</td></tr>
+</table>
+<p class="small">CV = aktueller Zählwert (INT). Die Bausteine erkennen nur Flanken, die in aufeinanderfolgenden Zyklen sichtbar sind: höchste Zählfrequenz etwa 1 / (2 · t<sub>Z</sub>) bei gleich langem Impuls und Pause. Für Drehgeber und schnelle Impulse eigene schnelle Zähler der Baugruppe verwenden (kHz-Bereich).</p>
+
+<h3>Analogwerte</h3>
+<div class="two">
+<table>
+<tr><th>Signal</th><th class="c">Rohwert Nennbereich</th></tr>
+<tr><td>0 … 10 V</td><td class="c">0 … 27 648</td></tr>
+<tr><td>± 10 V</td><td class="c">−27 648 … 27 648</td></tr>
+<tr><td>4 … 20 mA</td><td class="c">0 … 27 648</td></tr>
+<tr><td>0 … 20 mA</td><td class="c">0 … 27 648 (4 mA ≈ 5530)</td></tr>
+<tr><td>Überlauf, Drahtbruch (je nach Baugruppe)</td><td class="c">32 767</td></tr>
+</table>
+<table>
+<tr><th class="c">Bit n</th><th class="c">Stufen 2<sup>n</sup></th><th class="c">1 LSB bei 10 V</th><th class="c">relativ</th></tr>
+<tr><td class="c">8</td><td class="c">256</td><td class="c">39,1 mV</td><td class="c">0,39 %</td></tr>
+<tr><td class="c">10</td><td class="c">1 024</td><td class="c">9,77 mV</td><td class="c">0,098 %</td></tr>
+<tr><td class="c">12</td><td class="c">4 096</td><td class="c">2,44 mV</td><td class="c">0,024 %</td></tr>
+<tr><td class="c">14</td><td class="c">16 384</td><td class="c">0,61 mV</td><td class="c">0,006 %</td></tr>
+<tr><td class="c">16</td><td class="c">65 536</td><td class="c">0,15 mV</td><td class="c">0,0015 %</td></tr>
+</table>
+</div>
+<p class="small">Links: Darstellung bei Siemens S7 und ABB AC500 (Herstellerangaben, Foren-/Hilfeseiten), andere Hersteller nutzen z. B. 0 … 32 767 oder 0 … 4 095 (12 bit) – Handbuch der Baugruppe prüfen. Der Bereich über 27 648 bis knapp 32 511 dient als Übersteuerungsreserve. Rechts: eigene Rechnung (Q = Messbereich / 2<sup>n</sup>; manche Hersteller rechnen mit 2<sup>n</sup> − 1). Lebende-Null-Signal 4 … 20 mA: unter ca. 3,6 mA bzw. über ca. 21 mA liegt in der Regel ein Fehler vor (Drahtbruch, Kurzschluss).</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>maximale Reaktionszeit</td><td><span class="f">t<sub>R,max</sub> = t<sub>E</sub> + 2 · t<sub>Z</sub> + t<sub>A</sub></span></td><td>t<sub>E</sub> Eingangsverzögerung (typ. 2 – 5 ms, einstellbar), t<sub>A</sub> Ausgang + Stellglied (Magnetventil ca. 20 – 30 ms)</td></tr>
+<tr><td>Zykluszeit (Überschlag)</td><td><span class="f">t<sub>Z</sub> ≈ n · t<sub>B</sub> + t<sub>S</sub></span></td><td>n Anweisungen, t<sub>B</sub> mittlere Zeit je Anweisung (Datenblatt der CPU), t<sub>S</sub> Systemzeit</td></tr>
+<tr><td>höchste Zählfrequenz</td><td><span class="f">f<sub>max</sub> = 1 / (2 · t<sub>Z</sub>)</span></td><td>Impuls und Pause je mindestens ein Zyklus; Eingangsfilter muss kürzer sein</td></tr>
+<tr><td>Skalierung Rohwert</td><td><span class="f">x = x<sub>min</sub> + (R − R<sub>min</sub>) · (x<sub>max</sub> − x<sub>min</sub>) / (R<sub>max</sub> − R<sub>min</sub>)</span></td><td>allgemeine Geradengleichung; Umkehrung für Analogausgänge</td></tr>
+<tr><td>Wert je Digit</td><td><span class="f">Δx = (x<sub>max</sub> − x<sub>min</sub>) / N</span></td><td>N = Digits im Nennbereich (z. B. 27 648)</td></tr>
+<tr><td>A/D-Auflösung</td><td><span class="f">Q = U<sub>M</sub> / 2<sup>n</sup></span></td><td>U<sub>M</sub> Messbereich, n Bit</td></tr>
+<tr><td>Bürde 4 – 20 mA</td><td><span class="f">R<sub>L,max</sub> = (U<sub>B</sub> − U<sub>min</sub>) / I<sub>max</sub></span></td><td>Zweileiter-Messumformer; mit I<sub>max</sub> = 20 mA, bei Fehlerstrom bis 22 mA etwas weniger</td></tr>
+</table>
+<p class="small">Reaktionszeit-Ansatz nach Hochschul-Lehrmaterial (THM) und Hersteller-Handbuch „Zyklus- und Reaktionszeiten“; ein schneller Zyklus verkürzt die Reaktion nicht immer (interne Abläufe, Bus-Aktualisierung).</p>
+
+<h3>Rechenbeispiele</h3>
+<table>
+<tr><th>Aufgabe</th><th>Rechnung</th><th class="c">Ergebnis</th></tr>
+<tr><td>Reaktionszeit: t<sub>E</sub> = 3 ms, t<sub>Z</sub> = 10 ms, Ventil 25 ms</td><td>3 + 2 · 10 + 25</td><td class="c">48 ms</td></tr>
+<tr><td>Zählfrequenz bei t<sub>Z</sub> = 10 ms</td><td>1 / (2 · 0,010 s)</td><td class="c">50 Hz</td></tr>
+<tr><td>Temperatur −50 … 150 °C an 0 – 20-mA-Eingang, Sensor 4 – 20 mA, R = 16 589</td><td>−50 + (16 589 − 5 530) · 200 / (27 648 − 5 530)</td><td class="c">50 °C</td></tr>
+<tr><td>12-bit-Wandler, 0 – 10 V</td><td>10 V / 4 096</td><td class="c">2,44 mV</td></tr>
+<tr><td>Bürde: U<sub>B</sub> = 24 V, Messumformer braucht 12 V</td><td>(24 − 12) V / 0,020 A</td><td class="c">600 Ω</td></tr>
+<tr><td>Laufende Bitnummer von %I2.5</td><td>8 · 2 + 5</td><td class="c">21</td></tr>
+</table>

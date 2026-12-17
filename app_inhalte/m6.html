@@ -1,0 +1,79 @@
+<h2 class="pb">Federn</h2>
+
+<h3>Federarten und Einsatz</h3>
+<table>
+<tr><th>Federart</th><th>Belastung des Werkstoffs</th><th>typischer Einsatz</th></tr>
+<tr><td>Schraubendruckfeder</td><td>Torsion (Verdrehung) des Drahts</td><td>Ventile, Werkzeuge, Rückstellung, Kupplungen</td></tr>
+<tr><td>Schraubenzugfeder</td><td>Torsion; Windungen liegen mit innerer Vorspannung aneinander</td><td>Rückholfedern, Klappen, Waagen</td></tr>
+<tr><td>Schenkelfeder</td><td>Biegung</td><td>Scharniere, Klammern, Rückstellung von Hebeln</td></tr>
+<tr><td>Tellerfeder</td><td>Biegung des kegeligen Rings</td><td>große Kräfte bei kleinem Weg: Schnittwerkzeuge, Spannsysteme, Schraubensicherung</td></tr>
+<tr><td>Drehstabfeder</td><td>Torsion eines geraden Stabs</td><td>Fahrzeugfederung, Drehmoment-Messung</td></tr>
+</table>
+
+<h3>Federkennlinie und Schaltungen</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Federrate (Federsteifigkeit)</td><td><span class="f">R = F / s</span></td><td>N/mm; konstant bei linearer Kennlinie</td></tr>
+<tr><td>Reihenschaltung</td><td><span class="f">1/R<sub>ges</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + …</span></td><td>gleiche Kraft in allen Federn, Wege addieren sich; Gesamtfeder weicher</td></tr>
+<tr><td>Zwei Federn in Reihe</td><td><span class="f">R<sub>ges</sub> = R<sub>1</sub>·R<sub>2</sub> / (R<sub>1</sub> + R<sub>2</sub>)</span></td><td></td></tr>
+<tr><td>Parallelschaltung</td><td><span class="f">R<sub>ges</sub> = R<sub>1</sub> + R<sub>2</sub> + …</span></td><td>gleicher Weg, Kräfte addieren sich; Gesamtfeder härter</td></tr>
+<tr><td>Federarbeit</td><td><span class="f">W = F·s/2 = R·s²/2</span></td><td>mit R in N/mm und s in mm: W in J = R·s²/2000</td></tr>
+<tr><td>Zugfeder mit Vorspannung</td><td><span class="f">F = F<sub>0</sub> + R·s</span></td><td>F<sub>0</sub> = innere Vorspannkraft; erst darüber öffnen sich die Windungen</td></tr>
+</table>
+
+<h3>Zylindrische Schraubendruckfeder (Runddraht)</h3>
+<div class="figs">
+<figure class="t">
+<svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<path d="M40 30 L120 42 L40 54 L120 66 L40 78 L120 90 L40 102 L120 114 L40 126 L120 138 L40 150 L120 162" fill="none" stroke="#1240e0" stroke-width="4"/>
+<line x1="30" y1="24" x2="130" y2="24" stroke="#000" stroke-width="2"/>
+<line x1="30" y1="168" x2="130" y2="168" stroke="#000" stroke-width="2"/>
+<line x1="40" y1="182" x2="120" y2="182" stroke="#c00"/>
+<text x="80" y="196" text-anchor="middle" fill="#c00">D (mittlerer Ø)</text>
+<text x="128" y="100">d</text>
+<text x="80" y="16" text-anchor="middle">F</text>
+<line x1="80" y1="0" x2="80" y2="22" stroke="#000"/>
+</svg>
+<figcaption>D = mittlerer Windungsdurchmesser, d = Drahtdurchmesser</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Federrate</td><td><span class="f">R = G·d<sup>4</sup> / (8·D³·n)</span></td><td>G = Schubmodul, n = Anzahl federnder Windungen</td></tr>
+<tr><td>Federkraft</td><td><span class="f">F = G·d<sup>4</sup>·s / (8·D³·n)</span></td><td>s = Federweg</td></tr>
+<tr><td>Wickelverhältnis</td><td><span class="f">w = D / d</span></td><td>kaltgeformte Federn üblich 4 … 12</td></tr>
+<tr><td>Schubspannung (ideell)</td><td><span class="f">τ = 8·F·D / (π·d³)</span></td><td>für statische Auslegung</td></tr>
+<tr><td>Schubspannung korrigiert</td><td><span class="f">τ<sub>k</sub> = k·τ</span></td><td>für schwingende Belastung; berücksichtigt höhere Spannung an der Windungsinnenseite</td></tr>
+<tr><td>Spannungsbeiwert (Bergsträsser)</td><td><span class="f">k = (w + 0,5) / (w − 0,75)</span></td><td>siehe Tabelle</td></tr>
+<tr><td>Gesamtwindungen</td><td><span class="f">n<sub>t</sub> = n + 2</span></td><td>je Ende eine angelegte, nicht federnde Windung (kaltgeformt)</td></tr>
+<tr><td>Blocklänge (Enden geschliffen)</td><td><span class="f">L<sub>c</sub> ≈ n<sub>t</sub>·d</span></td><td>Richtwert; ungeschliffene Enden ergeben eine größere Blocklänge</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th class="c">w = D/d</th><th class="c">4</th><th class="c">5</th><th class="c">6</th><th class="c">7</th><th class="c">8</th><th class="c">9</th><th class="c">10</th><th class="c">12</th></tr>
+<tr><td class="c">k</td><td class="c">1,38</td><td class="c">1,29</td><td class="c">1,24</td><td class="c">1,20</td><td class="c">1,17</td><td class="c">1,15</td><td class="c">1,14</td><td class="c">1,11</td></tr>
+</table>
+<table>
+<tr><th>Werkstoff</th><th class="c">G in N/mm² (ca.)</th></tr>
+<tr><td>Federstahldraht EN 10270-1 (patentiert gezogen)</td><td class="c">81 500</td></tr>
+<tr><td>nichtrostender Federdraht 1.4310</td><td class="c">ca. 70 000</td></tr>
+</table>
+</div>
+<p class="small">k nach der Formel von Bergsträsser berechnet. G-Werte nach Herstellerangaben (Normfeder-Katalog) und EN 13906-1, Richtwerte. Zulässige Schubspannung bei ruhender Last als Richtwert ca. 0,5·R<sub>m</sub> des Drahts; R<sub>m</sub> hängt stark vom Drahtdurchmesser ab (dünner Draht ist fester) und wird dem Werkstoffdatenblatt entnommen. Die Feder sollte nicht dauerhaft auf Block gehen.</p>
+
+<h3>Tellerfedern schichten</h3>
+<table>
+<tr><th>Anordnung</th><th>Wirkung</th><th>Formel (n Teller je Paket, i Pakete)</th></tr>
+<tr><td>Federpaket (gleichsinnig geschichtet)</td><td>Kraft vervielfacht, Weg wie Einzelteller</td><td><span class="f">F<sub>ges</sub> ≈ n·F<sub>1</sub>;  s<sub>ges</sub> = s<sub>1</sub></span></td></tr>
+<tr><td>Federsäule (wechselsinnig)</td><td>Weg vervielfacht, Kraft wie Einzelteller bzw. Paket</td><td><span class="f">s<sub>ges</sub> = i·s<sub>1</sub>;  F<sub>ges</sub> = F<sub>Paket</sub></span></td></tr>
+<tr><td>Unbelastete Säulenlänge</td><td></td><td><span class="f">L<sub>0</sub> = i·(l<sub>0</sub> + (n − 1)·t)</span></td></tr>
+</table>
+<p class="small">l<sub>0</sub> = Bauhöhe des unbelasteten Einzeltellers, t = Tellerdicke. Die Kennlinie einer Tellerfeder ist meist nicht linear; im Paket erhöht Reibung zwischen den Tellern die Kraft beim Belasten und senkt sie beim Entlasten. Genaue Kraftwerte nur aus Herstellertabellen.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Druckfeder:</b> d = 3 mm, D = 24 mm, n = 8, Federstahl G = 81 500 N/mm², Federweg s = 20 mm.<br>
+<span class="f">R = 81 500·3<sup>4</sup> / (8·24³·8) = 7,46 N/mm</span>;  <span class="f">F = R·s = 149 N</span>;  Federarbeit <span class="f">W = 7,46·20²/2000 = 1,49 J</span>.<br>
+w = 24/3 = 8 → k = 1,17; <span class="f">τ = 8·149·24 / (π·3³) = 338 N/mm²</span>, <span class="f">τ<sub>k</sub> = 1,17·338 ≈ 396 N/mm²</span>.<br>
+Gesamtwindungen n<sub>t</sub> = 10, Blocklänge L<sub>c</sub> ≈ 10·3 = 30 mm.</p>
+<p><b>2. Schaltung:</b> Federn mit R<sub>1</sub> = 10 N/mm und R<sub>2</sub> = 15 N/mm in Reihe: <span class="f">R<sub>ges</sub> = 10·15/(10 + 15) = 6 N/mm</span>; parallel: 25 N/mm.<br>
+Tellerfedersäule aus i = 6 Paketen zu je n = 2 Tellern (t = 2 mm, l<sub>0</sub> = 2,8 mm): <span class="f">L<sub>0</sub> = 6·(2,8 + 1·2) = 28,8 mm</span>.</p>

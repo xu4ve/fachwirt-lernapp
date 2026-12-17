@@ -1,0 +1,146 @@
+<h2 class="pb">Sensorik</h2>
+<p class="small">Die Kurzliste der Sensorarten steht im Kapitel „Elektrische und elektronische Bauelemente“. Dieses Kapitel ergänzt Schaltabstände, Reduktionsfaktoren, Anschlusstechnik, Drehgeber und Rechner.</p>
+
+<h3>Binäre Sensoren im Überblick</h3>
+<table>
+<tr><th>Sensor</th><th>Wirkprinzip</th><th>erkennt</th><th>Schaltabstand / Reichweite (Richtwerte)</th><th>Hinweise</th></tr>
+<tr><td>induktiv</td><td>hochfrequentes Magnetfeld, Wirbelströme im Metall dämpfen den Schwingkreis</td><td>nur Metalle</td><td>ca. 1 – 40 mm</td><td>robust, verschleißfrei, unempfindlich gegen Schmutz und Öl; andere Metalle als Stahl mit Reduktionsfaktor</td></tr>
+<tr><td>kapazitiv</td><td>elektrisches Streufeld, Objekt ändert die Kapazität</td><td>fast alle Stoffe (Metall, Kunststoff, Flüssigkeit, Granulat)</td><td>ca. 1 – 30 mm, meist einstellbar</td><td>Füllstand auch durch Behälterwand; empfindlich gegen Feuchte und Anhaftungen</td></tr>
+<tr><td>optisch</td><td>Lichtsender und Empfänger (Rotlicht, Infrarot, Laser)</td><td>fast alle Objekte</td><td>Taster bis ca. 2 m, Reflexion bis ca. 15 m, Einweg bis über 50 m</td><td>Verschmutzung der Optik; glänzende und durchsichtige Objekte kritisch</td></tr>
+<tr><td>Ultraschall</td><td>Schallimpuls, Laufzeit des Echos</td><td>Feststoffe, Flüssigkeiten, auch transparent</td><td>ca. 20 mm – 8 m</td><td>Blindzone direkt vor dem Sensor; Temperatur beeinflusst die Schallgeschwindigkeit</td></tr>
+<tr><td>magnetisch (Reed, magnetoresistiv)</td><td>Dauermagnet schließt Reedkontakt bzw. ändert Widerstand</td><td>Magnet (z. B. im Zylinderkolben)</td><td>wenige mm bis cm</td><td>Zylinderschalter in der Nut; Reed: mechanischer Kontakt, Prellen, begrenzter Strom</td></tr>
+<tr><td>mechanisch (Positionsschalter)</td><td>Betätigung über Stößel/Rolle</td><td>jedes Objekt mit Kraft</td><td>Berührung</td><td>zwangsöffnende Kontakte für Sicherheitsfunktionen</td></tr>
+</table>
+<p class="small">Reichweiten sind grobe Richtwerte aus Herstellerprogrammen (Fachwissen); maßgebend ist das Datenblatt.</p>
+
+<h3>Schaltabstände (induktiv, kapazitiv)</h3>
+<div class="two">
+<table>
+<tr><th>Begriff</th><th>Bedeutung</th><th class="c">Bereich</th></tr>
+<tr><td>S<sub>n</sub> Nennschaltabstand</td><td>Kennwert ohne Toleranzen, mit Normmessplatte</td><td class="c">–</td></tr>
+<tr><td>S<sub>r</sub> realer Schaltabstand</td><td>am einzelnen Gerät bei Nennspannung und 23 °C gemessen (Exemplarstreuung)</td><td class="c">0,9 … 1,1 · S<sub>n</sub></td></tr>
+<tr><td>S<sub>u</sub> nutzbarer Schaltabstand</td><td>zusätzlich über Temperatur- und Spannungsbereich (± 10 % von S<sub>r</sub>)</td><td class="c">0,81 … 1,21 · S<sub>n</sub></td></tr>
+<tr><td>S<sub>a</sub> gesicherter Schaltabstand</td><td>Bereich, in dem der Sensor unter allen zulässigen Bedingungen sicher schaltet</td><td class="c">0 … 0,81 · S<sub>n</sub></td></tr>
+<tr><td>Hysterese</td><td>Unterschied zwischen Ein- und Rückschaltpunkt</td><td class="c">meist ≤ 20 % von S<sub>r</sub></td></tr>
+</table>
+<table>
+<tr><th>Bauform</th><th class="c">S<sub>n</sub> bündig</th><th class="c">S<sub>n</sub> nicht bündig</th></tr>
+<tr><td>M8</td><td class="c">1,5 mm</td><td class="c">2,5 mm</td></tr>
+<tr><td>M12</td><td class="c">2 mm</td><td class="c">4 mm</td></tr>
+<tr><td>M18</td><td class="c">5 mm</td><td class="c">8 mm</td></tr>
+<tr><td>M30</td><td class="c">10 mm</td><td class="c">15 mm</td></tr>
+<tr><td colspan="3">Geräte mit „erhöhtem Schaltabstand“ erreichen etwa das 1,5- bis 3-Fache.</td></tr>
+</table>
+</div>
+<p class="small">Begriffe nach EN 60947-5-2, Bereiche bestätigt durch Hersteller-Wissensseiten (Baumer) und ein ABB-Dokument. Normmessplatte: quadratisch, 1 mm dick, Baustahl S235 (früher St 37); Kantenlänge gleich dem Durchmesser der aktiven Fläche oder 3 · S<sub>n</sub>, je nachdem was größer ist (Fachwissen, offen). S<sub>n</sub>-Tabelle: Richtwerte für zylindrische Standardgeräte (Fachwissen, offen). Für die Auslegung gilt: Objekt <b>innerhalb S<sub>a</sub></b> anordnen.</p>
+
+<h3>Reduktionsfaktoren induktiver Sensoren</h3>
+<table>
+<tr><th>Werkstoff</th><th class="c">Faktor k (Bereich)</th><th class="c">typischer Wert</th><th class="c">Beispiel S<sub>n</sub> = 8 mm</th></tr>
+<tr><td>Baustahl (Bezug)</td><td class="c">1</td><td class="c">1</td><td class="c">8 mm</td></tr>
+<tr><td>nichtrostender Stahl</td><td class="c">0,6 … 1,0</td><td class="c">0,7</td><td class="c">5,6 mm</td></tr>
+<tr><td>Messing</td><td class="c">0,35 … 0,50</td><td class="c">0,5</td><td class="c">4 mm</td></tr>
+<tr><td>Aluminium</td><td class="c">0,30 … 0,45</td><td class="c">0,4</td><td class="c">3,2 mm</td></tr>
+<tr><td>Kupfer</td><td class="c">0,25 … 0,45</td><td class="c">0,3</td><td class="c">2,4 mm</td></tr>
+</table>
+<p class="small">Bereiche nach Baumer (Know-how-Seite), typische Werte nach ifm; beide Herstellerangaben, daher Richtwerte. Es gibt „Faktor-1-Sensoren“, die alle Metalle mit gleichem Abstand erkennen. Kleinere Objekte als die Normmessplatte und dünne Folien verringern den Schaltabstand zusätzlich; austenitischer Edelstahl liegt je nach Sorte am unteren Ende.</p>
+
+<h3>Kapazitive Sensoren: Einfluss des Werkstoffs</h3>
+<table>
+<tr><th>Stoff</th><th class="c">Permittivitätszahl ε<sub>r</sub> (Richtwert)</th><th>Erkennbarkeit</th></tr>
+<tr><td>Luft</td><td class="c">1</td><td>Bezug (kein Signal)</td></tr>
+<tr><td>Öl, Benzin, Polyethylen, PTFE</td><td class="c">2 – 2,5</td><td>schwach, Empfindlichkeit hoch einstellen</td></tr>
+<tr><td>PVC, Papier, Holz (trocken)</td><td class="c">2 – 7</td><td>mittel</td></tr>
+<tr><td>Glas, Porzellan</td><td class="c">5 – 10</td><td>gut</td></tr>
+<tr><td>Wasser, wässrige Medien</td><td class="c">ca. 80</td><td>sehr gut (auch durch Kunststoffwand)</td></tr>
+<tr><td>Metalle (geerdet)</td><td class="c">–</td><td>sehr gut, wie Faktor 1</td></tr>
+</table>
+<p class="small">ε<sub>r</sub>-Werte physikalische Richtwerte (Fachwissen). Je größer ε<sub>r</sub>, desto größer der Schaltabstand; Feinabgleich am Potentiometer bzw. per Teach-in.</p>
+
+<h3>Optische Sensoren</h3>
+<table>
+<tr><th>Bauart</th><th>Aufbau</th><th>schaltet, wenn</th><th>Eignung</th></tr>
+<tr><td>Einweglichtschranke</td><td>Sender und Empfänger getrennt gegenüber</td><td>Strahl unterbrochen</td><td>größte Reichweite, sicher bei Verschmutzung; zwei Geräte verdrahten</td></tr>
+<tr><td>Reflexionslichtschranke</td><td>Sender und Empfänger in einem Gehäuse, Reflektor gegenüber</td><td>Strahl unterbrochen</td><td>einseitige Verdrahtung; mit Polarisationsfilter auch für glänzende Objekte</td></tr>
+<tr><td>Reflexionslichttaster (energetisch)</td><td>Objekt wirft Licht zurück</td><td>Licht vom Objekt empfangen</td><td>kein Reflektor nötig; Reichweite hängt von Farbe und Oberfläche ab</td></tr>
+<tr><td>Taster mit Hintergrundausblendung</td><td>Triangulation (Winkel des Rücklichts)</td><td>Objekt innerhalb eingestellter Tastweite</td><td>fast farbunabhängig, Hintergrund wird ignoriert</td></tr>
+<tr><td>Lichtleiter, Lichtgitter</td><td>Glasfaser bzw. viele Strahlen</td><td>je nach Auswertung</td><td>enge Einbauräume / Flächenüberwachung (Sicherheitslichtgitter nach eigener Norm)</td></tr>
+</table>
+<p class="small">Hell-/Dunkelschaltung: hellschaltend = Ausgang aktiv bei Lichtempfang, dunkelschaltend = bei unterbrochenem Licht. Funktionsreserve: Verhältnis empfangene Lichtmenge zur Schaltschwelle; für den Dauerbetrieb meist ≥ 2 gefordert (Fachwissen, offen).</p>
+
+<h3>Anschluss: 3-Leiter PNP und NPN</h3>
+<div class="figs f3">
+<figure class="w3"><svg viewBox="0 0 300 118"><g class="s">
+<line class="b" x1="5" y1="12" x2="140" y2="12"/><text x="6" y="9">L+ (24 V)</text>
+<line class="b" x1="5" y1="106" x2="140" y2="106"/><text x="6" y="116">M (0 V)</text>
+<rect x="20" y="42" width="44" height="32"/><text x="30" y="56">PNP</text><text x="25" y="67">Sensor</text>
+<line x1="35" y1="12" x2="35" y2="42"/><text x="38" y="30">1 BN</text>
+<line x1="35" y1="74" x2="35" y2="106"/><text x="38" y="92">3 BU</text>
+<line x1="64" y1="58" x2="100" y2="58"/><text x="68" y="54">4 BK</text>
+<line x1="100" y1="58" x2="100" y2="68"/><rect x="94" y="68" width="12" height="22"/><line x1="100" y1="90" x2="100" y2="106"/>
+<text x="110" y="82">Last</text><text x="70" y="38">schaltet +24 V</text>
+<line class="b" x1="160" y1="12" x2="295" y2="12"/><text x="161" y="9">L+ (24 V)</text>
+<line class="b" x1="160" y1="106" x2="295" y2="106"/><text x="161" y="116">M (0 V)</text>
+<rect x="175" y="42" width="44" height="32"/><text x="185" y="56">NPN</text><text x="180" y="67">Sensor</text>
+<line x1="190" y1="12" x2="190" y2="42"/><text x="193" y="30">1 BN</text>
+<line x1="190" y1="74" x2="190" y2="106"/><text x="193" y="92">3 BU</text>
+<line x1="219" y1="58" x2="255" y2="58"/><text x="223" y="54">4 BK</text>
+<line x1="255" y1="12" x2="255" y2="24"/><rect x="249" y="24" width="12" height="22"/><line x1="255" y1="46" x2="255" y2="58"/>
+<text x="265" y="38">Last</text><text x="222" y="86">schaltet 0 V</text>
+</g></svg>Last am Ausgang: PNP gegen 0 V, NPN gegen +24 V (eigene Skizze)</figure>
+</div>
+<div class="two">
+<table>
+<tr><th class="c">Pin (M12/M8)</th><th>Aderfarbe</th><th>Funktion</th></tr>
+<tr><td class="c">1</td><td>BN braun</td><td>+ Versorgung (L+, 10 … 30 V DC)</td></tr>
+<tr><td class="c">3</td><td>BU blau</td><td>− Versorgung (M, 0 V)</td></tr>
+<tr><td class="c">4</td><td>BK schwarz</td><td>Schaltausgang (meist Schließer), auch IO-Link</td></tr>
+<tr><td class="c">2</td><td>WH weiß</td><td>zweiter Ausgang (z. B. Öffner, antivalent) oder Diagnose</td></tr>
+</table>
+<table>
+<tr><th>Merkmal</th><th>PNP (plusschaltend)</th><th>NPN (minusschaltend)</th></tr>
+<tr><td>Ausgang schaltet</td><td>L+ auf die Last</td><td>M auf die Last</td></tr>
+<tr><td>Last liegt zwischen</td><td>Ausgang und 0 V</td><td>+24 V und Ausgang</td></tr>
+<tr><td>passender SPS-Eingang</td><td>„sink“-Eingang (stromziehend) – in Europa üblich</td><td>„source“-Eingang – v. a. Asien</td></tr>
+</table>
+</div>
+<p class="small">Farben und Pinbelegung nach EN 60947-5-2 bzw. IEC 61076-2-101 (Fachwissen, deckt sich mit der Kurzangabe im Kapitel „Elektrische und elektronische Bauelemente“). 2-Leiter-Sensoren liegen in Reihe mit der Last: im gesperrten Zustand fließt ein Reststrom (ca. 1 mA), im durchgeschalteten Zustand fällt Spannung ab (einige Volt) – nur an dafür geeigneten Eingängen verwenden. Schließer (NO) = Ausgang aktiv bei Objekt; Öffner (NC) = Ausgang aktiv ohne Objekt.</p>
+
+<h3>Drehgeber</h3>
+<table>
+<tr><th>Bauart</th><th>Signal</th><th>Merkmale</th></tr>
+<tr><td>Inkrementalgeber</td><td>Spuren A und B (90° versetzt), Nullimpuls N (Z) einmal je Umdrehung</td><td>Drehrichtung aus der Phasenlage A/B; Zählung 1-, 2- oder 4-fach (alle Flanken); nach Spannungsausfall Referenzfahrt nötig</td></tr>
+<tr><td>Absolutgeber Singleturn</td><td>Codewort je Winkelstellung (oft Gray-Code), 2<sup>n</sup> Schritte</td><td>Position sofort nach dem Einschalten bekannt; Gray-Code ändert je Schritt nur ein Bit</td></tr>
+<tr><td>Absolutgeber Multiturn</td><td>zusätzlich Anzahl Umdrehungen (Getriebe oder batterielos/Wiegand)</td><td>Verfahrwege über viele Umdrehungen ohne Referenzfahrt</td></tr>
+<tr><td>Schnittstellen</td><td>TTL/RS-422 (5 V, Gegentakt), HTL (10 – 30 V), SSI, Feldbus, IO-Link</td><td>bei hohen Frequenzen und langen Leitungen RS-422 bzw. Gegentaktsignale</td></tr>
+</table>
+<p class="small">Eigene Zusammenstellung (Fachwissen). Die Zählbausteine der SPS (siehe Kapitel „SPS-Grundlagen“) sind für Gebersignale zu langsam – schnelle Zähler der Baugruppe oder Technologiemodule nehmen die Impulse auf.</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Schaltabstand Werkstoff</td><td><span class="f">s = k · S<sub>n</sub></span></td><td>k Reduktionsfaktor (Tabelle)</td></tr>
+<tr><td>gesicherter Schaltabstand</td><td><span class="f">S<sub>a</sub> = 0,81 · k · S<sub>n</sub></span></td><td>Obergrenze; Objekt näher anordnen</td></tr>
+<tr><td>Rückschaltabstand</td><td><span class="f">s<sub>aus</sub> = s<sub>ein</sub> · (1 + H)</span></td><td>H Hysterese als Anteil</td></tr>
+<tr><td>Schaltfrequenz bei Teilen auf dem Band</td><td><span class="f">f = v / (l + a)</span></td><td>muss unter der Schaltfrequenz des Sensors liegen</td></tr>
+<tr><td>Geberfrequenz</td><td><span class="f">f = n · z / 60</span></td><td>n in 1/min, z Impulse je Umdrehung</td></tr>
+<tr><td>Winkelauflösung inkremental / absolut</td><td><span class="f">Δφ = 360° / (z · q)</span> &nbsp; <span class="f">Δφ = 360° / 2<sup>n</sup></span></td><td>q = 1, 2 oder 4 (Flankenauswertung)</td></tr>
+<tr><td>Weg an der Spindel</td><td><span class="f">s = N · P / (z · q)</span></td><td>N gezählte Flanken, P Spindelsteigung</td></tr>
+<tr><td>Ultraschall-Abstand</td><td><span class="f">s = c · t / 2</span></td><td>t Laufzeit hin und zurück</td></tr>
+<tr><td>Schallgeschwindigkeit Luft</td><td><span class="f">c = 331,3 m/s · √(1 + ϑ / 273,15 °C)</span></td><td>≈ 331 + 0,6 · ϑ; bei 20 °C 343 m/s</td></tr>
+<tr><td>Lichtfleck</td><td><span class="f">D = d<sub>0</sub> + 2 · s · tan(α/2)</span></td><td>α voller Öffnungswinkel</td></tr>
+<tr><td>Funktionsreserve Einweg (grob)</td><td><span class="f">FR ≈ (s<sub>G</sub> / s)²</span></td><td>quadratisches Abstandsgesetz, nur Näherung für divergente Strahlen</td></tr>
+</table>
+<p class="small">Herleitungen eigene (Geometrie, Physik). Schallgeschwindigkeit aus der Gasgleichung für trockene Luft; Luftfeuchte erhöht c geringfügig.</p>
+
+<h3>Rechenbeispiele</h3>
+<table>
+<tr><th>Aufgabe</th><th>Rechnung</th><th class="c">Ergebnis</th></tr>
+<tr><td>M18 nicht bündig (S<sub>n</sub> = 8 mm), Aluminium-Fahne</td><td>s = 0,4 · 8; S<sub>a</sub> = 0,81 · 3,2</td><td class="c">3,2 mm; sicher ≤ 2,6 mm</td></tr>
+<tr><td>Teile 20 mm lang, Lücke 30 mm, Band 0,5 m/s</td><td>500 mm/s / 50 mm</td><td class="c">10 Hz</td></tr>
+<tr><td>Geber 1024 Imp./U bei 3000 1/min</td><td>3000 · 1024 / 60</td><td class="c">51,2 kHz</td></tr>
+<tr><td>dto., 4-fach-Auswertung, Spindel P = 5 mm</td><td>Δφ = 360° / 4096; Δs = 5 mm / 4096</td><td class="c">0,088°; 1,2 µm</td></tr>
+<tr><td>Ultraschall-Echo nach 2 ms bei 20 °C</td><td>343,2 m/s · 2 ms / 2</td><td class="c">343 mm</td></tr>
+<tr><td>Laser-Taster d<sub>0</sub> = 5 mm, α = 2°, s = 500 mm</td><td>5 + 2 · 500 · tan 1°</td><td class="c">22,5 mm</td></tr>
+<tr><td>Einweg, Grenzreichweite 20 m, Einsatz bei 8 m</td><td>(20 / 8)²</td><td class="c">FR ≈ 6</td></tr>
+</table>

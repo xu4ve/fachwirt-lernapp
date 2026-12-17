@@ -1,0 +1,42 @@
+<h2 class="pb">Materialbedarf, Bestellmenge und Terminierung</h2>
+<h3>Bedarfsarten</h3>
+<table>
+<tr><th>Art</th><th>Inhalt</th></tr>
+<tr><td>Primärbedarf</td><td>verkaufsfähige Erzeugnisse und Ersatzteile</td></tr>
+<tr><td>Sekundärbedarf</td><td>Baugruppen und Einzelteile, aus Stücklisten abgeleitet</td></tr>
+<tr><td>Tertiärbedarf</td><td>Hilfs- und Betriebsstoffe, Werkzeuge</td></tr>
+<tr><td>Zusatzbedarf</td><td>Aufschlag für Ausschuss und Schwund</td></tr>
+</table>
+<p><span class="f">Nettobedarf = Sekundärbedarf + Zusatzbedarf + Sicherheitsbestand + Reservierungen − Lagerbestand − Bestellbestand</span></p>
+<h3>Optimale Bestellmenge (Andler)</h3>
+<p><span class="f">q = √(200 · M · K<sub>B</sub> / (p · i))</span> mit M Jahresbedarf, K<sub>B</sub> Kosten je Bestellung, p Einstandspreis je Stück, i Lagerhaltungskostensatz in % pro Jahr. Größere Lose senken die Bestellkosten und erhöhen die Lagerkosten; im Optimum sind beide gleich hoch.</p>
+<h3>Terminierung</h3>
+<table>
+<tr><th>Art</th><th>Start</th><th>Ergebnis</th></tr>
+<tr><td>Vorwärtsterminierung</td><td>heutiger Starttermin</td><td>frühester Endtermin</td></tr>
+<tr><td>Rückwärtsterminierung</td><td>Liefertermin</td><td>spätester Starttermin</td></tr>
+</table>
+<h3>Verbrauchs- und bedarfsgesteuerte Disposition</h3>
+<table>
+<tr><th>Art</th><th>Grundlage</th><th>typisch für</th></tr>
+<tr><td>bedarfsgesteuert (deterministisch)</td><td>Produktionsprogramm und Stücklisten</td><td>teure A-Teile</td></tr>
+<tr><td>verbrauchsgesteuert (stochastisch)</td><td>Verbrauch der Vergangenheit, z. B. Bestellpunkt oder Bestellrhythmus</td><td>C-Teile, Hilfsstoffe</td></tr>
+</table>
+<h3>Prioritätsregeln für die Reihenfolge</h3>
+<table>
+<tr><th>Regel</th><th>zuerst wird bearbeitet</th><th>Wirkung</th></tr>
+<tr><td>KOZ (kürzeste Operationszeit)</td><td>Auftrag mit der kürzesten Bearbeitungszeit</td><td>kurze mittlere Durchlaufzeit, lange Aufträge warten</td></tr>
+<tr><td>LOZ (längste Operationszeit)</td><td>Auftrag mit der längsten Bearbeitungszeit</td><td>Engpass früh belegt</td></tr>
+<tr><td>FCFS (first come, first served)</td><td>zuerst eingetroffener Auftrag</td><td>einfach, gerecht</td></tr>
+<tr><td>Liefertermin / Schlupfzeit</td><td>frühester Termin bzw. kleinster Puffer</td><td>bessere Termintreue</td></tr>
+</table>
+<h3>Durchlaufzeit verkürzen</h3>
+<p><b>Überlappung:</b> Teilmengen gehen schon an den nächsten Arbeitsgang, bevor das ganze Los fertig ist. <b>Splittung:</b> Das Los wird auf mehrere gleiche Maschinen verteilt (zusätzliche Rüstzeit). Ein <b>GANTT-Diagramm</b> stellt die Belegung als Balken über der Zeit dar.</p>
+<h3>Baustellenfertigung, Ladungsträger, Konstruktionsarten</h3>
+<p><b>Baustellenfertigung:</b> Das Erzeugnis bleibt ortsfest, Personal und Betriebsmittel kommen dorthin (Großanlagen, Schiffe). <b>KLT</b> (Kleinladungsträger): genormte, stapelbare Kunststoffbehälter, passend zur Europalette, von Hand tragbar.</p>
+<table>
+<tr><th>Konstruktionsart</th><th>Inhalt</th></tr>
+<tr><td>Neukonstruktion</td><td>neues Lösungsprinzip</td></tr>
+<tr><td>Anpassungskonstruktion</td><td>Prinzip bleibt, Gestaltung wird an neue Anforderungen angepasst</td></tr>
+<tr><td>Variantenkonstruktion</td><td>Prinzip und Aufbau bleiben, nur Größen oder Anordnung ändern sich</td></tr>
+</table>

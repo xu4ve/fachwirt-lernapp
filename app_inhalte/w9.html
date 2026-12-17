@@ -1,0 +1,76 @@
+<h2 class="pb">Werkstoffprüfung</h2>
+
+<h3>Zugversuch (ISO 6892-1): Kennwerte und Formeln</h3>
+<p>Eine genormte Probe wird langsam bis zum Bruch gezogen. Aufgezeichnet werden Kraft F und Verlängerung ΔL. Aus dem Kraft-Verlängerungs-Diagramm bzw. Spannungs-Dehnungs-Diagramm liest man die Festigkeits- und Verformungskennwerte ab. Alle Spannungen beziehen sich auf den <b>Anfangsquerschnitt S<sub>0</sub></b>.</p>
+<table>
+<tr><th>Kennwert</th><th>Formel</th><th>Bedeutung</th></tr>
+<tr><td>Spannung</td><td class="f">σ = F / S<sub>0</sub></td><td>N/mm² (= MPa)</td></tr>
+<tr><td>Dehnung</td><td class="f">ε = ΔL / L<sub>0</sub> · 100 %</td><td>im elastischen Bereich gilt σ = E · ε</td></tr>
+<tr><td>Streckgrenze</td><td class="f">R<sub>eH</sub> = F<sub>eH</sub> / S<sub>0</sub></td><td>obere Streckgrenze bei Werkstoffen mit ausgeprägtem Fließen (z. B. Baustahl)</td></tr>
+<tr><td>0,2-%-Dehngrenze</td><td class="f">R<sub>p0,2</sub> = F<sub>p0,2</sub> / S<sub>0</sub></td><td>Spannung, bei der 0,2 % bleibende Dehnung zurückbleibt (Al, Cu, vergütete Stähle)</td></tr>
+<tr><td>Zugfestigkeit</td><td class="f">R<sub>m</sub> = F<sub>m</sub> / S<sub>0</sub></td><td>F<sub>m</sub> = Höchstkraft</td></tr>
+<tr><td>Bruchdehnung</td><td class="f">A = (L<sub>u</sub> − L<sub>0</sub>) / L<sub>0</sub> · 100 %</td><td>L<sub>u</sub> = Messlänge nach dem Bruch (Bruchstücke zusammengelegt)</td></tr>
+<tr><td>Brucheinschnürung</td><td class="f">Z = (S<sub>0</sub> − S<sub>u</sub>) / S<sub>0</sub> · 100 %</td><td>Rundprobe: Z = (1 − (d<sub>u</sub>/d<sub>0</sub>)²) · 100 %</td></tr>
+<tr><td>Gleichmaßdehnung</td><td class="f">A<sub>g</sub></td><td>bleibende Dehnung bei Höchstkraft, danach beginnt die Einschnürung</td></tr>
+<tr><td>E-Modul aus Messwerten</td><td class="f">E = F · L<sub>0</sub> / (S<sub>0</sub> · ΔL)</td><td>nur im geraden (elastischen) Teil der Kurve; Rechner „Verlängerung eines Stabes“</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Proportionalproben</th></tr>
+<tr><td>Kurze Probe</td><td class="f">L<sub>0</sub> = 5,65 · √S<sub>0</sub> (Rundprobe: L<sub>0</sub> = 5 · d<sub>0</sub>)</td></tr>
+<tr><td>Lange Probe</td><td class="f">L<sub>0</sub> = 11,3 · √S<sub>0</sub> (Rundprobe: L<sub>0</sub> = 10 · d<sub>0</sub>)</td></tr>
+<tr><td colspan="2" class="small">Bruchdehnungen sind nur bei gleicher Probenform vergleichbar. Ohne Zusatz gilt A für die kurze Probe; die lange Probe wird mit A<sub>11,3</sub> gekennzeichnet, nicht proportionale Proben z. B. mit A<sub>80 mm</sub> (Blech).</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Diagrammverlauf (Baustahl)</th></tr>
+<tr><td>1 Hookesche Gerade</td><td>elastisch, Entlasten führt zur Ausgangslänge zurück</td></tr>
+<tr><td>2 Fließbereich</td><td>Verlängerung ohne Kraftanstieg (Lüdersdehnung)</td></tr>
+<tr><td>3 Verfestigung</td><td>Kraft steigt bis F<sub>m</sub>, Probe dehnt sich gleichmäßig</td></tr>
+<tr><td>4 Einschnürung</td><td>örtliche Verformung bis zum Bruch, Kraft fällt</td></tr>
+</table>
+</div>
+<div class="figs">
+<figure class="b"><svg viewBox="0 0 260 150"><g class="s"><line x1="30" y1="130" x2="250" y2="130"/><line x1="30" y1="130" x2="30" y2="10"/><polyline points="30,130 52,48 56,52 60,49 64,52 70,50 100,32 140,24 170,24 195,34 210,52"/><line class="d" x1="140" y1="24" x2="30" y2="24"/><line class="d" x1="52" y1="48" x2="30" y2="48"/><text x="6" y="27">R<tspan dy="2" font-size="7">m</tspan></text><text x="4" y="51">R<tspan dy="2" font-size="7">eH</tspan></text><text x="212" y="57">Bruch</text><text x="232" y="143">ε</text><text x="36" y="14">σ</text></g></svg>Spannungs-Dehnungs-Diagramm, Baustahl (schematisch)</figure>
+</div>
+<p><b>Beispiel:</b> Rundprobe d<sub>0</sub> = 10 mm (S<sub>0</sub> = 78,54 mm²), L<sub>0</sub> = 50 mm, Höchstkraft F<sub>m</sub> = 47 100 N, nach dem Bruch L<sub>u</sub> = 61 mm, d<sub>u</sub> = 6 mm.<br>
+R<sub>m</sub> = 47 100 N / 78,54 mm² ≈ <b>600 N/mm²</b>; A = (61 − 50) / 50 · 100 % = <b>22 %</b>; Z = (1 − (6/10)²) · 100 % = <b>64 %</b>.</p>
+
+<h3>Härteprüfung: Rechenformeln</h3>
+<p>Prüfverfahren, Eindringkörper, Anwendungsgrenzen und Umwertung stehen im Kapitel „Härtevergleich und Festigkeit“. Hier die Formeln, mit denen der Härtewert aus der Messung entsteht (F in N, Längen in mm).</p>
+<table>
+<tr><th>Verfahren</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Brinell HBW</td><td class="f">HBW = 0,102 · 2F / (π · D · (D − √(D² − d²)))</td><td>d = Mittel aus zwei senkrechten Eindruckdurchmessern</td></tr>
+<tr><td>Belastungsgrad</td><td class="f">0,102 · F / D²</td><td>Stahl und Gusseisen 30, Cu-Legierungen 10 (… 5), Al-Legierungen 5 … 10 (Richtwerte); nur Prüfungen mit gleichem Belastungsgrad sind vergleichbar</td></tr>
+<tr><td>Vickers HV</td><td class="f">HV = 0,1891 · F / d²</td><td>d = (d<sub>1</sub> + d<sub>2</sub>) / 2; 0,1891 = 0,102 · 2 · sin 68°</td></tr>
+<tr><td>Rockwell HRC</td><td class="f">HRC = 100 − h / 0,002 mm</td><td>h = bleibende Eindringtiefe unter Vorkraft; Diamantkegel 120°, Vorkraft 98 N, Gesamtkraft 1471 N</td></tr>
+</table>
+<p><b>Beispiel Brinell:</b> Kugel D = 10 mm, F = 29 420 N (≙ 3000 kp), d = 4,0 mm → HBW = 0,102 · 2 · 29 420 / (π · 10 · (10 − √84)) ≈ <b>229 HBW 10/3000</b>. Belastungsgrad 0,102 · 29 420 / 100 ≈ 30 (passt für Stahl).<br>
+<b>Beispiel Vickers:</b> HV 10 (F = 98,07 N), Diagonalen 0,198 und 0,202 mm → d = 0,200 mm → HV = 0,1891 · 98,07 / 0,04 ≈ <b>464 HV 10</b>.<br>
+<b>Beispiel Rockwell:</b> h = 0,08 mm → HRC = 100 − 40 = <b>60 HRC</b>.</p>
+
+<h3>Kerbschlagbiegeversuch nach Charpy (ISO 148-1)</h3>
+<p>Ein Pendelhammer schlägt eine gekerbte Probe in einem Schlag durch. Die verbrauchte Schlagenergie ist die <b>Kerbschlagarbeit KV</b> (V-Kerb) in Joule. Sie zeigt, wie zäh ein Werkstoff bei schlagartiger Last und bei der Prüftemperatur ist. Bei Baustählen fällt KV unterhalb der Übergangstemperatur stark ab (Steilabfall, Sprödbruch).</p>
+<table>
+<tr><th>Größe</th><th>Formel / Wert</th><th>Hinweis</th></tr>
+<tr><td>Fallhöhe / Steighöhe</td><td class="f">h = l · (1 − cos α);  h' = l · (1 − cos β)</td><td>α = Ausgangswinkel, β = Steigwinkel nach dem Bruch, beide von der unteren Ruhelage gemessen</td></tr>
+<tr><td>Kerbschlagarbeit</td><td class="f">KV = m · g · (h − h') = m · g · l · (cos β − cos α)</td><td>ohne Reibungs- und Luftverluste</td></tr>
+<tr><td>Probe</td><td colspan="2">10 mm × 10 mm × 55 mm, V-Kerb 2 mm tief, Flankenwinkel 45°, Kerbgrundradius 0,25 mm; Auflagerabstand 40 mm</td></tr>
+<tr><td>Kennzeichnung</td><td colspan="2">z. B. KV<sub>2</sub> = 40 J bei −20 °C (Index 2 = Schneidenradius 2 mm); Anforderungen der Stähle siehe „Baustähle (EN 10025)“</td></tr>
+</table>
+<p><b>Beispiel:</b> Pendel m = 20,5 kg, l = 0,8 m, α = 150°, β = 100° → KV = 20,5 · 9,81 · 0,8 · (cos 100° − cos 150°) = 160,9 · (−0,174 + 0,866) ≈ <b>111 J</b>.</p>
+
+<h3>Dauerfestigkeit (Wöhlerversuch)</h3>
+<p>Proben werden mit gleichbleibender Spannungsamplitude bis zum Bruch oder bis zu einer Grenzlastspielzahl belastet. Die Wöhlerlinie trägt die Spannungsamplitude über der Lastspielzahl (logarithmisch) auf. Bei Stahl wird die Kurve ab etwa 2 · 10<sup>6</sup> … 10<sup>7</sup> Lastspielen nahezu waagerecht: darunter liegende Spannungen gelten als dauerfest. Aluminium- und Kupferlegierungen zeigen keine ausgeprägte Dauerfestigkeit; man gibt einen Wert für z. B. 10<sup>8</sup> Lastspiele an.</p>
+<p class="small">Grenzlastspielzahlen sind Richtwerte und hängen von Werkstoff und Regelwerk ab. Kerbwirkung und Lastfälle I–III stehen im Kapitel „Festigkeitslehre“.</p>
+
+<h3>Zerstörungsfreie Prüfung (ZfP, Kurzzeichen nach ISO 9712)</h3>
+<table>
+<tr><th>Verfahren</th><th class="c">Kürzel</th><th>Findet</th><th>Grenzen</th></tr>
+<tr><td>Sichtprüfung</td><td class="c">VT</td><td>Oberflächenfehler, Maß- und Formabweichungen</td><td>nur sichtbare Oberfläche</td></tr>
+<tr><td>Eindringprüfung (Farbeindring)</td><td class="c">PT</td><td>zur Oberfläche offene Risse und Poren, alle nichtporösen Werkstoffe</td><td>keine inneren Fehler; Oberfläche muss sauber und fettfrei sein</td></tr>
+<tr><td>Magnetpulverprüfung</td><td class="c">MT</td><td>Risse an und dicht unter der Oberfläche</td><td>nur ferromagnetische Werkstoffe (nicht Austenit, Al, Cu)</td></tr>
+<tr><td>Ultraschallprüfung</td><td class="c">UT</td><td>innere Fehler (Bindefehler, Dopplungen, Risse), Wanddicke</td><td>Ankopplung nötig, Auswertung erfordert Erfahrung</td></tr>
+<tr><td>Durchstrahlungsprüfung (Röntgen, Gamma)</td><td class="c">RT</td><td>Poren, Schlacken, Lunker in Schweißnähten und Guss</td><td>Strahlenschutz, flächige Risse quer zum Strahl schlecht erkennbar</td></tr>
+<tr><td>Wirbelstromprüfung</td><td class="c">ET</td><td>Oberflächenrisse, Schichtdicke, Werkstoffverwechslung</td><td>nur elektrisch leitende Werkstoffe, geringe Eindringtiefe</td></tr>
+</table>
+<p class="small">Formeln nach ISO 6892-1, ISO 6506-1, ISO 6507-1, ISO 6508-1, ISO 148-1 (sinngemäß zusammengefasst); Belastungsgrade und Grenzlastspielzahlen als Richtwerte. Eigene Zusammenstellung.</p>

@@ -1,0 +1,77 @@
+<h2 class="pb">Pneumatikzylinder und Druckluftleitungen</h2>
+
+<h3>Normreihen für Pneumatikzylinder</h3>
+<table>
+<tr><th>Norm</th><th>Bauart</th><th>Kolben-Ø</th><th>max. Betriebsdruck</th></tr>
+<tr><td>ISO 6432</td><td>Rundzylinder (Minizylinder), einfach- oder doppeltwirkend</td><td class="c">8 … 25 mm</td><td class="c">10 bar</td></tr>
+<tr><td>ISO 15552</td><td>Normzylinder (Profil- oder Zugankerbauweise), Nachfolger von ISO 6431 / VDMA 24562</td><td class="c">32 … 320 mm</td><td class="c">10 bar</td></tr>
+</table>
+<p class="small">Die Normen legen vor allem Anschluss- und Befestigungsmaße fest, damit Zylinder verschiedener Hersteller austauschbar sind. Kolben- und Stangendurchmesser stammen aus der Reihe nach ISO 3320.</p>
+
+<h3>Grundformeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Kolbenfläche (ausfahren)</td><td class="f">A = π·D²/4</td><td>D Kolben-Ø</td></tr>
+<tr><td>Kreisringfläche (einfahren)</td><td class="f">A<sub>R</sub> = π·(D² − d²)/4</td><td>d Kolbenstangen-Ø</td></tr>
+<tr><td>Theoretische Kolbenkraft</td><td class="f">F = p<sub>e</sub>·A</td><td>1 bar = 0,1 N/mm² = 10 N/cm²</td></tr>
+<tr><td>Wirksame Kolbenkraft</td><td class="f">F<sub>w</sub> = p<sub>e</sub>·A·η</td><td>η ≈ 0,8 … 0,95 (Reibung); einfachwirkend zusätzlich minus Federkraft</td></tr>
+<tr><td>Luftverbrauch je Hub (Normluft)</td><td class="f">V = A·s·(p<sub>e</sub> + p<sub>amb</sub>) / p<sub>amb</sub></td><td>p<sub>amb</sub> ≈ 1,013 bar; Schlauch- und Totvolumen kommen hinzu</td></tr>
+<tr><td>Luftverbrauch je Minute</td><td class="f">Q = (V<sub>aus</sub> + V<sub>ein</sub>)·n</td><td>n Doppelhübe je Minute</td></tr>
+</table>
+
+<h3>Kolbenkraft und Luftverbrauch bei 6 bar</h3>
+<table>
+<tr><th rowspan="2">Kolben-Ø D<br>mm</th><th rowspan="2">Stangen-Ø d<br>mm</th><th rowspan="2">A<br>cm²</th><th rowspan="2">A<sub>R</sub><br>cm²</th><th colspan="2">theor. Kraft bei 6 bar</th><th colspan="3">Luftverbrauch je 10 mm Hub (Normliter)</th></tr>
+<tr><th>ausfahren N</th><th>einfahren N</th><th>ausfahren</th><th>einfahren</th><th>Doppelhub</th></tr>
+<tr><td class="c">8</td><td class="c">4</td><td class="c">0,50</td><td class="c">0,38</td><td class="c">30</td><td class="c">23</td><td class="c">0,0035</td><td class="c">0,0026</td><td class="c">0,0061</td></tr>
+<tr><td class="c">10</td><td class="c">4</td><td class="c">0,79</td><td class="c">0,66</td><td class="c">47</td><td class="c">40</td><td class="c">0,0054</td><td class="c">0,0046</td><td class="c">0,0100</td></tr>
+<tr><td class="c">12</td><td class="c">6</td><td class="c">1,13</td><td class="c">0,85</td><td class="c">68</td><td class="c">51</td><td class="c">0,0078</td><td class="c">0,0059</td><td class="c">0,0137</td></tr>
+<tr><td class="c">16</td><td class="c">6</td><td class="c">2,01</td><td class="c">1,73</td><td class="c">121</td><td class="c">104</td><td class="c">0,0139</td><td class="c">0,0120</td><td class="c">0,0259</td></tr>
+<tr><td class="c">20</td><td class="c">8</td><td class="c">3,14</td><td class="c">2,64</td><td class="c">188</td><td class="c">158</td><td class="c">0,0217</td><td class="c">0,0183</td><td class="c">0,0400</td></tr>
+<tr><td class="c">25</td><td class="c">10</td><td class="c">4,91</td><td class="c">4,12</td><td class="c">295</td><td class="c">247</td><td class="c">0,034</td><td class="c">0,029</td><td class="c">0,063</td></tr>
+<tr><td class="c">32</td><td class="c">12</td><td class="c">8,04</td><td class="c">6,91</td><td class="c">483</td><td class="c">415</td><td class="c">0,056</td><td class="c">0,048</td><td class="c">0,104</td></tr>
+<tr><td class="c">40</td><td class="c">16</td><td class="c">12,57</td><td class="c">10,56</td><td class="c">754</td><td class="c">633</td><td class="c">0,087</td><td class="c">0,073</td><td class="c">0,160</td></tr>
+<tr><td class="c">50</td><td class="c">20</td><td class="c">19,63</td><td class="c">16,49</td><td class="c">1 178</td><td class="c">990</td><td class="c">0,136</td><td class="c">0,114</td><td class="c">0,250</td></tr>
+<tr><td class="c">63</td><td class="c">20</td><td class="c">31,17</td><td class="c">28,03</td><td class="c">1 870</td><td class="c">1 682</td><td class="c">0,216</td><td class="c">0,194</td><td class="c">0,410</td></tr>
+<tr><td class="c">80</td><td class="c">25</td><td class="c">50,27</td><td class="c">45,36</td><td class="c">3 016</td><td class="c">2 721</td><td class="c">0,348</td><td class="c">0,314</td><td class="c">0,662</td></tr>
+<tr><td class="c">100</td><td class="c">25</td><td class="c">78,54</td><td class="c">73,63</td><td class="c">4 712</td><td class="c">4 418</td><td class="c">0,544</td><td class="c">0,510</td><td class="c">1,054</td></tr>
+<tr><td class="c">125</td><td class="c">32</td><td class="c">122,72</td><td class="c">114,68</td><td class="c">7 363</td><td class="c">6 881</td><td class="c">0,850</td><td class="c">0,794</td><td class="c">1,644</td></tr>
+<tr><td class="c">160</td><td class="c">40</td><td class="c">201,06</td><td class="c">188,50</td><td class="c">12 064</td><td class="c">11 310</td><td class="c">1,392</td><td class="c">1,305</td><td class="c">2,697</td></tr>
+<tr><td class="c">200</td><td class="c">40</td><td class="c">314,16</td><td class="c">301,59</td><td class="c">18 850</td><td class="c">18 096</td><td class="c">2,175</td><td class="c">2,088</td><td class="c">4,263</td></tr>
+</table>
+<p class="small">Stangendurchmesser: typische Werte für Ø 8–25 nach ISO 6432 und Ø 32–200 nach ISO 15552 (Herstellerangaben). Einzelne Hersteller bieten auch abweichende Stangen an, z. B. verstärkte Ausführungen. Kräfte und Luftverbrauch selbst berechnet: p<sub>e</sub> = 6 bar Überdruck, ohne Reibung, Normluft bezogen auf 1,013 bar. Beispiel: Ein Zylinder Ø 50 mit 200 mm Hub verbraucht je Doppelhub etwa 20 · 0,250 ≈ 5,0 l Normluft.</p>
+
+<h3>Leitungsnennweite nach Volumenstrom (Richtwerte)</h3>
+<div class="two">
+<table>
+<tr><th>Leitungsart</th><th>Strömungsgeschwindigkeit</th></tr>
+<tr><td>Hauptleitung, Ringleitung</td><td class="c">ca. 6 … 8 m/s</td></tr>
+<tr><td>Verteilleitung</td><td class="c">ca. 8 … 10 m/s</td></tr>
+<tr><td>Anschlussleitung, Schlauch (kurz)</td><td class="c">bis ca. 15 m/s</td></tr>
+<tr><td>Druckverlust gesamtes Netz</td><td class="c">≤ 0,1 bar anstreben</td></tr>
+</table>
+<table>
+<tr><th>DN</th><th>Innen-Ø mm</th><th>Normvolumenstrom bei 6 bar, v = 6 m/s</th></tr>
+<tr><td class="c">10</td><td class="c">12,6</td><td class="c">ca. 0,3 m³/min</td></tr>
+<tr><td class="c">15</td><td class="c">16,1</td><td class="c">ca. 0,5 m³/min</td></tr>
+<tr><td class="c">20</td><td class="c">21,7</td><td class="c">ca. 0,9 m³/min</td></tr>
+<tr><td class="c">25</td><td class="c">27,3</td><td class="c">ca. 1,5 m³/min</td></tr>
+<tr><td class="c">32</td><td class="c">36,0</td><td class="c">ca. 2,5 m³/min</td></tr>
+<tr><td class="c">40</td><td class="c">41,9</td><td class="c">ca. 3,4 m³/min</td></tr>
+<tr><td class="c">50</td><td class="c">53,1</td><td class="c">ca. 5,5 m³/min</td></tr>
+<tr><td class="c">65</td><td class="c">68,9</td><td class="c">ca. 9,3 m³/min</td></tr>
+<tr><td class="c">80</td><td class="c">80,9</td><td class="c">ca. 12,8 m³/min</td></tr>
+<tr><td class="c">100</td><td class="c">105,3</td><td class="c">ca. 21,7 m³/min</td></tr>
+</table>
+</div>
+<p class="small">Berechnung: <span class="f">Q<sub>N</sub> = (π·d<sub>i</sub>²/4)·v·(p<sub>e</sub> + 1,013)/1,013</span>. Innendurchmesser für Gewinderohr, mittlere Reihe (nach EN 10255). Die Tabelle gilt nur für kurze Leitungen. Bei langen Leitungen, vielen Formstücken oder geplanter Erweiterung eine Nennweite größer wählen und den Druckverlust nach Herstellerdiagramm prüfen. Richtwerte nach gängiger Herstellerpraxis.</p>
+
+<h3>Druckluftaufbereitung (kurz)</h3>
+<table>
+<tr><th>Baustein</th><th>Aufgabe</th><th>Hinweis</th></tr>
+<tr><td>Filter mit Wasserabscheider</td><td>hält Partikel, Rost und Kondensat zurück</td><td>übliche Filterfeinheit 5 … 40 µm; Kondensat regelmäßig ablassen oder automatisch ableiten</td></tr>
+<tr><td>Druckregelventil mit Manometer</td><td>hält den Arbeitsdruck konstant, unabhängig von Netzschwankungen</td><td>meist 4 … 6 bar Arbeitsdruck; Regler steht hinter dem Filter</td></tr>
+<tr><td>Öler (Nebelöler)</td><td>gibt feinen Ölnebel in die Luft</td><td>nur, wenn die Bauteile es verlangen. Heutige Bauteile sind meist lebensdauergeschmiert. Einmal geölte Anlagen dauerhaft weiter ölen.</td></tr>
+<tr><td>Einschalt- und Befüllventil</td><td>schaltet die Anlage drucklos und baut den Druck langsam auf</td><td>verhindert ruckartiges Ausfahren beim Einschalten</td></tr>
+</table>
+<p class="small">Reihenfolge der Wartungseinheit in Strömungsrichtung: Absperrung → Filter → Regler → (Öler) → Befüllventil → Verbraucher. Reinheitsklassen der Druckluft (Partikel, Wasser, Öl) sind in ISO 8573-1 festgelegt. Leitungen mit ca. 1 … 2 % Gefälle in Strömungsrichtung verlegen und Abgänge von oben aus der Hauptleitung führen, damit kein Kondensat zu den Verbrauchern läuft.</p>

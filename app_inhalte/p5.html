@@ -1,0 +1,40 @@
+<h2 class="pb">Arbeit, Energie, Leistung</h2>
+
+<h3>Arbeit und Energie</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Mechanische Arbeit</td><td><span class="f">W = F·s·cos α</span></td><td>α = Winkel zwischen Kraft und Weg; in Wegrichtung: W = F·s; 1 J = 1 N·m = 1 W·s</td></tr>
+<tr><td>Hubarbeit = potenzielle Energie</td><td><span class="f">W = E<sub>pot</sub> = m·g·h</span></td><td>g = 9,81 m/s²</td></tr>
+<tr><td>Reibungsarbeit</td><td><span class="f">W<sub>R</sub> = µ·F<sub>N</sub>·s</span></td><td>wird zu Wärme</td></tr>
+<tr><td>Kinetische Energie</td><td><span class="f">E<sub>kin</sub> = m·v²/2</span></td><td>doppelte Geschwindigkeit → vierfache Energie</td></tr>
+<tr><td>Federarbeit</td><td><span class="f">W = R·s²/2</span></td><td>siehe Kapitel „Federn“</td></tr>
+<tr><td>Rotationsenergie</td><td><span class="f">E<sub>rot</sub> = J·ω²/2</span></td><td>ω = π·n/30</td></tr>
+<tr><td>Energieerhaltung</td><td><span class="f">E<sub>pot</sub> + E<sub>kin</sub> = konstant</span></td><td>ohne Reibung; z. B. Fall: m·g·h = m·v²/2</td></tr>
+<tr><td>Umrechnung</td><td><span class="f">1 kWh = 3,6·10<sup>6</sup> J</span></td><td></td></tr>
+</table>
+
+<h3>Massenträgheitsmoment J (Drehachse = Mittelachse)</h3>
+<table>
+<tr><th>Körper</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Vollzylinder, Scheibe</td><td><span class="f">J = m·r²/2 = m·d²/8</span></td><td>d in m einsetzen (d in mm: durch 10<sup>6</sup> teilen)</td></tr>
+<tr><td>Hohlzylinder</td><td><span class="f">J = m·(D² + d²)/8</span></td><td></td></tr>
+<tr><td>dünner Ring</td><td><span class="f">J ≈ m·r²</span></td><td>Masse sitzt außen: Schwungrad</td></tr>
+<tr><td>Beschleunigungsmoment</td><td><span class="f">M<sub>b</sub> = J·α = J·π·Δn / (30·t)</span></td><td>zusätzlich zum Lastmoment beim Hochlauf</td></tr>
+</table>
+
+<h3>Leistung und Wirkungsgrad</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Leistung</td><td><span class="f">P = W / t = F·v</span></td><td>1 W = 1 J/s</td></tr>
+<tr><td>Leistung bei Drehung</td><td><span class="f">P = M·ω = M·n / 9550</span></td><td>P in kW, M in N·m, n in 1/min</td></tr>
+<tr><td>Antriebsleistung Heben</td><td><span class="f">P = m·g·v / η</span></td><td>v = Hubgeschwindigkeit</td></tr>
+<tr><td>Wirkungsgrad</td><td><span class="f">η = P<sub>ab</sub> / P<sub>zu</sub> = W<sub>ab</sub> / W<sub>zu</sub></span></td><td>immer kleiner als 1</td></tr>
+<tr><td>Gesamtwirkungsgrad</td><td><span class="f">η<sub>ges</sub> = η<sub>1</sub>·η<sub>2</sub>·η<sub>3</sub>·…</span></td><td>hintereinander geschaltete Glieder (Motor, Getriebe, Seiltrieb …)</td></tr>
+</table>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Heben:</b> Ein Kran hebt m = 250 kg um h = 3 m in 10 s. <span class="f">W = 250·9,81·3 = 7358 J</span>; Hubleistung 736 W.<br>
+Hubgeschwindigkeit eines Hebezeugs 0,5 m/s mit m = 500 kg, Motor 0,95 · Getriebe 0,97 · Seiltrieb 0,9: <span class="f">η<sub>ges</sub> = 0,95·0,97·0,9 = 0,829</span>; <span class="f">P = 500·9,81·0,5 / 0,829 ≈ 2,96 kW</span> (mit η = 0,8 gerechnet: 3,07 kW).</p>
+<p><b>2. Energie:</b> Fahrzeug m = 1200 kg bei 50 km/h (13,89 m/s): <span class="f">E<sub>kin</sub> = 1200·13,89²/2 ≈ 116 kJ</span> – so viel Wärme müssen die Bremsen aufnehmen.<br>
+Stahlscheibe d = 300 mm, b = 50 mm: m = 7850·π/4·0,3²·0,05 ≈ 27,7 kg; <span class="f">J = 27,7·0,3²/8 ≈ 0,312 kg·m²</span>; bei n = 1000 1/min <span class="f">E<sub>rot</sub> = 0,312·(π·1000/30)²/2 ≈ 1,71 kJ</span>.<br>
+Hochlauf einer Spindel mit J = 0,1 kg·m² auf 1450 1/min in 0,5 s: <span class="f">M<sub>b</sub> = 0,1·π·1450/(30·0,5) ≈ 30,4 N·m</span>.</p>

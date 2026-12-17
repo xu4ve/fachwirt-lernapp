@@ -1,0 +1,51 @@
+<h2 class="pb">Kettentriebe</h2>
+
+<h3>Rollenketten (ISO 606, europäische Reihe B): Teilungen</h3>
+<div class="two">
+<table>
+<tr><th>Kettennummer</th><th class="c">Teilung p in Zoll</th><th class="c">Teilung p in mm</th></tr>
+<tr><td>06B</td><td class="c">3/8</td><td class="c">9,525</td></tr>
+<tr><td>08B</td><td class="c">1/2</td><td class="c">12,7</td></tr>
+<tr><td>10B</td><td class="c">5/8</td><td class="c">15,875</td></tr>
+<tr><td>12B</td><td class="c">3/4</td><td class="c">19,05</td></tr>
+<tr><td>16B</td><td class="c">1</td><td class="c">25,4</td></tr>
+<tr><td>20B</td><td class="c">1 1/4</td><td class="c">31,75</td></tr>
+<tr><td>24B</td><td class="c">1 1/2</td><td class="c">38,1</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Bezeichnung (Beispiel 08B-2)</th></tr>
+<tr><td>08</td><td>Teilung in 1/16 Zoll: 8/16″ = 12,7 mm</td></tr>
+<tr><td>B</td><td>europäische Bauart (A = amerikanische Bauart, ANSI)</td></tr>
+<tr><td>-2</td><td>Zweifachkette (Duplex); -1 Einfach, -3 Dreifach</td></tr>
+</table>
+</div>
+<p class="small">Teilungen sind Zollmaße, in mm umgerechnet. Bruchkräfte und Rollenmaße laut Herstellerkatalog.</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Übersetzung</td><td><span class="f">i = n<sub>1</sub>/n<sub>2</sub> = z<sub>2</sub>/z<sub>1</sub></span></td><td>schlupffrei</td></tr>
+<tr><td>Teilkreisdurchmesser Kettenrad</td><td><span class="f">d = p / sin(180°/z)</span></td><td>Rollenmitten liegen auf dem Teilkreis</td></tr>
+<tr><td>mittlere Kettengeschwindigkeit</td><td><span class="f">v = z·p·n / 60 000</span></td><td>p in mm, n in 1/min → m/s</td></tr>
+<tr><td>Gliederzahl</td><td><span class="f">X = 2·a/p + (z<sub>1</sub> + z<sub>2</sub>)/2 + ((z<sub>2</sub> − z<sub>1</sub>)/(2·π))²·p/a</span></td><td>auf gerade Zahl runden (sonst gekröpftes Glied nötig)</td></tr>
+<tr><td>Achsabstand aus Gliederzahl</td><td><span class="f">a = p/4·(Y + √(Y² − 8·K))</span></td><td>Y = X − (z<sub>1</sub> + z<sub>2</sub>)/2;  K = ((z<sub>2</sub> − z<sub>1</sub>)/(2·π))²</td></tr>
+<tr><td>Kettenlänge</td><td><span class="f">L = X·p</span></td><td></td></tr>
+<tr><td>Kettenzugkraft</td><td><span class="f">F = P / v</span></td><td>P in W, v in m/s</td></tr>
+<tr><td>Polygoneffekt</td><td><span class="f">v<sub>min</sub> = v<sub>max</sub>·cos(180°/z)</span></td><td>Schwankung δ<sub>v</sub> = 1 − cos(180°/z)</td></tr>
+</table>
+
+<h3>Polygoneffekt und Kettenrad-Teilkreis</h3>
+<p>Die Kette legt sich als Vieleck (Polygon) um das Rad. Dadurch schwankt die Kettengeschwindigkeit bei jedem Zahneingriff zwischen v<sub>max</sub> (Rolle oben auf dem Teilkreis) und v<sub>min</sub>. Wenige Zähne bedeuten starke Schwankung, Stöße und Geräusch.</p>
+<table>
+<tr><th class="c">Zähnezahl z</th><th class="c">9</th><th class="c">11</th><th class="c">13</th><th class="c">15</th><th class="c">17</th><th class="c">19</th><th class="c">21</th><th class="c">25</th><th class="c">30</th><th class="c">40</th></tr>
+<tr><td class="c">δ<sub>v</sub> in %</td><td class="c">6,0</td><td class="c">4,1</td><td class="c">2,9</td><td class="c">2,2</td><td class="c">1,7</td><td class="c">1,4</td><td class="c">1,1</td><td class="c">0,8</td><td class="c">0,6</td><td class="c">0,3</td></tr>
+<tr><td class="c">d in mm bei p = 12,7</td><td class="c">37,1</td><td class="c">45,1</td><td class="c">53,1</td><td class="c">61,1</td><td class="c">69,1</td><td class="c">77,2</td><td class="c">85,2</td><td class="c">101,3</td><td class="c">121,5</td><td class="c">161,9</td></tr>
+</table>
+<p class="small">Werte berechnet. Richtwerte aus der Praxis: kleines Rad möglichst ab ca. 17 Zähne (ungerade Zähnezahl, damit sich der Verschleiß verteilt), Achsabstand etwa 30–50 Teilungen, Umschlingung am kleinen Rad mindestens ca. 120°; Leertrum unten, Durchhang ca. 1–2 % des Achsabstands. Herstellerangaben gehen vor.</p>
+
+<h3>Rechenbeispiel</h3>
+<p>Kette 08B (p = 12,7 mm), z<sub>1</sub> = 19, z<sub>2</sub> = 38, Achsabstand etwa 500 mm, n<sub>1</sub> = 300 1/min.<br>
+<span class="f">d<sub>1</sub> = 12,7 / sin(180°/19) = 77,2 mm</span>, d<sub>2</sub> = 153,8 mm; i = 2.<br>
+<span class="f">v = 19·12,7·300/60 000 = 1,21 m/s</span>; Schwankung durch Polygoneffekt ca. 1,4 %.<br>
+<span class="f">X = 2·500/12,7 + 57/2 + (19/(2π))²·12,7/500 = 78,74 + 28,5 + 0,23 = 107,5</span> → gewählt X = 108 Glieder (gerade), L = 108·12,7 = 1371,6 mm.<br>
+Neuer Achsabstand: Y = 108 − 28,5 = 79,5; K = 9,14 → <span class="f">a = 12,7/4·(79,5 + √(79,5² − 8·9,14)) ≈ 503,4 mm</span>.</p>

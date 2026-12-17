@@ -1,0 +1,13 @@
+# Build-Ausgaben (entstehen mit: python app_inhalte/build_app.py)
+metall_app.html
+Formelsammlung.html
+site/
+
+# Arbeitsmaterial, nicht zur Veröffentlichung (enthält Auswertungen fremder Prüfungsarchive und lokale Pfade)
+recherche/
+Formelsammlung_Metall.pdf
+
+__pycache__/
+*.bak
+.claude/
+.codex/

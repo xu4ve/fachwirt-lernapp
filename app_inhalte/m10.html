@@ -1,0 +1,80 @@
+<h2 class="pb">Führungen und Gewindetriebe</h2>
+
+<h3>Führungsarten</h3>
+<table>
+<tr><th>Führung</th><th>Bauformen</th><th>Eigenschaften</th><th class="c">Reibungszahl µ (Richtwert)</th></tr>
+<tr><td>Gleitführung (hydrodynamisch / Mischreibung)</td><td>Flach-, Prismen-, Schwalbenschwanz-, Rundführung; oft mit Kunststoffbelag</td><td>gute Dämpfung, hohe Steifigkeit, einfach; Stick-Slip bei langsamer Bewegung, Nachstellleisten</td><td class="c">ca. 0,05 – 0,2</td></tr>
+<tr><td>Hydrostatische Gleitführung</td><td>Öltaschen mit Pumpendruck</td><td>verschleißfrei, kein Stick-Slip, sehr gute Dämpfung; aufwendig</td><td class="c">sehr klein, geschwindigkeitsabhängig</td></tr>
+<tr><td>Wälzführung</td><td>Profilschienenführung (Kugel oder Rolle), Kugelbuchse auf Welle, Kreuzrollenführung</td><td>leichtgängig, genau positionierbar, vorspannbar, Katalogteil; geringere Dämpfung</td><td class="c">ca. 0,002 – 0,005</td></tr>
+</table>
+<p class="small">Reibungszahlen als grobe Richtwerte (Fachwissen, Herstellerangaben); genaue Werte hängen von Schmierung, Vorspannung und Dichtungen ab.</p>
+
+<h3>Profilschienenführungen: Lebensdauer</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Nominelle Lebensdauer Kugelführung</td><td><span class="f">L = (C / P)³ · 50 km</span></td><td>C bezogen auf 50 km Verfahrweg</td></tr>
+<tr><td>Rollenführung</td><td><span class="f">L = (C / P)<sup>10/3</sup> · 100 km</span></td><td>C bezogen auf 100 km</td></tr>
+<tr><td>Umrechnung der Tragzahl</td><td><span class="f">C<sub>100</sub> ≈ C<sub>50</sub> / 1,26</span> (Kugel), <span class="f">C<sub>100</sub> ≈ C<sub>50</sub> / 1,23</span> (Rolle)</td><td>vor dem Vergleich zweier Kataloge auf gleichen Bezugsweg bringen</td></tr>
+<tr><td>Lebensdauer in Stunden</td><td><span class="f">L<sub>h</sub> = L · 10<sup>6</sup> / (2 · l<sub>s</sub> · n<sub>1</sub> · 60)</span></td><td>L in km, Hublänge l<sub>s</sub> in mm, n<sub>1</sub> Doppelhübe je Minute</td></tr>
+</table>
+<p class="small">Formeln nach Herstellerunterlagen (THK, Misumi). Kataloge ergänzen Faktoren für Härte, Temperatur, Belastungsart und Anzahl der Wagen. Der Bezugsweg ist im Rechner wählbar (50 oder 100 km).</p>
+
+<h3>Gewindetriebe im Vergleich</h3>
+<table>
+<tr><th>Merkmal</th><th>Trapezgewindetrieb</th><th>Kugelgewindetrieb (KGT)</th></tr>
+<tr><td>Reibung</td><td>Gleitreibung Spindel/Mutter (Bronze, Grauguss, Kunststoff)</td><td>Rollreibung über umlaufende Kugeln</td></tr>
+<tr><td>Wirkungsgrad</td><td class="c">ca. 0,3 – 0,7 (eingängig meist unter 0,5)</td><td class="c">ca. 0,9 und höher</td></tr>
+<tr><td>Selbsthemmung</td><td>eingängig meist selbsthemmend (φ &lt; ρ′)</td><td>nicht selbsthemmend → Bremse oder selbsthemmender Motor bei senkrechten Achsen</td></tr>
+<tr><td>Spiel, Positionierung</td><td>Spiel, Verschleiß</td><td>spielfrei vorspannbar, hohe Positioniergenauigkeit (Genauigkeitsklassen nach ISO 3408)</td></tr>
+<tr><td>Einsatz</td><td>Hubspindeln, Schraubstöcke, Handverstellungen</td><td>Vorschubachsen von Werkzeugmaschinen, Handhabung</td></tr>
+</table>
+<p class="small">Wirkungsgrade als Richtwerte (Fachwissen); Gewindewirkungsgrad genau berechnen mit den Rechnern „Wirkungsgrad Gewinde (Heben)“ und „Wirkungsgrad Gewinde (Senken)“.</p>
+
+<h3>Metrisches Trapezgewinde ISO 2904 (Auswahl)</h3>
+<table>
+<tr><th>Gewinde</th><th class="c">Steigung P</th><th class="c">Flanken-Ø d<sub>2</sub> = D<sub>2</sub></th><th class="c">Kern-Ø Spindel d<sub>3</sub></th><th class="c">Kern-Ø Mutter D<sub>1</sub></th><th class="c">Außen-Ø Mutter D<sub>4</sub></th><th class="c">Tragtiefe H<sub>1</sub></th><th class="c">Steigungswinkel φ</th><th class="c">Kernquerschnitt A<sub>3</sub> mm²</th></tr>
+<tr><td>Tr 10 × 2</td><td class="c">2</td><td class="c">9</td><td class="c">7,5</td><td class="c">8</td><td class="c">10,5</td><td class="c">1</td><td class="c">4,05°</td><td class="c">44</td></tr>
+<tr><td>Tr 12 × 3</td><td class="c">3</td><td class="c">10,5</td><td class="c">8,5</td><td class="c">9</td><td class="c">12,5</td><td class="c">1,5</td><td class="c">5,20°</td><td class="c">57</td></tr>
+<tr><td>Tr 16 × 4</td><td class="c">4</td><td class="c">14</td><td class="c">11,5</td><td class="c">12</td><td class="c">16,5</td><td class="c">2</td><td class="c">5,20°</td><td class="c">104</td></tr>
+<tr><td>Tr 20 × 4</td><td class="c">4</td><td class="c">18</td><td class="c">15,5</td><td class="c">16</td><td class="c">20,5</td><td class="c">2</td><td class="c">4,05°</td><td class="c">189</td></tr>
+<tr><td>Tr 24 × 5</td><td class="c">5</td><td class="c">21,5</td><td class="c">18,5</td><td class="c">19</td><td class="c">24,5</td><td class="c">2,5</td><td class="c">4,23°</td><td class="c">269</td></tr>
+<tr><td>Tr 28 × 5</td><td class="c">5</td><td class="c">25,5</td><td class="c">22,5</td><td class="c">23</td><td class="c">28,5</td><td class="c">2,5</td><td class="c">3,57°</td><td class="c">398</td></tr>
+<tr><td>Tr 32 × 6</td><td class="c">6</td><td class="c">29</td><td class="c">25</td><td class="c">26</td><td class="c">33</td><td class="c">3</td><td class="c">3,77°</td><td class="c">491</td></tr>
+<tr><td>Tr 36 × 6</td><td class="c">6</td><td class="c">33</td><td class="c">29</td><td class="c">30</td><td class="c">37</td><td class="c">3</td><td class="c">3,31°</td><td class="c">661</td></tr>
+<tr><td>Tr 40 × 7</td><td class="c">7</td><td class="c">36,5</td><td class="c">32</td><td class="c">33</td><td class="c">41</td><td class="c">3,5</td><td class="c">3,49°</td><td class="c">804</td></tr>
+<tr><td>Tr 50 × 8</td><td class="c">8</td><td class="c">46</td><td class="c">41</td><td class="c">42</td><td class="c">51</td><td class="c">4</td><td class="c">3,17°</td><td class="c">1320</td></tr>
+<tr><td>Tr 60 × 9</td><td class="c">9</td><td class="c">55,5</td><td class="c">50</td><td class="c">51</td><td class="c">61</td><td class="c">4,5</td><td class="c">2,95°</td><td class="c">1963</td></tr>
+</table>
+<p class="small">Berechnet aus den Profilbeziehungen der ISO 2903/2904: d<sub>2</sub> = d − 0,5·P; h<sub>3</sub> = 0,5·P + a<sub>c</sub>; d<sub>3</sub> = d − 2·h<sub>3</sub>; D<sub>1</sub> = d − P; D<sub>4</sub> = d + 2·a<sub>c</sub>; H<sub>1</sub> = 0,5·P; Spitzenspiel a<sub>c</sub> = 0,25 mm (P 2 – 5) bzw. 0,5 mm (P 6 – 12). Flankenwinkel 30°. Mehrgängig: Tr 20 × 8 P4 (P<sub>h</sub> = 8, Teilung 4).</p>
+
+<h3>Formeln Gewindetriebe</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Vorschubgeschwindigkeit</td><td><span class="f">v = n · P<sub>h</sub> / 1000</span></td><td>v in m/min, n in 1/min, P<sub>h</sub> in mm</td></tr>
+<tr><td>Antriebsmoment (Last bewegen)</td><td><span class="f">M = F · P<sub>h</sub> / (2000 · π · η)</span></td><td>M in N·m; zusätzlich Lager- und Beschleunigungsmomente</td></tr>
+<tr><td>Moment bei Rückwärtsbetrieb</td><td><span class="f">M = F · P<sub>h</sub> · η′ / (2000 · π)</span></td><td>Last treibt die Spindel an (Bremse auslegen)</td></tr>
+<tr><td>Lebensdauer KGT</td><td><span class="f">L<sub>10</sub> = (C<sub>a</sub> / F<sub>m</sub>)³</span> in 10<sup>6</sup> U; als Weg <span class="f">L = (C<sub>a</sub> / F<sub>m</sub>)³ · P<sub>h</sub></span> in km</td><td>F<sub>m</sub> mittlere Axiallast (wie bei Wälzlagern gemittelt); in Stunden wie beim Lager</td></tr>
+<tr><td>Zulässige Drehzahl der Spindel</td><td><span class="f">n<sub>zul</sub> = λ · d / L² · 10<sup>7</sup></span></td><td>d Kern-Ø, L Lagerabstand (mm); enthält Sicherheitsfaktor 0,8</td></tr>
+<tr><td>Zulässige Knickkraft</td><td><span class="f">F<sub>zul</sub> = η<sub>k</sub> · d<sup>4</sup> / L² · 10<sup>4</sup></span></td><td>L Abstand Mutter – Festlager (mm); enthält Sicherheitsfaktor 0,5</td></tr>
+<tr><td>Flächenpressung Bewegungsgewinde</td><td><span class="f">p = F · P / (π · d<sub>2</sub> · H<sub>1</sub> · m)</span></td><td>m Mutterlänge; Trapez H<sub>1</sub> = 0,5 · P</td></tr>
+<tr><td>Wirkungsgrad Senken</td><td><span class="f">η′ = tan(φ − ρ′) / tan φ</span></td><td>η′ ≤ 0 → selbsthemmend</td></tr>
+</table>
+<table>
+<tr><th>Lagerung der Spindel</th><th class="c">λ (Drehzahl)</th><th class="c">η<sub>k</sub> (Knicken)</th></tr>
+<tr><td>fest – frei</td><td class="c">3,4</td><td class="c">1,3</td></tr>
+<tr><td>los – los</td><td class="c">9,7</td><td class="c">5,1</td></tr>
+<tr><td>fest – los</td><td class="c">15,1</td><td class="c">10,2</td></tr>
+<tr><td>fest – fest</td><td class="c">21,9</td><td class="c">20,3</td></tr>
+</table>
+<p class="small">Beiwerte nach Herstellerkatalog (THK-Schema), mit Euler-Biegeschwingung bzw. Euler-Knicken für Stahl (E ≈ 210 000 N/mm²) nachgerechnet: los – los ergibt ohne Sicherheit ca. 12 bzw. 10; die Tabellenwerte enthalten die Faktoren 0,8 bzw. 0,5. Andere Hersteller verwenden abweichende Darstellungen (z. B. Beiwert × d/L² mit eigener Konstante). Flächenpressung im Trapezgewinde: Stahl/Bronze bei langsamer Bewegung ca. 10 N/mm², Kunststoffmuttern deutlich weniger (Richtwerte, Herstellerangaben beachten).</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>KGT 25 × 10:</b> F = 5 kN, P<sub>h</sub> = 10 mm, η = 0,9, n = 1500 1/min, C<sub>a</sub> = 30 kN (angenommen), Kern-Ø 21 mm, Lagerabstand 1000 mm, fest – los.<br>
+<span class="f">v = 1500 · 10/1000 = 15 m/min</span>; <span class="f">M = 5000 · 10/(2000 · π · 0,9) ≈ 8,84 N·m</span>; Leistung <span class="f">P = 8,84 · 1500/9550 ≈ 1,39 kW</span>.<br>
+<span class="f">L = (30/5)³ · 10 = 2160 km</span> bzw. <span class="f">L<sub>h</sub> = 216 · 10<sup>6</sup>/(60 · 1500) = 2400 h</span>.<br>
+<span class="f">n<sub>zul</sub> = 15,1 · 21/1000² · 10<sup>7</sup> ≈ 3170 1/min</span> (&gt; 1500, in Ordnung); <span class="f">F<sub>zul</sub> = 10,2 · 21<sup>4</sup>/1000² · 10<sup>4</sup> ≈ 19,8 kN</span>.</p>
+<p><b>Trapezmutter Tr 20 × 4</b> aus Bronze, m = 30 mm, F = 10 kN: <span class="f">p = 10 000 · 4/(π · 18 · 2 · 30) ≈ 11,8 N/mm²</span> → etwas zu hoch, Mutter länger wählen (m ≈ 36 mm ergibt ca. 9,8 N/mm²).<br>
+Wirkungsgrad mit µ = 0,1: φ = 4,05°, ρ′ = arctan(0,1/cos 15°) = 5,91° → Heben <span class="f">η = tan 4,05°/tan 9,96° ≈ 0,40</span>; Senken η′ &lt; 0 → selbsthemmend.</p>
+
+<h3>Rechenbeispiel Linearführung</h3>
+<p>Kugelführung C = 30 kN (Bezug 50 km), P = 5 kN, Hub 500 mm, 10 Doppelhübe/min: <span class="f">L = 6³ · 50 = 10 800 km</span>; <span class="f">L<sub>h</sub> = 10 800 · 10<sup>6</sup>/(2 · 500 · 10 · 60) = 18 000 h</span>.</p>

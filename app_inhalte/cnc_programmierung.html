@@ -1,0 +1,171 @@
+<h2 class="pb">CNC-Programmierung: Aufbau und Beispiel</h2>
+<p class="small">Ergänzt das Kapitel „CNC-Technik“ (Befehlsübersicht G/M, Adressen, Bezugspunkte). Hier geht es um Programmaufbau, Korrekturen und ein Beispiel.</p>
+
+<h3>Aufbau eines CNC-Programms</h3>
+<table>
+<tr><th>Element</th><th>Beschreibung</th><th>Beispiel</th></tr>
+<tr><td>Programmanfang</td><td>Startzeichen und Programmnummer bzw. Programmname (steuerungsabhängig)</td><td class="c">%1001</td></tr>
+<tr><td>Satz</td><td>eine Programmzeile. Sie enthält alle Angaben für einen Arbeitsschritt.</td><td class="c">N50 G01 X20 Z-13 F0.1</td></tr>
+<tr><td>Wort</td><td>Adressbuchstabe und Zahlenwert</td><td class="c">X20</td></tr>
+<tr><td>Satznummer</td><td>N mit Zahl, meist in 10er-Schritten, damit man später Sätze einfügen kann</td><td class="c">N50</td></tr>
+<tr><td>Kommentar</td><td>wird von der Steuerung nicht ausgeführt, meist in Klammern oder nach Semikolon</td><td class="c">(SCHLICHTEN)</td></tr>
+<tr><td>Programmende</td><td>M30 (mit Rücksprung) oder M02</td><td class="c">N190 M30</td></tr>
+</table>
+<p><b>Übliche Reihenfolge der Wörter in einem Satz:</b> <span class="f">N – G – X Y Z – I J K / R – F – S – T – D – M</span></p>
+<p><b>Modal und satzweise:</b> Modale Befehle (z. B. G00/G01, G90, F, S) bleiben wirksam, bis ein Befehl derselben Gruppe sie ändert. Satzweise Befehle (z. B. G04) gelten nur im eigenen Satz. Daher muss man ein unverändertes Wort im nächsten Satz nicht wiederholen.</p>
+
+<table>
+<tr><th>Programmabschnitt</th><th>Inhalt</th></tr>
+<tr><td>1. Programmkopf</td><td>Programmnummer, Maßsystem (G90/G91), Vorschubart (G94/G95), Ebene, Nullpunkt (G54 …)</td></tr>
+<tr><td>2. Werkzeugaufruf</td><td>Werkzeug (T) und Korrekturspeicher (D), Werkzeugwechselpunkt anfahren</td></tr>
+<tr><td>3. Technologie</td><td>Drehzahl oder Schnittgeschwindigkeit (S, G96/G97), Drehzahlbegrenzung, Drehrichtung (M03/M04), Kühlschmierstoff (M08)</td></tr>
+<tr><td>4. Anfahren</td><td>im Eilgang auf Sicherheitsabstand vor das Werkstück, Korrektur einschalten</td></tr>
+<tr><td>5. Bearbeitung</td><td>Konturzüge mit G01/G02/G03 oder Zyklenaufrufe</td></tr>
+<tr><td>6. Wegfahren</td><td>Korrektur abwählen, frei fahren, Kühlschmierstoff aus, zum Wechselpunkt</td></tr>
+<tr><td>7. Programmende</td><td>Spindel aus (M05), M30</td></tr>
+</table>
+
+<h3>Werkzeugkorrekturen</h3>
+<p>Die Steuerung rechnet nicht mit der Werkzeugschneide, sondern mit einem festen Bezugspunkt am Werkzeugträger (F bzw. Spindelnase). Damit die programmierten Maße stimmen, braucht sie für jedes Werkzeug Korrekturwerte. Diese werden vermessen (Voreinstellgerät, Ankratzen, Messtaster) und im Korrekturspeicher (D) abgelegt.</p>
+<div class="two">
+<table>
+<tr><th colspan="2">Drehwerkzeug</th></tr>
+<tr><td>Länge in X (L1)</td><td>Abstand Bezugspunkt F bis Schneidenspitze P in X</td></tr>
+<tr><td>Länge in Z (L2)</td><td>Abstand Bezugspunkt F bis Schneidenspitze P in Z</td></tr>
+<tr><td>Schneidenradius r<sub>ε</sub></td><td>Radius der Schneidenecke, z. B. 0,4 / 0,8 / 1,2 mm</td></tr>
+<tr><td>Schneidenlage</td><td>Kennzahl für die Lage der Schneide (siehe unten)</td></tr>
+<tr><td>Verschleißwerte</td><td>kleine Zusatzwerte ΔX, ΔZ zum Feinkorrigieren nach dem Messen</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Fräswerkzeug</th></tr>
+<tr><td>Werkzeuglänge L</td><td>Abstand Spindelbezugspunkt bis Werkzeugspitze in Z; wird beim Werkzeugaufruf automatisch verrechnet</td></tr>
+<tr><td>Werkzeugradius R</td><td>halber Fräserdurchmesser; nur wirksam mit G41/G42</td></tr>
+<tr><td>Verschleißwerte</td><td>ΔL, ΔR, z. B. für Aufmaß beim Schruppen oder zum Nachkorrigieren eines Maßes</td></tr>
+</table>
+</div>
+<p class="small">Theoretische Schneidenspitze P: Schnittpunkt der Tangenten an den Schneidenradius parallel zur X- und Z-Achse. Ohne Radiuskorrektur fährt P auf der programmierten Kontur. Ein Maß korrigiert man über den Verschleißwert, nicht durch Ändern des Programms. Beispiel: Ist ein Durchmesser 0,04 mm zu groß, trägt man beim Drehen ΔX = −0,04 ein (X ist Durchmessermaß).</p>
+
+<h3>Schneidenradiuskompensation (SRK) G41 / G42 / G40</h3>
+<table>
+<tr><th>Befehl</th><th>Bedeutung</th></tr>
+<tr><td>G41</td><td>Werkzeug befindet sich, <b>in Vorschubrichtung gesehen</b>, <b>links</b> von der Kontur</td></tr>
+<tr><td>G42</td><td>Werkzeug befindet sich, in Vorschubrichtung gesehen, <b>rechts</b> von der Kontur</td></tr>
+<tr><td>G40</td><td>Korrektur aus. Die Steuerung fährt wieder mit P (Drehen) bzw. dem Werkzeugmittelpunkt (Fräsen).</td></tr>
+</table>
+<p>Mit aktiver Korrektur berechnet die Steuerung eine Äquidistante, also eine Parallelbahn im Abstand des Radius. Programmiert werden dann einfach die Maße aus der Zeichnung.</p>
+<table>
+<tr><th>Typischer Fall</th><th>Korrektur</th></tr>
+<tr><td>Drehen außen, Werkzeug fährt in Richtung Futter (−Z), Werkzeug hinter der Drehmitte</td><td class="c">G42</td></tr>
+<tr><td>Drehen innen (Bohrung), Werkzeug fährt in Richtung Futter, Werkzeug hinter der Drehmitte</td><td class="c">G41</td></tr>
+<tr><td>Fräsen, Außenkontur im Uhrzeigersinn umfahren, Spindel Rechtslauf (M03)</td><td class="c">G41 (Gleichlauf)</td></tr>
+<tr><td>Fräsen, Außenkontur gegen den Uhrzeigersinn umfahren, M03</td><td class="c">G42 (Gegenlauf)</td></tr>
+</table>
+<p><b>Regeln für die SRK</b></p>
+<table>
+<tr><th>Nr.</th><th>Regel</th></tr>
+<tr><td class="c">1</td><td>Korrektur in einem <b>Geradensatz</b> (G00/G01) ein- und ausschalten, nie in einem Kreisbogensatz.</td></tr>
+<tr><td class="c">2</td><td>Der Anwahlsatz beginnt <b>außerhalb</b> des Werkstücks. Der Weg sollte größer sein als der Schneiden- bzw. Fräserradius.</td></tr>
+<tr><td class="c">3</td><td>Mit aktiver Korrektur nur wenige Sätze ohne Bewegung in der Ebene programmieren (z. B. reine M-Sätze), sonst kann die Steuerung den Übergang nicht vorausberechnen. Wie viele erlaubt sind, hängt von der Steuerung ab.</td></tr>
+<tr><td class="c">4</td><td>Innenradien und Nuten müssen mindestens so groß sein wie der Werkzeugradius, sonst entsteht eine Konturverletzung oder eine Fehlermeldung.</td></tr>
+<tr><td class="c">5</td><td>Zwischen G41 und G42 nicht direkt umschalten. Erst mit G40 abwählen, dann neu anwählen.</td></tr>
+<tr><td class="c">6</td><td>Kein Werkzeugwechsel bei aktiver Korrektur. G40 erst setzen, wenn das Werkzeug die Kontur verlassen hat.</td></tr>
+<tr><td class="c">7</td><td>Schneidenradius und Schneidenlage müssen im Korrekturspeicher richtig eingetragen sein. Fehler wirken sich direkt aufs Maß aus.</td></tr>
+</table>
+
+<h4>Fehler ohne SRK beim Drehen (selbst hergeleitet)</h4>
+<p>Bei Flächen parallel zu X oder Z gibt es keinen Fehler. Bei Schrägen und Radien bleibt Werkstoff stehen. Für eine Schräge mit dem Winkel α zur Drehachse gilt:</p>
+<p><span class="f">Δ = r<sub>ε</sub>·(sin α + cos α − 1)</span>  (Abweichung senkrecht zur Kontur)</p>
+<table>
+<tr><th>r<sub>ε</sub> in mm</th><th>0,2</th><th>0,4</th><th>0,8</th><th>1,2</th><th>1,6</th></tr>
+<tr><td>Δ bei 45°-Fase in mm</td><td class="c">0,08</td><td class="c">0,17</td><td class="c">0,33</td><td class="c">0,50</td><td class="c">0,66</td></tr>
+<tr><td>Δ bei 30°-Schräge in mm</td><td class="c">0,07</td><td class="c">0,15</td><td class="c">0,29</td><td class="c">0,44</td><td class="c">0,59</td></tr>
+</table>
+
+<h3>Schneidenlage beim Drehen</h3>
+<p>Die Schneidenlage ist eine Kennzahl, meist von 1 bis 9. Sie sagt der Steuerung, in welcher Richtung der Schneidenmittelpunkt S von der theoretischen Spitze P aus liegt. Nur so kann die SRK in die richtige Richtung rechnen.</p>
+<table>
+<tr><th>Kennzahl</th><th>Bedeutung</th></tr>
+<tr><td class="c">1 … 4</td><td>S liegt schräg (diagonal) zu P. Das sind die üblichen Lagen für Längs- und Plandrehmeißel außen und innen.</td></tr>
+<tr><td class="c">5 … 8</td><td>S liegt genau in Richtung einer Achse neben P, z. B. bei Stech- oder Kopierwerkzeugen, die mittig auf der Spitze vermessen sind.</td></tr>
+<tr><td class="c">9 (bei manchen Steuerungen 0)</td><td>Vermessen wurde auf den Schneidenmittelpunkt S selbst, P und S fallen zusammen.</td></tr>
+</table>
+<p class="small">Welche Zahl zu welcher Richtung gehört, legt der Steuerungshersteller in einem Bild fest. Außerdem hängt sie davon ab, ob das Werkzeug vor oder hinter der Drehmitte steht. In der Ausbildung oft genannt (Werkzeug hinter der Drehmitte): Außen-Längsdrehmeißel Lage 3, Innendrehmeißel Lage 2. Das entspricht der üblichen Darstellung nach DIN; trotzdem immer im Handbuch der eigenen Steuerung nachsehen.</p>
+
+<h3>An- und Wegfahrstrategien</h3>
+<table>
+<tr><th>Strategie</th><th>Beschreibung</th><th>Einsatz</th></tr>
+<tr><td>Eilgang auf Sicherheitsabstand</td><td>G00 bis ca. 1 … 2 mm vor das Werkstück, erst dann mit G01 schneiden</td><td>immer. Nie im Eilgang in den Werkstoff fahren.</td></tr>
+<tr><td>Achsen getrennt anfahren</td><td>zuerst die Achse fahren, die vom Werkstück und vom Spannmittel weg führt, danach die andere</td><td>verhindert Kollisionen mit Spannmittel und Reitstock</td></tr>
+<tr><td>Linear in Verlängerung der Kontur</td><td>Anfahrgerade liegt in der Verlängerung des ersten Konturelements (z. B. einer Fase)</td><td>Drehen. Sauberer Anschnitt, SRK hat genug Weg.</td></tr>
+<tr><td>Tangential im Viertel- oder Halbkreis</td><td>weiches Einlaufen in die Kontur ohne Stehenbleiben</td><td>Fräsen von Außen- und Innenkonturen. Keine Freischneidmarke.</td></tr>
+<tr><td>Senkrecht zur Kontur</td><td>Anfahren senkrecht auf ein Konturelement</td><td>nur wenn nichts anderes möglich ist. Am Einstichpunkt entsteht oft eine Marke.</td></tr>
+<tr><td>Wegfahren</td><td>zuerst von der Fläche abheben (beim Drehen radial nach außen, beim Fräsen tangential oder in Z), dann G40 und zum Wechselpunkt</td><td>schützt die fertige Oberfläche</td></tr>
+</table>
+
+<h3>Zyklen (allgemein)</h3>
+<p>Zyklen sind fertige Unterprogramme der Steuerung für immer wiederkehrende Arbeitsgänge. Man übergibt nur Kennwerte, die Steuerung erzeugt die einzelnen Bewegungen selbst. Name, Aufruf und Parameter sind <b>je nach Steuerung verschieden</b> (z. B. Siemens, Heidenhain, Fanuc, PAL). Gemeinsam sind ihnen diese Typen:</p>
+<table>
+<tr><th>Zyklus</th><th>Typische Parameter</th><th>Was er macht</th></tr>
+<tr><td>Abspanzyklus (längs / plan / konturparallel)</td><td>Konturbeschreibung, Zustellung, Aufmaß in X und Z, Vorschub</td><td>schruppt eine Kontur in mehreren Schnitten, wahlweise mit Schlichtschnitt</td></tr>
+<tr><td>Einstechzyklus</td><td>Lage, Breite und Tiefe des Einstichs, Verweilzeit, Rückzug</td><td>sticht Nuten in mehreren Hüben</td></tr>
+<tr><td>Freistichzyklus</td><td>Form (z. B. nach DIN 509), Lage</td><td>dreht genormte Freistiche</td></tr>
+<tr><td>Gewindezyklus</td><td>Steigung, Gewindetiefe, Anzahl Schnitte, Anfang und Ende, Zustellart</td><td>schneidet Gewinde in mehreren Durchgängen, synchron zur Spindel</td></tr>
+<tr><td>Bohrzyklen</td><td>Bohrtiefe, Sicherheitsabstand, Zustellung, Verweilzeit</td><td>Bohren, Tiefbohren mit Spanbrechen oder Entspanen, Gewindebohren, Reiben</td></tr>
+<tr><td>Fräszyklen</td><td>Maße der Tasche, Zapfen oder Nut, Zustellung, seitliche Zustellung, Aufmaß</td><td>räumt Taschen und Nuten aus, fräst Zapfen</td></tr>
+<tr><td>Bohrbilder</td><td>Lochkreis (Mittelpunkt, Radius, Anzahl) oder Lochreihe</td><td>wiederholt einen Bohrzyklus an mehreren Positionen</td></tr>
+</table>
+<p class="small">Unterprogramme (selbst geschrieben) arbeiten ähnlich: Sie werden mit einer Nummer aufgerufen, auf Wunsch mehrfach wiederholt, und enden mit einem Rücksprungbefehl (z. B. M17 oder RET, je nach Steuerung).</p>
+
+<h3>Beispiel: Schlichtprogramm für eine Drehkontur</h3>
+<div class="figs">
+<figure class="w3 b">
+<svg viewBox="0 0 360 215" width="360" height="215" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="9">
+<rect x="32" y="52" width="284" height="128" fill="none" stroke="#888" stroke-dasharray="4 3"/>
+<text x="250" y="47" fill="#666">Rohteil Ø32</text>
+<path d="M300,180 L300,108 L292,100 L196,100 A16,16 0 0 1 180,84 L180,68 L172,60 L60,60 L60,180 Z" fill="#dde6f0" stroke="#000" stroke-width="1.6"/>
+<line x1="20" y1="180" x2="345" y2="180" stroke="#000" stroke-dasharray="12 3 2 3"/>
+<line x1="300" y1="195" x2="345" y2="195" stroke="#000" marker-end="url(#ar)"/>
+<defs><marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z"/></marker></defs>
+<line x1="330" y1="180" x2="330" y2="142" stroke="#000" marker-end="url(#ar)"/>
+<text x="347" y="198">+Z</text><text x="334" y="140">+X</text>
+<circle cx="300" cy="180" r="3" fill="#fff" stroke="#000"/><text x="304" y="176">W</text>
+<text x="230" y="95">Ø20</text>
+<text x="120" y="55">Ø30</text>
+<text x="200" y="78">R2</text>
+<text x="303" y="103">Fase 1×45°</text>
+<text x="160" y="57">1×45°</text>
+<text x="176" y="210">Z−15</text><text x="52" y="210">Z−30</text><text x="190" y="120">Z−13</text>
+<line x1="180" y1="183" x2="180" y2="200" stroke="#000" stroke-width="0.5"/>
+<line x1="60" y1="183" x2="60" y2="200" stroke="#000" stroke-width="0.5"/>
+<text x="64" y="172" fill="#444">Werkstück, halber Schnitt über der Drehachse</text>
+</svg>
+<figcaption>Eigene Skizze: Fertigkontur (Maßstab ca. 8 px = 1 mm), Werkzeug hinter der Drehmitte, Werkstücknullpunkt W in der Stirnfläche</figcaption>
+</figure>
+</div>
+<p><b>Vorgaben:</b> Rohteil Ø32, außen bereits vorgeschruppt mit Aufmaß (z. B. per Abspanzyklus). Schlichtdrehmeißel T03, Korrekturspeicher D03, r<sub>ε</sub> = 0,8 mm. v<sub>c</sub> = 200 m/min, f = 0,1 mm/U. X wird im Durchmesser programmiert. Werkzeugwechselpunkt X100 Z100.</p>
+<table>
+<tr><th>Satz</th><th>Erklärung</th></tr>
+<tr><td class="f">%1001</td><td>Programmanfang mit Programmnummer</td></tr>
+<tr><td class="f">N10 G18 G90 G95</td><td>Ebene XZ (Drehen), Absolutmaß, Vorschub in mm/U</td></tr>
+<tr><td class="f">N20 G54</td><td>Nullpunktverschiebung auf W (Mitte Stirnfläche) aktivieren</td></tr>
+<tr><td class="f">N30 G00 X100 Z100</td><td>Werkzeugwechselpunkt anfahren</td></tr>
+<tr><td class="f">N40 T03 D03</td><td>Schlichtmeißel einschwenken, Korrekturwerte aus Speicher 3 laden</td></tr>
+<tr><td class="f">N50 G92 S3000</td><td>Drehzahlbegrenzung auf 3000 1/min. Wichtig bei G96, weil die Drehzahl zur Mitte hin stark ansteigt. Der Befehl ist steuerungsabhängig (z. B. G92 bei PAL, LIMS bei Siemens, G50 bei Fanuc).</td></tr>
+<tr><td class="f">N60 G96 S200 M04</td><td>Konstante Schnittgeschwindigkeit 200 m/min, Spindel ein. Ob M03 oder M04 richtig ist, hängt von der Lage der Schneide und von der Maschine ab.</td></tr>
+<tr><td class="f">N70 G00 X34 Z0 M08</td><td>Im Eilgang auf Höhe der Stirnfläche, 1 mm über dem Rohteil. Kühlschmierstoff ein.</td></tr>
+<tr><td class="f">N80 G01 X-1.6 F0.1</td><td>Plandrehen der Stirnfläche bis über die Mitte. Ohne SRK muss P um 2·r<sub>ε</sub> (Durchmesser) über die Mitte hinaus fahren, sonst bleibt ein kleiner Zapfen stehen.</td></tr>
+<tr><td class="f">N90 G00 Z2</td><td>Von der Stirnfläche abheben (Sicherheitsabstand 2 mm)</td></tr>
+<tr><td class="f">N100 G42 G00 X14 Z2</td><td>SRK rechts einschalten (Außenkontur Richtung Futter) und auf den Anfahrpunkt in der Verlängerung der Fase fahren. Der Punkt liegt außerhalb des Werkstücks, der Weg ist größer als r<sub>ε</sub>.</td></tr>
+<tr><td class="f">N110 G01 X20 Z-1</td><td>Fase 1×45° drehen. Die Anfahrgerade geht nahtlos in die Fase über (X18 Z0 liegt auf dieser Geraden).</td></tr>
+<tr><td class="f">N120 Z-13</td><td>Ø20 längs drehen bis zum Beginn des Radius (G01 und F wirken modal weiter)</td></tr>
+<tr><td class="f">N130 G02 X24 Z-15 R2</td><td>Hohlkehle R2 im Uhrzeigersinn (Ansicht mit Werkzeug hinter der Drehmitte) bis zur Schulter</td></tr>
+<tr><td class="f">N140 G01 X28</td><td>Planschulter nach außen drehen</td></tr>
+<tr><td class="f">N150 X30 Z-16</td><td>Fase 1×45° an der Schulter</td></tr>
+<tr><td class="f">N160 Z-30</td><td>Ø30 längs drehen</td></tr>
+<tr><td class="f">N170 X34</td><td>Radial über den Rohteildurchmesser frei fahren</td></tr>
+<tr><td class="f">N180 G40 G00 X40 Z2</td><td>SRK abwählen, dabei im Eilgang von der Kontur weg</td></tr>
+<tr><td class="f">N190 G00 X100 Z100 M09</td><td>Zum Werkzeugwechselpunkt, Kühlschmierstoff aus</td></tr>
+<tr><td class="f">N200 M05</td><td>Spindel aus</td></tr>
+<tr><td class="f">N210 M30</td><td>Programmende mit Rücksprung zum Programmanfang</td></tr>
+</table>
+<p class="small">Probe der Geometrie: Der Mittelpunkt von R2 liegt bei X24 Z−13. Der Startpunkt X20 Z−13 und der Endpunkt X24 Z−15 liegen beide 2 mm (Radiusmaß) davon entfernt. Die Kreisrichtung G02/G03 wird mit Blick gegen die positive Y-Achse festgelegt. Bei einer Maschine mit Werkzeug vor der Drehmitte sieht die Skizze gespiegelt aus, das Programm bleibt aber gleich. Das Beispiel ist ein Lehrbeispiel nach DIN 66025. Vor dem Einsatz an einer Maschine an die eigene Steuerung anpassen und im Simulator prüfen.</p>

@@ -1,0 +1,73 @@
+<h2 class="pb">Flächen und Körper</h2>
+<p class="small">Ergänzt das Kapitel „Geometrie“ (Grundformeln für Quadrat, Rechteck, Kreis, Würfel, Quader). Formeln, für die schon ein Rechner existiert, sind mit (R) markiert.</p>
+
+<h3>Flächen</h3>
+<table>
+<tr><th>Fläche</th><th>Flächeninhalt A</th><th>Umfang / weitere Größen</th></tr>
+<tr><td>Parallelogramm, Raute</td><td><span class="f">A = l · h</span>; Raute: <span class="f">A = e · f / 2</span></td><td>e, f = Diagonalen der Raute</td></tr>
+<tr><td>Trapez (R)</td><td><span class="f">A = (l<sub>1</sub> + l<sub>2</sub>) / 2 · h</span></td><td>mittlere Länge l<sub>m</sub> = (l<sub>1</sub> + l<sub>2</sub>)/2</td></tr>
+<tr><td>Dreieck</td><td><span class="f">A = g · h / 2</span>; aus zwei Seiten (R): <span class="f">A = a · b · sin γ / 2</span></td><td>gleichseitig: <span class="f">A = √3/4 · a²</span>, h = √3/2 · a</td></tr>
+<tr><td>Regelmäßiges Sechseck</td><td><span class="f">A = √3/2 · s² ≈ 0,866 · s²</span></td><td>s = Schlüsselweite; Eckmaß <span class="f">e = 2 · s / √3</span>; Seite a = e/2</td></tr>
+<tr><td>Regelmäßiges n-Eck</td><td><span class="f">A = n · a² / (4 · tan(180°/n))</span></td><td>Umkreis-Ø <span class="f">D = a / sin(180°/n)</span></td></tr>
+<tr><td>Kreisring (R)</td><td><span class="f">A = π/4 · (D² − d²)</span></td><td>–</td></tr>
+<tr><td>Kreisausschnitt (Sektor)</td><td><span class="f">A = π · d²/4 · α/360°</span> = l<sub>B</sub> · r / 2</td><td>Bogen <span class="f">l<sub>B</sub> = π · d · α/360°</span></td></tr>
+<tr><td>Kreisabschnitt (Segment) (R)</td><td><span class="f">A = d²/8 · (α̂ − sin α)</span></td><td>Sehne <span class="f">s = d · sin(α/2)</span>; Höhe <span class="f">h = d/2 · (1 − cos(α/2))</span></td></tr>
+<tr><td>Ellipse</td><td><span class="f">A = π · D · d / 4</span></td><td><span class="f">U ≈ π/2 · (3 · (D + d) − √((3D + d) · (D + 3d)))</span> (Ramanujan, sehr genau)</td></tr>
+</table>
+<p class="small">α̂ = Winkel im Bogenmaß (α · π/180°). Die einfache Ellipsen-Näherung U ≈ π · (D + d)/2 aus „Geometrie“ ist nur bei fast kreisförmigen Ellipsen brauchbar.</p>
+
+<h3>Körper</h3>
+<table>
+<tr><th>Körper</th><th>Volumen V</th><th>Oberfläche A<sub>O</sub> / Mantel A<sub>M</sub></th></tr>
+<tr><td>Prisma, gerader Zylinder allgemein</td><td><span class="f">V = A<sub>G</sub> · h</span></td><td><span class="f">A<sub>O</sub> = 2 · A<sub>G</sub> + U · h</span></td></tr>
+<tr><td>Zylinder</td><td><span class="f">V = π · d²/4 · h</span></td><td><span class="f">A<sub>O</sub> = π · d · h + π · d²/2</span></td></tr>
+<tr><td>Hohlzylinder (Rohr)</td><td><span class="f">V = π/4 · (D² − d²) · h</span></td><td><span class="f">A<sub>O</sub> = π · (D + d) · h + π/2 · (D² − d²)</span></td></tr>
+<tr><td>Pyramide</td><td><span class="f">V = A<sub>G</sub> · h / 3</span> (Rechteck: a · b · h/3)</td><td>A<sub>O</sub> = A<sub>G</sub> + Summe der Dreiecksflächen</td></tr>
+<tr><td>Pyramidenstumpf (R)</td><td><span class="f">V = h/3 · (A<sub>1</sub> + A<sub>2</sub> + √(A<sub>1</sub> · A<sub>2</sub>))</span></td><td>–</td></tr>
+<tr><td>Kegel</td><td><span class="f">V = π · d² · h / 12</span></td><td><span class="f">A<sub>M</sub> = π · d · h<sub>s</sub>/2</span>, <span class="f">h<sub>s</sub> = √(h² + d²/4)</span>; A<sub>O</sub> = A<sub>M</sub> + π · d²/4</td></tr>
+<tr><td>Kegelstumpf (R)</td><td><span class="f">V = π · h/12 · (D² + D · d + d²)</span></td><td><span class="f">A<sub>M</sub> = π · h<sub>s</sub> · (D + d)/2</span>, <span class="f">h<sub>s</sub> = √(h² + (D − d)²/4)</span></td></tr>
+<tr><td>Kugel (R)</td><td><span class="f">V = π · d³/6</span></td><td><span class="f">A<sub>O</sub> = π · d²</span></td></tr>
+<tr><td>Hohlkugel</td><td><span class="f">V = π · (D³ − d³)/6</span></td><td>außen π · D², innen π · d²</td></tr>
+<tr><td>Kugelabschnitt (Höhe h, Kugel-Ø d)</td><td><span class="f">V = π · h² · (3 · d/2 − h)/3</span></td><td>Kalotte <span class="f">A<sub>M</sub> = π · d · h</span></td></tr>
+<tr><td>Kugelschicht (Radien r<sub>1</sub>, r<sub>2</sub>)</td><td><span class="f">V = π · h/6 · (3 · r<sub>1</sub>² + 3 · r<sub>2</sub>² + h²)</span></td><td><span class="f">A<sub>M</sub> = π · d · h</span> (d = Kugel-Ø)</td></tr>
+<tr><td>Kreisring-Körper (Torus, O-Ring)</td><td><span class="f">V = π² · D · d²/4</span></td><td><span class="f">A<sub>O</sub> = π² · D · d</span>; D = mittlerer Ring-Ø, d = Schnur-Ø</td></tr>
+<tr><td>Fass (Näherung)</td><td><span class="f">V ≈ π · h · (2 · D² + d²)/12</span></td><td>D = Bauch-Ø, d = Boden-Ø</td></tr>
+</table>
+<p class="small">Mathematische Standardformeln. Masse: <span class="f">m = V · ρ</span> (Rechner „Masse Rundstab“, „Masse Flachstahl“, „Masse Stahlrohr“).</p>
+
+<h3>Guldinsche Regeln (Drehkörper)</h3>
+<p>Dreht sich eine Fläche A (bzw. eine Linie der Länge l) um eine Achse, die sie nicht schneidet, gilt mit dem Abstand r<sub>s</sub> ihres Schwerpunkts von der Achse:</p>
+<p><span class="f">V = 2 · π · r<sub>s</sub> · A</span> &nbsp;&nbsp; <span class="f">A<sub>M</sub> = 2 · π · r<sub>s</sub> · l</span></p>
+<p class="small">Kontrolle am Torus: Kreisfläche A = π · d²/4 im Abstand r<sub>s</sub> = D/2 ergibt V = π² · D · d²/4.</p>
+
+<h3>Schwerpunktlagen</h3>
+<div class="two">
+<table>
+<tr><th>Fläche / Linie</th><th>Schwerpunktabstand</th></tr>
+<tr><td>Rechteck</td><td><span class="f">y<sub>s</sub> = h/2</span></td></tr>
+<tr><td>Dreieck</td><td><span class="f">y<sub>s</sub> = h/3</span> von der Grundlinie (Schnitt der Seitenhalbierenden)</td></tr>
+<tr><td>Trapez</td><td><span class="f">y<sub>s</sub> = h/3 · (l<sub>1</sub> + 2 · l<sub>2</sub>)/(l<sub>1</sub> + l<sub>2</sub>)</span> von l<sub>1</sub></td></tr>
+<tr><td>Halbkreisfläche</td><td><span class="f">y<sub>s</sub> = 4 · r/(3 · π) ≈ 0,424 · r</span></td></tr>
+<tr><td>Viertelkreisfläche</td><td>je 4 · r/(3 · π) von beiden geraden Kanten</td></tr>
+<tr><td>Kreisausschnitt</td><td><span class="f">y<sub>s</sub> = 4 · r · sin(α/2)/(3 · α̂)</span> vom Mittelpunkt</td></tr>
+<tr><td>Kreisabschnitt</td><td><span class="f">y<sub>s</sub> = s³/(12 · A)</span> vom Mittelpunkt (s = Sehne)</td></tr>
+<tr><td>Kreisbogen (Linie)</td><td><span class="f">y<sub>s</sub> = r · s / l<sub>B</sub></span>; Halbkreisbogen 2 · r/π</td></tr>
+</table>
+<table>
+<tr><th>Körper</th><th>Schwerpunktabstand von der Grundfläche</th></tr>
+<tr><td>Prisma, Zylinder</td><td><span class="f">h/2</span></td></tr>
+<tr><td>Kegel, Pyramide (voll)</td><td><span class="f">h/4</span></td></tr>
+<tr><td>Kegelmantel (dünne Schale)</td><td><span class="f">h/3</span></td></tr>
+<tr><td>Kegelstumpf</td><td><span class="f">h/4 · (D² + 2Dd + 3d²)/(D² + Dd + d²)</span></td></tr>
+<tr><td>Halbkugel (voll)</td><td><span class="f">3 · r/8</span></td></tr>
+<tr><td>Halbkugelschale (dünn)</td><td><span class="f">r/2</span></td></tr>
+</table>
+</div>
+<p><b>Zusammengesetzte Flächen:</b> <span class="f">x<sub>s</sub> = Σ(A<sub>i</sub> · x<sub>i</sub>) / Σ A<sub>i</sub></span>, ebenso y<sub>s</sub>; Bohrungen und Aussparungen mit negativer Fläche einsetzen.</p>
+<p class="small">Schwerpunktformeln: Lehrbuchwissen (Integralrechnung), Grenzfälle geprüft (Trapez mit l<sub>2</sub> = 0 → Dreieck h/3; Kegelstumpf mit d = 0 → h/4, mit d = D → h/2).</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>O-Ring</b> mittlerer Ø 50 mm, Schnur 5 mm: <span class="f">V = π² · 50 · 25/4 ≈ 3084 mm³</span>; Guldin: A = 19,63 mm², r<sub>s</sub> = 25 mm → 2 · π · 25 · 19,63 ≈ 3084 mm³ (gleich).<br>
+<b>Kegel</b> d = 60 mm, h = 40 mm: h<sub>s</sub> = √(40² + 30²) = 50 mm, <span class="f">A<sub>M</sub> = π · 60 · 50/2 ≈ 4712 mm²</span>.<br>
+<b>Schwerpunkt</b> Platte A<sub>1</sub> = 2000 mm² bei x<sub>1</sub> = 25 mm mit angesetzter Lasche A<sub>2</sub> = 600 mm² bei x<sub>2</sub> = 60 mm: <span class="f">x<sub>s</sub> = (2000 · 25 + 600 · 60)/2600 ≈ 33,1 mm</span>.<br>
+<b>Ellipse</b> 80 × 50 mm: <span class="f">A ≈ 3142 mm²</span>, <span class="f">U ≈ 206,9 mm</span> (einfache Näherung π · 65 = 204,2 mm).</p>

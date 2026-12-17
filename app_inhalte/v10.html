@@ -1,0 +1,92 @@
+<h2 class="pb">Projektmanagement und Netzplan</h2>
+<p>Ein Projekt ist ein einmaliges Vorhaben mit Ziel, Termin, Budget und eigener Organisation. Das „magische Dreieck“ aus Leistung (Qualität/Umfang), Zeit und Kosten zeigt: Wer eine Größe verändert, beeinflusst die beiden anderen.</p>
+
+<h3>Phasen und Werkzeuge</h3>
+<table>
+<tr><th>Phase</th><th>Inhalt</th><th>Werkzeuge</th></tr>
+<tr><td>Initiierung / Definition</td><td>Ziele (SMART), Auftrag, Rahmen, Beteiligte</td><td>Projektauftrag, Lastenheft (Auftraggeber), Pflichtenheft (Auftragnehmer), Stakeholderanalyse</td></tr>
+<tr><td>Planung</td><td>Aufgaben, Termine, Ressourcen, Kosten, Risiken</td><td>Projektstrukturplan (PSP) mit Arbeitspaketen, Netzplan, Balkendiagramm (Gantt), Risikoanalyse</td></tr>
+<tr><td>Durchführung / Steuerung</td><td>Fortschritt messen, Abweichungen erkennen, gegensteuern</td><td>Meilensteine, Soll-Ist-Vergleich, Earned Value, Statusbericht</td></tr>
+<tr><td>Abschluss</td><td>Abnahme, Dokumentation, Erfahrungen sichern</td><td>Abnahmeprotokoll, Lessons learned</td></tr>
+</table>
+
+<h3>Netzplan (Vorgangsknoten)</h3>
+<table>
+<tr><th>Begriff</th><th>Rechnung</th></tr>
+<tr><td>Vorwärtsrechnung</td><td class="f">FAZ = größtes FEZ aller Vorgänger (Start: 0); FEZ = FAZ + D</td></tr>
+<tr><td>Rückwärtsrechnung</td><td class="f">SEZ = kleinstes SAZ aller Nachfolger (Ende: Projektdauer); SAZ = SEZ − D</td></tr>
+<tr><td>Gesamtpuffer</td><td class="f">GP = SAZ − FAZ = SEZ − FEZ</td></tr>
+<tr><td>Freier Puffer</td><td class="f">FP = kleinstes FAZ der Nachfolger − FEZ</td></tr>
+<tr><td>Kritischer Weg</td><td>Kette der Vorgänge mit GP = 0; jede Verzögerung dort verschiebt das Projektende</td></tr>
+</table>
+<p class="small">FAZ/FEZ frühester Anfangs-/Endzeitpunkt, SAZ/SEZ spätester Anfangs-/Endzeitpunkt, D Dauer. Gerechnet wird hier mit Zeitpunkten „Ende Tag“ (Start bei 0); manche Lehrwerke zählen ab Tag 1 und rechnen FEZ = FAZ + D − 1. Der Gesamtpuffer kann nur einmal entlang eines Pfades verbraucht werden; der freie Puffer lässt alle Nachfolger unberührt.</p>
+
+<div class="figs"><figure class="b">
+<svg viewBox="0 0 580 240" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+<defs><marker id="pfb10" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<g stroke="#333" fill="none" marker-end="url(#pfb10)">
+<line x1="90" y1="98" x2="128" y2="40" stroke-width="3"/><line x1="90" y1="98" x2="128" y2="156"/>
+<line x1="210" y1="38" x2="248" y2="38" stroke-width="3"/><line x1="210" y1="158" x2="248" y2="130"/>
+<line x1="210" y1="158" x2="248" y2="206"/><line x1="330" y1="38" x2="368" y2="76" stroke-width="3"/>
+<line x1="330" y1="128" x2="368" y2="80"/><line x1="330" y1="208" x2="488" y2="140"/>
+<line x1="450" y1="78" x2="488" y2="136" stroke-width="3"/>
+</g>
+<g stroke="#333" stroke-width="1.5">
+<rect x="10" y="80" width="80" height="36" fill="#ffe0e0"/><rect x="130" y="20" width="80" height="36" fill="#ffe0e0"/>
+<rect x="130" y="140" width="80" height="36" fill="#fff"/><rect x="250" y="20" width="80" height="36" fill="#ffe0e0"/>
+<rect x="250" y="110" width="80" height="36" fill="#fff"/><rect x="250" y="190" width="80" height="36" fill="#fff"/>
+<rect x="370" y="60" width="80" height="36" fill="#ffe0e0"/><rect x="490" y="120" width="80" height="36" fill="#ffe0e0"/>
+</g>
+<g text-anchor="middle">
+<text x="50" y="103">A · 3</text><text x="170" y="43">B · 5</text><text x="170" y="163">C · 4</text>
+<text x="290" y="43">D · 6</text><text x="290" y="133">E · 2</text><text x="290" y="213">F · 3</text>
+<text x="410" y="83">G · 4</text><text x="530" y="143">H · 2</text>
+</g>
+</svg>
+<figcaption>Beispiel-Netzplan (Vorgang · Dauer in Tagen); kritischer Weg A–B–D–G–H farbig und dick</figcaption>
+</figure></div>
+
+<table>
+<tr><th>Vorgang</th><th class="c">D</th><th class="c">Vorgänger</th><th class="c">FAZ</th><th class="c">FEZ</th><th class="c">SAZ</th><th class="c">SEZ</th><th class="c">GP</th><th class="c">FP</th></tr>
+<tr><td><b>A</b> Konstruktion</td><td class="c">3</td><td class="c">–</td><td class="c">0</td><td class="c">3</td><td class="c">0</td><td class="c">3</td><td class="c">0</td><td class="c">0</td></tr>
+<tr><td><b>B</b> Gestell fertigen</td><td class="c">5</td><td class="c">A</td><td class="c">3</td><td class="c">8</td><td class="c">3</td><td class="c">8</td><td class="c">0</td><td class="c">0</td></tr>
+<tr><td>C Antrieb bestellen</td><td class="c">4</td><td class="c">A</td><td class="c">3</td><td class="c">7</td><td class="c">8</td><td class="c">12</td><td class="c">5</td><td class="c">0</td></tr>
+<tr><td><b>D</b> Gestell schweißen, lackieren</td><td class="c">6</td><td class="c">B</td><td class="c">8</td><td class="c">14</td><td class="c">8</td><td class="c">14</td><td class="c">0</td><td class="c">0</td></tr>
+<tr><td>E Antrieb vormontieren</td><td class="c">2</td><td class="c">C</td><td class="c">7</td><td class="c">9</td><td class="c">12</td><td class="c">14</td><td class="c">5</td><td class="c">5</td></tr>
+<tr><td>F Steuerung programmieren</td><td class="c">3</td><td class="c">C</td><td class="c">7</td><td class="c">10</td><td class="c">15</td><td class="c">18</td><td class="c">8</td><td class="c">8</td></tr>
+<tr><td><b>G</b> Endmontage</td><td class="c">4</td><td class="c">D, E</td><td class="c">14</td><td class="c">18</td><td class="c">14</td><td class="c">18</td><td class="c">0</td><td class="c">0</td></tr>
+<tr><td><b>H</b> Inbetriebnahme</td><td class="c">2</td><td class="c">F, G</td><td class="c">18</td><td class="c">20</td><td class="c">18</td><td class="c">20</td><td class="c">0</td><td class="c">0</td></tr>
+</table>
+<p class="small">Projektdauer 20 Tage, kritischer Weg A–B–D–G–H. C hat 5 Tage Gesamtpuffer, aber keinen freien Puffer: Verzögert sich C, schrumpft der Puffer von E. Beispiel frei gewählt, mit Python nachgerechnet (scripts/b10_calc.py).</p>
+
+<h3>PERT-Schätzung (Dreipunktschätzung)</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th></tr>
+<tr><td>Erwartete Dauer</td><td class="f">t<sub>e</sub> = (a + 4 · m + b) / 6</td></tr>
+<tr><td>Standardabweichung je Vorgang</td><td class="f">σ = (b − a) / 6</td></tr>
+<tr><td>Kritischer Weg</td><td class="f">T<sub>E</sub> = Σ t<sub>e</sub>; σ<sub>P</sub> = √(Σ σ²)</td></tr>
+<tr><td>Termin-Wahrscheinlichkeit</td><td class="f">z = (T − T<sub>E</sub>) / σ<sub>P</sub> → Wahrscheinlichkeit aus der Normalverteilung</td></tr>
+</table>
+<p><b>Beispiel:</b> Drei Vorgänge auf dem kritischen Weg, Schätzungen (a / m / b) in Wochen: 2/3/5, 4/5/9, 5/6/10.<br>
+t<sub>e</sub> = 3,17 + 5,50 + 6,50 = <b>15,17 Wochen</b>; σ = 0,50 / 0,83 / 0,83 → σ<sub>P</sub> = √(0,25 + 0,694 + 0,694) ≈ <b>1,28 Wochen</b>.<br>
+Zusage 16 Wochen: z = (16 − 15,17) / 1,28 ≈ 0,65 → Wahrscheinlichkeit ≈ <b>74 %</b>. Für ca. 95 % (z = 1,645) wären 15,17 + 1,645 · 1,28 ≈ 17,3 Wochen zu nennen.</p>
+<p class="small">a optimistisch, m wahrscheinlichst, b pessimistisch. Die Beta-Verteilungsnäherung und die Normalverteilung der Summe sind Modellannahmen; sie setzen unabhängige Vorgänge und einen eindeutigen kritischen Weg voraus.</p>
+
+<h3>Earned-Value-Analyse (Fertigstellungswert)</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Deutung</th></tr>
+<tr><td>BAC (Budget at Completion)</td><td>geplante Gesamtkosten</td><td>–</td></tr>
+<tr><td>PV (Planned Value)</td><td>Plankosten der bis zum Stichtag geplanten Arbeit</td><td>Soll laut Plan</td></tr>
+<tr><td>EV (Earned Value)</td><td class="f">EV = Fertigstellungsgrad · BAC</td><td>Plankosten der tatsächlich erledigten Arbeit</td></tr>
+<tr><td>AC (Actual Cost)</td><td>Istkosten bis zum Stichtag</td><td>–</td></tr>
+<tr><td>Planabweichung</td><td class="f">SV = EV − PV</td><td>&lt; 0: Verzug</td></tr>
+<tr><td>Kostenabweichung</td><td class="f">CV = EV − AC</td><td>&lt; 0: Überschreitung</td></tr>
+<tr><td>Termin-Index</td><td class="f">SPI = EV / PV</td><td>&lt; 1: hinter dem Plan</td></tr>
+<tr><td>Kosten-Index</td><td class="f">CPI = EV / AC</td><td>&lt; 1: teurer als geplant</td></tr>
+<tr><td>Kostenprognose</td><td class="f">EAC = BAC / CPI</td><td>wenn die bisherige Kosteneffizienz anhält; ETC = EAC − AC, VAC = BAC − EAC</td></tr>
+<tr><td>Nötige Effizienz für den Rest</td><td class="f">TCPI = (BAC − EV) / (BAC − AC)</td><td>&gt; 1: Rest muss effizienter laufen, um das Budget zu halten</td></tr>
+<tr><td>Dauerprognose (Näherung)</td><td class="f">T<sub>Prognose</sub> = T<sub>Plan</sub> / SPI</td><td>grobe Hochrechnung</td></tr>
+</table>
+<p><b>Beispiel:</b> BAC = 200 000 €, Plandauer 10 Monate. Am Stichtag sollten 100 000 € Arbeit erledigt sein (PV); erledigt sind 40 % (EV = 80 000 €), ausgegeben wurden 95 000 € (AC).<br>
+SV = −20 000 €, CV = −15 000 €, SPI = <b>0,80</b>, CPI = <b>0,84</b> → EAC = 200 000 / 0,842 ≈ <b>237 500 €</b> (VAC ≈ −37 500 €), TCPI = 120 000 / 105 000 ≈ <b>1,14</b>; Dauerprognose 10 / 0,8 = <b>12,5 Monate</b>.</p>
+<p class="small">Bezeichnungen nach dem verbreiteten Earned-Value-Management (PMI-Begriffe, deutsche Lehrwerke teils mit „Fertigstellungswert“, „Planwert“, „Istkosten“). Andere EAC-Varianten (z. B. AC + (BAC − EV) bei einmaligen Abweichungen) sind ebenfalls üblich. Eigene Zusammenstellung, Beispiele frei gewählt und nachgerechnet.</p>

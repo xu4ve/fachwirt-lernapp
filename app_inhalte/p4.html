@@ -1,0 +1,51 @@
+<h2 class="pb">Bewegungslehre</h2>
+
+<h3>Geradlinige Bewegung</h3>
+<table>
+<tr><th>Bewegung</th><th>Formeln</th><th>Hinweis</th></tr>
+<tr><td>gleichförmig (v konstant)</td><td><span class="f">v = s / t</span></td><td>1 m/s = 3,6 km/h; 1 m/min = 1/60 m/s</td></tr>
+<tr><td>gleichmäßig beschleunigt, mit Anfangsgeschwindigkeit</td><td><span class="f">v = v<sub>0</sub> + a·t</span><br><span class="f">s = v<sub>0</sub>·t + a·t²/2</span><br><span class="f">v² = v<sub>0</sub>² + 2·a·s</span></td><td>Bremsen: a negativ einsetzen</td></tr>
+<tr><td>aus dem Stand (v<sub>0</sub> = 0)</td><td><span class="f">v = a·t;  s = a·t²/2 = v·t/2;  v = √(2·a·s)</span></td><td>mittlere Geschwindigkeit = v/2</td></tr>
+<tr><td>Bremsen bis Stillstand</td><td><span class="f">s<sub>B</sub> = v² / (2·a);  t<sub>B</sub> = v / a</span></td><td>a = Verzögerung (Betrag)</td></tr>
+<tr><td>Anhalteweg</td><td><span class="f">s = v·t<sub>R</sub> + v² / (2·a)</span></td><td>t<sub>R</sub> = Reaktionszeit (oft 1 s angenommen)</td></tr>
+<tr><td>freier Fall (ohne Luftwiderstand)</td><td><span class="f">v = g·t;  h = g·t²/2;  v = √(2·g·h)</span></td><td>g = 9,81 m/s²</td></tr>
+</table>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 360 150" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<line x1="40" y1="120" x2="340" y2="120" stroke="#000"/>
+<line x1="40" y1="120" x2="40" y2="15" stroke="#000"/>
+<text x="330" y="138">t</text><text x="20" y="22">v</text>
+<polygon points="40,120 140,50 240,50 320,120" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<text x="75" y="105">Anfahren</text><text x="160" y="95">gleichförmig</text><text x="262" y="105">Bremsen</text>
+<text x="190" y="44" text-anchor="middle">v konstant</text>
+</svg>
+<figcaption>v-t-Diagramm: Die Fläche unter der Linie ist der zurückgelegte Weg, die Steigung die Beschleunigung</figcaption>
+</figure>
+</div>
+
+<h3>Kreisbewegung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Winkelgeschwindigkeit</td><td><span class="f">ω = 2·π·n = π·n/30</span></td><td>n in 1/min → ω in 1/s (rad/s)</td></tr>
+<tr><td>Umfangsgeschwindigkeit</td><td><span class="f">v = ω·r = π·d·n</span></td><td>Praxis: v = π·d·n/60 000 (d in mm, n in 1/min → m/s)</td></tr>
+<tr><td>Winkelbeschleunigung</td><td><span class="f">α = Δω / t = π·(n<sub>2</sub> − n<sub>1</sub>) / (30·t)</span></td><td>Hochlaufen und Abbremsen von Spindeln, Motoren</td></tr>
+<tr><td>Drehwinkel aus dem Stand</td><td><span class="f">φ = α·t²/2</span></td><td>Umdrehungen = φ / (2·π)</td></tr>
+<tr><td>Zentripetalkraft (Fliehkraft)</td><td><span class="f">F<sub>z</sub> = m·v²/r = m·ω²·r</span></td><td>wächst mit dem Quadrat der Drehzahl</td></tr>
+</table>
+
+<h3>Anhalteweg (eigene Berechnung, t<sub>R</sub> = 1 s)</h3>
+<table>
+<tr><th class="c">v in km/h</th><th class="c">v in m/s</th><th class="c">Reaktionsweg m</th><th class="c">Bremsweg m (a = 6 m/s²)</th><th class="c">Anhalteweg m (a = 6 m/s²)</th><th class="c">Bremsweg m (a = 8 m/s²)</th></tr>
+<tr><td class="c">30</td><td class="c">8,33</td><td class="c">8,3</td><td class="c">5,8</td><td class="c">14,1</td><td class="c">4,3</td></tr>
+<tr><td class="c">50</td><td class="c">13,89</td><td class="c">13,9</td><td class="c">16,1</td><td class="c">30,0</td><td class="c">12,1</td></tr>
+<tr><td class="c">70</td><td class="c">19,44</td><td class="c">19,4</td><td class="c">31,5</td><td class="c">51,0</td><td class="c">23,6</td></tr>
+<tr><td class="c">100</td><td class="c">27,78</td><td class="c">27,8</td><td class="c">64,3</td><td class="c">92,1</td><td class="c">48,2</td></tr>
+</table>
+<p class="small">Werte berechnet. Verzögerungen sind angenommene Beispielwerte (trockene Fahrbahn grob 6–8 m/s²); bei Flurförderzeugen und Kranen gelten deutlich kleinere Werte laut Hersteller.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Anfahren:</b> Ein Fahrzeug erreicht aus dem Stand in 8 s die Geschwindigkeit 60 km/h = 16,67 m/s. <span class="f">a = 16,67/8 = 2,08 m/s²</span>; <span class="f">s = a·t²/2 = 2,08·64/2 ≈ 66,7 m</span> (= v·t/2).<br>
+<b>Freier Fall:</b> Ein Werkzeug fällt 5 m tief: <span class="f">v = √(2·9,81·5) = 9,9 m/s</span> (≈ 36 km/h), Fallzeit <span class="f">t = √(2·5/9,81) ≈ 1,0 s</span>.</p>
+<p><b>2. Kreisbewegung:</b> Spindel n = 1450 1/min: <span class="f">ω = π·1450/30 = 151,8 1/s</span>; am Radius r = 0,1 m: <span class="f">v = 151,8·0,1 = 15,2 m/s</span>.<br>
+Ein Massestück m = 10 g sitzt auf r = 0,15 m einer Scheibe mit n = 3000 1/min: <span class="f">F<sub>z</sub> = 0,01·0,15·(π·3000/30)² ≈ 148 N</span> – rund das 1500-Fache seiner Gewichtskraft.</p>

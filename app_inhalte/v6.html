@@ -1,0 +1,58 @@
+<h2 class="pb">Teilkostenrechnung und Entscheidungen</h2>
+<p>Die Teilkostenrechnung (Deckungsbeitragsrechnung) rechnet den Produkten nur die <b>variablen Kosten</b> zu. Die Fixkosten fallen kurzfristig ohnehin an und werden als Block vom Deckungsbeitrag abgezogen. Das macht sie zum Werkzeug für kurzfristige Entscheidungen. Grundformeln (db = p − k<sub>v</sub>, Gewinnschwelle, relativer DB) stehen in „Kostenrechnung und Arbeitsplanung“ und „Kalkulation und Investitionsrechnung“.</p>
+
+<h3>Mehrstufige Deckungsbeitragsrechnung (Fixkostendeckungsrechnung)</h3>
+<p>Die Fixkosten werden in Schichten zugeordnet, so weit wie sie sich verursachungsgerecht abgrenzen lassen: Erzeugnisfixkosten (Spezialvorrichtung, Produktmanager), Erzeugnisgruppenfixkosten (Fertigungslinie), Bereichsfixkosten, Unternehmensfixkosten (Geschäftsleitung).</p>
+<table>
+<tr><th>Tausend €</th><th class="c">A</th><th class="c">B</th><th class="c">C</th><th class="c">D</th></tr>
+<tr><td>Umsatzerlöse</td><td class="c">200</td><td class="c">150</td><td class="c">120</td><td class="c">80</td></tr>
+<tr><td>− variable Kosten</td><td class="c">110</td><td class="c">90</td><td class="c">70</td><td class="c">60</td></tr>
+<tr><th>= DB I</th><th class="c">90</th><th class="c">60</th><th class="c">50</th><th class="c">20</th></tr>
+<tr><td>− Erzeugnisfixkosten</td><td class="c">30</td><td class="c">25</td><td class="c">20</td><td class="c">24</td></tr>
+<tr><th>= DB II</th><th class="c">60</th><th class="c">35</th><th class="c">30</th><th class="c">−4</th></tr>
+<tr><td>− Gruppenfixkosten</td><td class="c" colspan="2">40 (Gruppe 1)</td><td class="c" colspan="2">15 (Gruppe 2)</td></tr>
+<tr><th>= DB III</th><th class="c" colspan="2">55</th><th class="c" colspan="2">11</th></tr>
+<tr><td>− Unternehmensfixkosten</td><td class="c" colspan="4">50</td></tr>
+<tr><th>= Betriebsergebnis</th><th class="c" colspan="4">16</th></tr>
+</table>
+<p class="small">Deutung: D hat einen positiven DB I, aber einen negativen DB II. Kurzfristig trägt D 20 000 € zu den Fixkosten bei – Streichen würde das Ergebnis verschlechtern, solange seine Erzeugnisfixkosten weiterlaufen. Lassen sich die 24 000 € vollständig abbauen (Vorrichtung verkaufen, Personal umsetzen), steigt das Ergebnis ohne D um 4 000 €.</p>
+
+<h3>Kennzahlen</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Deckungsbeitragsrate</td><td class="f">DB-Rate = DB / U · 100 % = (p − k<sub>v</sub>) / p · 100 %</td><td>Anteil jedes Umsatz-Euros, der zur Fixkostendeckung bleibt</td></tr>
+<tr><td>Break-even-Umsatz</td><td class="f">U<sub>BE</sub> = K<sub>f</sub> / DB-Rate</td><td>für mehrere Produkte bei gleichbleibendem Sortimentsmix</td></tr>
+<tr><td>Sicherheitsabstand</td><td class="f">S = (U<sub>ist</sub> − U<sub>BE</sub>) / U<sub>ist</sub> · 100 %</td><td>um so viel darf der Umsatz sinken, bevor Verlust entsteht</td></tr>
+<tr><td>Operating Leverage</td><td class="f">Hebel = DB / Betriebsergebnis</td><td>Ergebnisänderung in % ≈ Hebel · Umsatzänderung in %; hoher Hebel = hoher Fixkostenanteil, hohes Risiko</td></tr>
+</table>
+<p><b>Beispiel (Zahlen der Tabelle):</b> U = 550 000 €, DB I gesamt = 220 000 € → DB-Rate <b>40 %</b>. Alle Fixkosten 204 000 € → U<sub>BE</sub> = 204 000 / 0,40 = <b>510 000 €</b>. Sicherheitsabstand (550 − 510) / 550 ≈ <b>7,3 %</b>. Hebel 220 000 / 16 000 = <b>13,75</b>: ein Umsatzrückgang um 5 % senkt das Ergebnis um rund 69 % (11 000 €).</p>
+
+<h3>Preisuntergrenzen</h3>
+<table>
+<tr><th>Art</th><th>Preisuntergrenze je Stück</th><th>Voraussetzung</th></tr>
+<tr><td>kurzfristig</td><td class="f">p<sub>min</sub> = k<sub>v</sub></td><td>freie Kapazität, Fixkosten laufen ohnehin weiter, nur für begrenzte Zeit</td></tr>
+<tr><td>langfristig</td><td class="f">p<sub>min</sub> = k<sub>v</sub> + K<sub>f</sub> / x</td><td>alle Kosten müssen gedeckt werden (Rechner „Stückkosten“)</td></tr>
+<tr><td>liquiditätsorientiert</td><td class="f">p<sub>min</sub> = k<sub>v</sub> + auszahlungswirksame K<sub>f</sub> / x</td><td>Abschreibungen ohne Auszahlung bleiben außen vor; Engpass bei der Zahlungsfähigkeit</td></tr>
+<tr><td>bei Engpass</td><td class="f">p<sub>min</sub> = k<sub>v</sub> + db<sub>rel,verdrängt</sub> · t<sub>Engpass</sub></td><td>der Zusatzauftrag muss auch den DB des verdrängten Produkts ersetzen (Opportunitätskosten)</td></tr>
+</table>
+
+<h3>Typische Entscheidungen</h3>
+<table>
+<tr><th>Entscheidung</th><th>Regel</th><th>Beispiel</th></tr>
+<tr><td>Zusatzauftrag (freie Kapazität)</td><td>annehmen, wenn (p<sub>Z</sub> − k<sub>v</sub>) · x<sub>Z</sub> − auftragsfixe Kosten &gt; 0 und keine Rückwirkung auf andere Preise</td><td>1 000 Stück zu 21 € bei k<sub>v</sub> = 18 € und 2 000 € Sonderrüsten → +1 000 €, annehmen</td></tr>
+<tr><td>Make-or-buy kurzfristig</td><td>Eigenfertigung, solange k<sub>v,eigen</sub> &lt; Einkaufspreis (Fixkosten nicht abbaubar)</td><td>k<sub>v</sub> = 18 € &lt; 24 € → selbst fertigen</td></tr>
+<tr><td>Make-or-buy langfristig</td><td>kritische Menge x = K<sub>f,abbaubar</sub> / (p<sub>Fremd</sub> − k<sub>v,eigen</sub>); darüber Eigenfertigung</td><td>30 000 / (24 − 18) = <b>5 000 Stück/Jahr</b> (Rechner „Kritische Menge“ mit K<sub>f1</sub> = 0)</td></tr>
+<tr><td>Produktionsprogramm ohne Engpass</td><td>alle Produkte mit db &gt; 0 bis zur Absatzgrenze</td><td>–</td></tr>
+<tr><td>Produktionsprogramm mit Engpass</td><td>Rangfolge nach relativem DB (db je Engpasseinheit)</td><td>siehe unten</td></tr>
+</table>
+<p class="small">Neben dem Rechenergebnis zählen bei Make-or-buy auch Qualität, Know-how, Lieferzuverlässigkeit, Abhängigkeit vom Lieferanten und Auslastung der eigenen Fertigung.</p>
+
+<p><b>Beispiel Engpass:</b> Fräszentrum mit 1 200 h je Quartal.</p>
+<table>
+<tr><th>Produkt</th><th class="c">db €/Stück</th><th class="c">Fräszeit min/Stück</th><th class="c">db je Engpassstunde €/h</th><th class="c">Rang</th><th class="c">Absatzgrenze Stück</th><th class="c">Plan Stück</th><th class="c">Fräsen h</th><th class="c">DB €</th></tr>
+<tr><td>X</td><td class="c">30</td><td class="c">20</td><td class="c">90</td><td class="c">2</td><td class="c">1 500</td><td class="c">1 500</td><td class="c">500</td><td class="c">45 000</td></tr>
+<tr><td>Y</td><td class="c">40</td><td class="c">40</td><td class="c">60</td><td class="c">3</td><td class="c">1 200</td><td class="c">450</td><td class="c">300</td><td class="c">18 000</td></tr>
+<tr><td>Z</td><td class="c">24</td><td class="c">12</td><td class="c">120</td><td class="c">1</td><td class="c">2 000</td><td class="c">2 000</td><td class="c">400</td><td class="c">48 000</td></tr>
+<tr><th colspan="7">Summe</th><th class="c">1 200</th><th class="c">111 000</th></tr>
+</table>
+<p class="small">Y hat den höchsten Stück-DB, bindet aber den Engpass am längsten und kommt deshalb zuletzt. Ein Zusatzauftrag, der eine Frässtunde braucht, muss hier mindestens 60 €/h über seinen variablen Kosten bringen (verdrängt wird Y). Eigene Zusammenstellung nach Lehrbuchstandard, alle Zahlen frei gewählt und nachgerechnet.</p>

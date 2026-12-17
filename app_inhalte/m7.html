@@ -1,0 +1,64 @@
+<h2 class="pb">Riementriebe</h2>
+
+<h3>Riemenarten</h3>
+<table>
+<tr><th>Riemenart</th><th>Kraftübertragung</th><th>Eigenschaften</th><th>Wirkungsgrad (Richtwert)</th></tr>
+<tr><td>Flachriemen</td><td>Reibschluss</td><td>hohe Geschwindigkeiten, große Achsabstände, ca. 1–2 % Dehnschlupf</td><td class="c">ca. 96–98 %</td></tr>
+<tr><td>Keilriemen / Schmalkeilriemen</td><td>Reibschluss, Keilwirkung in der Rille</td><td>große Kräfte bei kleiner Vorspannung, mehrere Riemen nebeneinander möglich, Schlupf</td><td class="c">ca. 93–95 %</td></tr>
+<tr><td>Keilrippenriemen</td><td>Reibschluss</td><td>dünn und biegewillig, kleine Scheiben, hohe Übersetzungen</td><td class="c">–</td></tr>
+<tr><td>Zahnriemen</td><td>Formschluss</td><td>schlupffrei und winkeltreu (Positionierantriebe), kaum Vorspannung</td><td class="c">ca. 96 % und mehr</td></tr>
+</table>
+<p class="small">Wirkungsgrade nach Online-Rechnerangaben, nur eine Quelle; Richtwerte.</p>
+
+<h3>Formeln offener Riementrieb</h3>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 360 150" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<circle cx="80" cy="75" r="30" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<circle cx="260" cy="75" r="55" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<line x1="78" y1="45" x2="255" y2="20" stroke="#000" stroke-width="2"/>
+<line x1="78" y1="105" x2="255" y2="130" stroke="#000" stroke-width="2"/>
+<line x1="80" y1="75" x2="260" y2="75" stroke="#c00" stroke-dasharray="4,3"/>
+<text x="170" y="70" text-anchor="middle" fill="#c00">e</text>
+<text x="80" y="79" text-anchor="middle">d₁</text>
+<text x="260" y="79" text-anchor="middle">d₂</text>
+<text x="40" y="20">β₁ (klein, &lt; 180°)</text>
+<text x="165" y="146">Leertrum F₂ / Lasttrum F₁</text>
+</svg>
+<figcaption>Offener Riementrieb: kleine Scheibe d₁, große Scheibe d₂, Achsabstand e</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Übersetzung</td><td><span class="f">i = n<sub>1</sub>/n<sub>2</sub> = d<sub>2</sub>/d<sub>1</sub></span></td><td>Schlupf vernachlässigt</td></tr>
+<tr><td>Riemengeschwindigkeit</td><td><span class="f">v = π·d·n / 60 000</span></td><td>d in mm, n in 1/min → m/s (wie Umfangsgeschwindigkeit)</td></tr>
+<tr><td>Umschlingungswinkel klein</td><td><span class="f">β<sub>1</sub> = 180° − 2·arcsin((d<sub>2</sub> − d<sub>1</sub>)/(2·e))</span></td><td>große Scheibe: β<sub>2</sub> = 360° − β<sub>1</sub></td></tr>
+<tr><td>Riemenlänge (Näherung)</td><td><span class="f">L ≈ 2·e + π/2·(d<sub>1</sub> + d<sub>2</sub>) + (d<sub>2</sub> − d<sub>1</sub>)²/(4·e)</span></td><td>bei Keilriemen mit Richtdurchmessern d<sub>d</sub> rechnen</td></tr>
+<tr><td>Achsabstand aus Riemenlänge</td><td><span class="f">e = (b + √(b² − 2·(d<sub>2</sub> − d<sub>1</sub>)²)) / 4</span></td><td>mit b = L − π/2·(d<sub>1</sub> + d<sub>2</sub>)</td></tr>
+<tr><td>Umfangskraft</td><td><span class="f">F<sub>u</sub> = P/v = 60·10<sup>6</sup>·P / (π·d·n)</span></td><td>P in kW, d in mm, n in 1/min → N</td></tr>
+<tr><td>Trumkräfte</td><td><span class="f">F<sub>u</sub> = F<sub>1</sub> − F<sub>2</sub></span></td><td>F<sub>1</sub> Lasttrum (ziehend), F<sub>2</sub> Leertrum</td></tr>
+<tr><td>Seilreibung (Eytelwein)</td><td><span class="f">F<sub>1</sub> / F<sub>2</sub> ≤ e<sup>µ·β</sup></span></td><td>β im Bogenmaß; Keilriemen: wirksame Reibungszahl µ' = µ / sin(α/2)</td></tr>
+<tr><td>Wellenbelastung</td><td><span class="f">F<sub>W</sub> = √(F<sub>1</sub>² + F<sub>2</sub>² − 2·F<sub>1</sub>·F<sub>2</sub>·cos β)</span></td><td>belastet Wellen und Lager</td></tr>
+<tr><td>Biegefrequenz</td><td><span class="f">f<sub>B</sub> = z·v / L</span></td><td>z = Anzahl Scheiben; L in m, v in m/s → 1/s; Grenzwert laut Riemenhersteller</td></tr>
+<tr><td>Anzahl Keilriemen</td><td><span class="f">z = P·c<sub>B</sub> / (P<sub>N</sub>·c<sub>β</sub>·c<sub>L</sub>)</span></td><td>P<sub>N</sub> = Nennleistung je Riemen, c<sub>B</sub> Betriebsfaktor (≥ 1), c<sub>β</sub> Winkelfaktor (≤ 1 bei β &lt; 180°), c<sub>L</sub> Längenfaktor; Werte aus Herstellerkatalog</td></tr>
+</table>
+<p class="small">Bezeichnungen der Beiwerte unterscheiden sich je Hersteller (c<sub>1</sub>, c<sub>2</sub>, c<sub>3</sub> …); Prinzip: Antriebsleistung mit Betriebsfaktor erhöhen, Riemenleistung mit Winkel- und Längenfaktor mindern. Keilriemenwerte sind nicht genormt, immer Herstellerangaben verwenden.</p>
+
+<h3>Schmalkeilriemen (DIN 7753-1 / ISO 4184), Profilmaße</h3>
+<table>
+<tr><th>Profil</th><th class="c">obere Breite b<sub>o</sub> mm (ca.)</th><th class="c">Richtbreite b<sub>d</sub> mm (ca.)</th><th class="c">Höhe h mm (ca.)</th></tr>
+<tr><td>SPZ</td><td class="c">9,7</td><td class="c">8,5</td><td class="c">8</td></tr>
+<tr><td>SPA</td><td class="c">12,7</td><td class="c">11</td><td class="c">10</td></tr>
+<tr><td>SPB</td><td class="c">16,3</td><td class="c">14</td><td class="c">13</td></tr>
+<tr><td>SPC</td><td class="c">22</td><td class="c">19</td><td class="c">18</td></tr>
+</table>
+<p class="small">Nach Herstellerdatenblättern (optibelt). Bezeichnung z. B. „SPA 1250“ = Profil SPA, Richtlänge 1250 mm. Kleinste zulässige Scheibendurchmesser je Profil laut Herstellerkatalog.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Geometrie:</b> d<sub>1</sub> = 100 mm, d<sub>2</sub> = 200 mm, e = 400 mm, n<sub>1</sub> = 1450 1/min.<br>
+i = 2, n<sub>2</sub> = 725 1/min; <span class="f">β<sub>1</sub> = 180° − 2·arcsin(100/800) = 165,6°</span>;
+<span class="f">L ≈ 800 + 471,2 + 6,25 = 1277,5 mm</span>; <span class="f">v = π·100·1450/60 000 = 7,59 m/s</span>; Biegefrequenz mit z = 2: <span class="f">f<sub>B</sub> = 2·7,59/1,2775 ≈ 11,9 1/s</span>.<br>
+Gewählt wird ein Riemen L = 1250 mm: <span class="f">b = 1250 − 471,2 = 778,8</span>, <span class="f">e = (778,8 + √(778,8² − 2·100²))/4 ≈ 386 mm</span>.</p>
+<p><b>2. Kräfte (Flachriemen, µ = 0,3):</b> P = 4 kW an d<sub>1</sub> = 100 mm, n = 1450 1/min: <span class="f">F<sub>u</sub> = 60·10<sup>6</sup>·4/(π·100·1450) ≈ 527 N</span>.
+e<sup>0,3·2,891</sup> = 2,38 → F<sub>2</sub> = F<sub>u</sub>/(2,38 − 1) ≈ 382 N, F<sub>1</sub> ≈ 909 N; Wellenbelastung <span class="f">F<sub>W</sub> ≈ 1280 N</span>.<br>
+<b>Keilriemenzahl:</b> P = 11 kW, c<sub>B</sub> = 1,2, P<sub>N</sub> = 3,9 kW, c<sub>β</sub> = 0,96, c<sub>L</sub> = 0,98 (angenommene Katalogwerte): <span class="f">z = 11·1,2/(3,9·0,96·0,98) = 3,6 → 4 Riemen</span>.</p>

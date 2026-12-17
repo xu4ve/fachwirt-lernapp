@@ -1,0 +1,2329 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Formel- und Tabellensammlung Metall</title>
+<style>
+@page { size: A4; margin: 14mm 13mm 16mm 13mm; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.2pt; line-height: 1.35; color: #1a1a1a; margin: 0; }
+h1 { font-size: 22pt; margin: 0 0 4px; color: #123a5c; }
+h2 { font-size: 13pt; color: #fff; background: #123a5c; padding: 4px 8px; margin: 14px 0 6px; break-after: avoid; }
+h3 { font-size: 10.5pt; color: #123a5c; border-bottom: 1.5px solid #9db4c8; margin: 10px 0 4px; padding-bottom: 1px; break-after: avoid; }
+p { margin: 3px 0; }
+table { border-collapse: collapse; width: 100%; margin: 3px 0 6px; break-inside: avoid; }
+th, td { border: 1px solid #b9c6d2; padding: 2px 5px; text-align: left; vertical-align: top; }
+th { background: #e3ebf2; font-weight: 600; }
+td.c, th.c { text-align: center; }
+.f { font-family: "Cambria Math", Cambria, "Times New Roman", serif; font-size: 10pt; white-space: nowrap; }
+.two { columns: 2; column-gap: 12px; }
+.two > * { break-inside: avoid; }
+.note { background: #fff6dc; border-left: 4px solid #e0a800; padding: 4px 8px; margin: 6px 0; font-size: 8.6pt; }
+.cover { text-align: left; border-bottom: 3px solid #123a5c; padding-bottom: 8px; margin-bottom: 8px; }
+.toc { columns: 2; font-size: 9.5pt; margin: 6px 0; padding-left: 18px; }
+.pb { break-before: page; }
+.small { font-size: 8.2pt; color: #444; }
+body { counter-reset: sec; }
+h2 { counter-increment: sec; }
+h2::before { content: counter(sec) ". "; }
+.toc li { margin: 1px 0; }
+.stk { display: inline-flex; flex-direction: column; font-size: 7.4pt; line-height: 1.05; vertical-align: middle; margin-left: 2px; }
+.tf { display: inline-table; border-collapse: collapse; width: auto; margin: 2px 4px; vertical-align: middle; }
+.tf td { border: 1.3px solid #222; padding: 1px 6px; text-align: center; font-size: 9.5pt; }
+.box { border: 1px solid #222; padding: 0 3px; }
+.oval { border: 1px solid #222; border-radius: 9px; padding: 0 6px; }
+.figs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin: 4px 0 8px; break-inside: avoid; }
+.figs.f4 { grid-template-columns: repeat(4, 1fr); }
+.figs.f3 { grid-template-columns: repeat(3, 1fr); }
+.figs figure { margin: 0; border: 1px solid #b9c6d2; padding: 3px 2px 2px; text-align: center; font-size: 7.6pt; line-height: 1.15; break-inside: avoid; }
+.figs figure.w2 { grid-column: span 2; }
+.figs figure.w3 { grid-column: span 3; }
+.figs svg { width: 100%; height: auto; display: block; }
+.s { fill: none; stroke: #111; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.s .b { stroke-width: 2.2; }
+.s .t { stroke-width: 0.7; }
+.s .d { stroke-dasharray: 3 2; }
+.s .cl { stroke-width: 0.6; stroke-dasharray: 8 2 1.5 2; }
+.s .fill, .s .ah { fill: #111; stroke: none; }
+.s text { fill: #111; stroke: none; font-family: "Segoe UI", Arial, sans-serif; font-size: 7px; }
+ul { margin: 3px 0 5px; padding-left: 18px; }
+li { margin: 1px 0; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+<h1>Formel- und Tabellensammlung Metall</h1>
+<p>Eigene Zusammenstellung zum Lernen und Nachschlagen für die Metallausbildung. Stand: Dezember 2026</p>
+</div>
+<div class="note"><b>Wichtig:</b> Das ist eine eigene Lernhilfe und <b>kein Ersatz</b> für das in der Prüfung zugelassene Tabellenbuch. Normen werden überarbeitet. Bei wichtigen Werten immer die aktuelle Norm, das Tabellenbuch oder Herstellerangaben prüfen. Schnittdaten sind nur grobe Richtwerte.</div>
+
+<h3>Inhalt</h3>
+<ol class="toc" id="toc"></ol>
+
+<!-- 1 -->
+<h2>Einheiten und Umrechnungen</h2>
+<div class="two">
+<table>
+<tr><th>Größe</th><th>Formelzeichen</th><th>SI-Einheit</th></tr>
+<tr><td>Länge</td><td>l, s</td><td>m</td></tr>
+<tr><td>Masse</td><td>m</td><td>kg</td></tr>
+<tr><td>Zeit</td><td>t</td><td>s</td></tr>
+<tr><td>Kraft</td><td>F</td><td>N = kg·m/s²</td></tr>
+<tr><td>Druck, Spannung</td><td>p, σ, τ</td><td>Pa = N/m²</td></tr>
+<tr><td>Arbeit, Energie</td><td>W, E</td><td>J = N·m = W·s</td></tr>
+<tr><td>Leistung</td><td>P</td><td>W = J/s</td></tr>
+<tr><td>Drehmoment</td><td>M</td><td>N·m</td></tr>
+<tr><td>Drehzahl</td><td>n</td><td>1/min, 1/s</td></tr>
+<tr><td>Temperatur</td><td>T, ϑ</td><td>K, °C</td></tr>
+</table>
+<table>
+<tr><th>Umrechnung</th></tr>
+<tr><td>1 N/mm² = 1 MPa = 10 bar</td></tr>
+<tr><td>1 bar = 100 000 Pa = 10 N/cm² = 0,1 N/mm²</td></tr>
+<tr><td>1 kW·h = 3 600 000 J = 3,6 MJ</td></tr>
+<tr><td>1 kN = 1000 N; Gewichtskraft von 1 kg ≈ 9,81 N</td></tr>
+<tr><td>1 Zoll (inch) = 25,4 mm</td></tr>
+<tr><td>T [K] = ϑ [°C] + 273,15</td></tr>
+<tr><td>1 µm = 0,001 mm; 1 mm = 1000 µm</td></tr>
+<tr><td>1 dm³ = 1 l; 1 m³ = 1000 l</td></tr>
+<tr><td>1 m/min = 1/60 m/s</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Vorsatz</th><td>G (Giga) 10<sup>9</sup></td><td>M (Mega) 10<sup>6</sup></td><td>k (Kilo) 10<sup>3</sup></td><td>d (Dezi) 10<sup>−1</sup></td><td>c (Zenti) 10<sup>−2</sup></td><td>m (Milli) 10<sup>−3</sup></td><td>µ (Mikro) 10<sup>−6</sup></td><td>n (Nano) 10<sup>−9</sup></td></tr>
+</table>
+
+<!-- 2 -->
+<h2>Geometrie</h2>
+<h3>Flächen (A) und Umfang (U)</h3>
+<table>
+<tr><th>Form</th><th>Fläche</th><th>Umfang / Sonstiges</th></tr>
+<tr><td>Quadrat (Seite a)</td><td class="f">A = a²</td><td class="f">U = 4·a;  e = a·√2</td></tr>
+<tr><td>Rechteck</td><td class="f">A = l·b</td><td class="f">U = 2·(l + b)</td></tr>
+<tr><td>Parallelogramm</td><td class="f">A = l·h</td><td></td></tr>
+<tr><td>Trapez</td><td class="f">A = (l₁ + l₂)/2 · h</td><td></td></tr>
+<tr><td>Dreieck</td><td class="f">A = g·h / 2</td><td></td></tr>
+<tr><td>Kreis</td><td class="f">A = π·d²/4 = π·r²</td><td class="f">U = π·d</td></tr>
+<tr><td>Kreisring</td><td class="f">A = π/4 · (D² − d²)</td><td></td></tr>
+<tr><td>Kreisausschnitt (Winkel α)</td><td class="f">A = π·d²/4 · α/360°</td><td class="f">Bogen l<sub>B</sub> = π·d·α/360°</td></tr>
+<tr><td>Ellipse</td><td class="f">A = π·D·d/4</td><td class="f">U ≈ π·(D + d)/2</td></tr>
+<tr><td>Regelmäßiges Sechseck (SW s)</td><td class="f">A ≈ 0,866·s²</td><td class="f">Eckmaß e ≈ 1,155·s</td></tr>
+</table>
+<h3>Körper: Volumen (V) und Oberfläche (A<sub>O</sub>)</h3>
+<table>
+<tr><th>Körper</th><th>Volumen</th><th>Oberfläche / Mantel</th></tr>
+<tr><td>Würfel</td><td class="f">V = a³</td><td class="f">A<sub>O</sub> = 6·a²</td></tr>
+<tr><td>Quader</td><td class="f">V = l·b·h</td><td class="f">A<sub>O</sub> = 2·(lb + lh + bh)</td></tr>
+<tr><td>Zylinder</td><td class="f">V = π·d²/4 · h</td><td class="f">A<sub>M</sub> = π·d·h</td></tr>
+<tr><td>Hohlzylinder</td><td class="f">V = π/4·(D² − d²)·h</td><td></td></tr>
+<tr><td>Kegel</td><td class="f">V = π·d²/4 · h/3</td><td class="f">A<sub>M</sub> = π·d·h<sub>s</sub>/2</td></tr>
+<tr><td>Kegelstumpf</td><td class="f">V = π·h/12 · (D² + D·d + d²)</td><td class="f">A<sub>M</sub> = π·h<sub>s</sub>·(D + d)/2</td></tr>
+<tr><td>Pyramide</td><td class="f">V = A<sub>G</sub>·h/3</td><td></td></tr>
+<tr><td>Kugel</td><td class="f">V = π·d³/6</td><td class="f">A<sub>O</sub> = π·d²</td></tr>
+</table>
+<p><b>Masse:</b> <span class="f">m = V·ρ</span> &nbsp; (ρ = Dichte, z. B. Stahl 7,85 kg/dm³)</p>
+<h3>Rechtwinkliges Dreieck und Winkelfunktionen</h3>
+<div class="two">
+<table>
+<tr><td>Satz des Pythagoras</td><td class="f">c² = a² + b²</td></tr>
+<tr><td>Sinus</td><td class="f">sin α = Gegenkathete / Hypotenuse</td></tr>
+<tr><td>Kosinus</td><td class="f">cos α = Ankathete / Hypotenuse</td></tr>
+<tr><td>Tangens</td><td class="f">tan α = Gegenkathete / Ankathete</td></tr>
+</table>
+<table>
+<tr><td>Winkelsumme Dreieck</td><td>180°</td></tr>
+<tr><td>Winkelsumme n-Eck</td><td class="f">(n − 2)·180°</td></tr>
+<tr><td>Kegelverjüngung</td><td class="f">C = (D − d)/L</td></tr>
+<tr><td>Einstellwinkel Kegel</td><td class="f">tan(α/2) = (D − d)/(2·L)</td></tr>
+</table>
+</div>
+
+<!-- Zahlensysteme -->
+<h2 class="pb">Zahlensysteme und Logik</h2>
+<h3>Stellenwertsysteme</h3>
+<table>
+<tr><th>System</th><th class="c">Basis</th><th>Ziffern</th><th>Schreibweise</th><th>Beispiel (Wert 25)</th></tr>
+<tr><td>Dezimalsystem</td><td class="c">10</td><td>0 … 9</td><td>25 oder 25<sub>10</sub></td><td>2·10¹ + 5·10⁰</td></tr>
+<tr><td>Dualsystem (Binär)</td><td class="c">2</td><td>0, 1</td><td>11001<sub>2</sub>, 0b11001</td><td>1·16 + 1·8 + 0·4 + 0·2 + 1·1</td></tr>
+<tr><td>Oktalsystem</td><td class="c">8</td><td>0 … 7</td><td>31<sub>8</sub></td><td>3·8 + 1</td></tr>
+<tr><td>Hexadezimalsystem</td><td class="c">16</td><td>0 … 9, A … F</td><td>19<sub>16</sub>, 0x19, 19h</td><td>1·16 + 9</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th class="c">Dezimal</th><th class="c">Dual (4 Bit)</th><th class="c">Hex</th><th class="c">BCD</th></tr>
+<tr><td class="c">0</td><td class="c">0000</td><td class="c">0</td><td class="c">0000 0000</td></tr>
+<tr><td class="c">1</td><td class="c">0001</td><td class="c">1</td><td class="c">0000 0001</td></tr>
+<tr><td class="c">2</td><td class="c">0010</td><td class="c">2</td><td class="c">0000 0010</td></tr>
+<tr><td class="c">3</td><td class="c">0011</td><td class="c">3</td><td class="c">0000 0011</td></tr>
+<tr><td class="c">4</td><td class="c">0100</td><td class="c">4</td><td class="c">0000 0100</td></tr>
+<tr><td class="c">5</td><td class="c">0101</td><td class="c">5</td><td class="c">0000 0101</td></tr>
+<tr><td class="c">6</td><td class="c">0110</td><td class="c">6</td><td class="c">0000 0110</td></tr>
+<tr><td class="c">7</td><td class="c">0111</td><td class="c">7</td><td class="c">0000 0111</td></tr>
+<tr><td class="c">8</td><td class="c">1000</td><td class="c">8</td><td class="c">0000 1000</td></tr>
+<tr><td class="c">9</td><td class="c">1001</td><td class="c">9</td><td class="c">0000 1001</td></tr>
+<tr><td class="c">10</td><td class="c">1010</td><td class="c">A</td><td class="c">0001 0000</td></tr>
+<tr><td class="c">11</td><td class="c">1011</td><td class="c">B</td><td class="c">0001 0001</td></tr>
+<tr><td class="c">12</td><td class="c">1100</td><td class="c">C</td><td class="c">0001 0010</td></tr>
+<tr><td class="c">13</td><td class="c">1101</td><td class="c">D</td><td class="c">0001 0011</td></tr>
+<tr><td class="c">14</td><td class="c">1110</td><td class="c">E</td><td class="c">0001 0100</td></tr>
+<tr><td class="c">15</td><td class="c">1111</td><td class="c">F</td><td class="c">0001 0101</td></tr>
+</table>
+<div>
+<table>
+<tr><th colspan="2">Stellenwerte im Dualsystem</th></tr>
+<tr><td>2⁰ … 2⁵</td><td>1 · 2 · 4 · 8 · 16 · 32</td></tr>
+<tr><td>2⁶ … 2¹⁰</td><td>64 · 128 · 256 · 512 · 1024</td></tr>
+</table>
+<table>
+<tr><th>Umrechnung</th><th>Vorgehen</th></tr>
+<tr><td>Dezimal → Dual</td><td>Fortlaufend durch 2 teilen, Reste von unten nach oben lesen.<br>25:2 = 12 R1; 12:2 = 6 R0; 6:2 = 3 R0; 3:2 = 1 R1; 1:2 = 0 R1 → <b>11001</b></td></tr>
+<tr><td>Dual → Dezimal</td><td>Stellenwerte der Einsen addieren: 16 + 8 + 1 = 25</td></tr>
+<tr><td>Dual → Hex</td><td>Von rechts in 4er-Gruppen teilen: 1 | 1001 → <b>19h</b></td></tr>
+<tr><td>Hex → Dezimal</td><td>2Fh = 2·16 + 15 = 47</td></tr>
+<tr><td>Negative Zahlen</td><td>Zweierkomplement: alle Bits umkehren, dann +1. Mit 8 Bit: −128 … +127</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Datenmengen</th></tr>
+<tr><td>1 Byte</td><td>8 Bit (Werte 0 … 255)</td></tr>
+<tr><td>1 Wort (Word)</td><td>16 Bit (0 … 65 535)</td></tr>
+<tr><td>1 kB / 1 KiB</td><td>1000 Byte / 1024 Byte</td></tr>
+</table>
+</div>
+</div>
+<h3>Logische Grundfunktionen</h3>
+<table>
+<tr><th>Funktion</th><th>Ausdruck</th><th>Symbol (IEC 60617, Kasten mit)</th><th class="c">A=0 B=0</th><th class="c">A=0 B=1</th><th class="c">A=1 B=0</th><th class="c">A=1 B=1</th><th>Pneumatik</th></tr>
+<tr><td>UND (AND)</td><td class="f">Q = A ∧ B</td><td>&amp;</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td>Zweidruckventil</td></tr>
+<tr><td>ODER (OR)</td><td class="f">Q = A ∨ B</td><td>≥1</td><td class="c">0</td><td class="c">1</td><td class="c">1</td><td class="c">1</td><td>Wechselventil</td></tr>
+<tr><td>NAND</td><td class="f">Q = ¬(A ∧ B)</td><td>&amp; mit Kreis am Ausgang</td><td class="c">1</td><td class="c">1</td><td class="c">1</td><td class="c">0</td><td></td></tr>
+<tr><td>NOR</td><td class="f">Q = ¬(A ∨ B)</td><td>≥1 mit Kreis am Ausgang</td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">0</td><td></td></tr>
+<tr><td>XOR (Antivalenz)</td><td class="f">Q = A ⊕ B</td><td>=1</td><td class="c">0</td><td class="c">1</td><td class="c">1</td><td class="c">0</td><td></td></tr>
+<tr><td>XNOR (Äquivalenz)</td><td class="f">Q = ¬(A ⊕ B)</td><td>= </td><td class="c">1</td><td class="c">0</td><td class="c">0</td><td class="c">1</td><td></td></tr>
+<tr><td>NICHT (NOT)</td><td class="f">Q = ¬A</td><td>1 mit Kreis am Ausgang</td><td colspan="4">A = 0 → Q = 1;  A = 1 → Q = 0</td><td>3/2-Wegeventil, Ruhestellung offen</td></tr>
+</table>
+<p><b>Regeln von De Morgan:</b> <span class="f">¬(A ∧ B) = ¬A ∨ ¬B</span> &nbsp;und&nbsp; <span class="f">¬(A ∨ B) = ¬A ∧ ¬B</span>. Bei n Eingängen hat die Wahrheitstabelle 2<sup>n</sup> Zeilen.</p>
+
+<!-- 3 -->
+<h2 class="pb">Physikalische Grundlagen und Mechanik</h2>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Geschwindigkeit</td><td class="f">v = s / t</td><td>gleichförmige Bewegung</td></tr>
+<tr><td>Umfangsgeschwindigkeit</td><td class="f">v = π·d·n</td><td>d in m, n in 1/s → v in m/s</td></tr>
+<tr><td>Beschleunigung</td><td class="f">a = Δv / t</td><td>Freier Fall: g = 9,81 m/s²</td></tr>
+<tr><td>Kraft</td><td class="f">F = m·a</td><td>Gewichtskraft: F<sub>G</sub> = m·g</td></tr>
+<tr><td>Drehmoment</td><td class="f">M = F·r</td><td>r = wirksamer Hebelarm</td></tr>
+<tr><td>Hebelgesetz</td><td class="f">F₁·l₁ = F₂·l₂</td><td>Summe linksdrehender = Summe rechtsdrehender Momente</td></tr>
+<tr><td>Arbeit</td><td class="f">W = F·s</td><td>Hubarbeit: W = F<sub>G</sub>·h</td></tr>
+<tr><td>Leistung</td><td class="f">P = W / t = F·v</td><td></td></tr>
+<tr><td>Leistung bei Drehung</td><td class="f">P = 2·π·n·M</td><td>Praxis: P [kW] = M [N·m]·n [1/min] / 9550</td></tr>
+<tr><td>Wirkungsgrad</td><td class="f">η = P<sub>ab</sub> / P<sub>zu</sub></td><td>Gesamt: η = η₁·η₂·η₃ …</td></tr>
+<tr><td>Reibungskraft</td><td class="f">F<sub>R</sub> = µ·F<sub>N</sub></td><td>µ = Reibungszahl, F<sub>N</sub> = Normalkraft</td></tr>
+<tr><td>Schiefe Ebene</td><td class="f">F<sub>H</sub> = F<sub>G</sub>·sin α;  F<sub>N</sub> = F<sub>G</sub>·cos α</td><td>Hangabtriebskraft und Normalkraft</td></tr>
+<tr><td>Feste Rolle / lose Rolle</td><td class="f">F = F<sub>G</sub>  /  F = F<sub>G</sub>/2</td><td>Flaschenzug mit n tragenden Seilen: F = F<sub>G</sub>/n</td></tr>
+<tr><td>Druck</td><td class="f">p = F / A</td><td></td></tr>
+<tr><td>Dichte</td><td class="f">ρ = m / V</td><td></td></tr>
+<tr><td>Wärmemenge</td><td class="f">Q = m·c·Δϑ</td><td>c Stahl ≈ 0,48 kJ/(kg·K)</td></tr>
+<tr><td>Längenänderung durch Wärme</td><td class="f">Δl = l₀·α·Δϑ</td><td>α Stahl ≈ 0,000012 1/K (12·10<sup>−6</sup>)</td></tr>
+</table>
+
+<h3>Weitere physikalische Grundlagen</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Gleichmäßig beschleunigt (aus dem Stand)</td><td class="f">v = a·t;  s = a·t²/2;  v = √(2·a·s)</td><td>a = konstante Beschleunigung</td></tr>
+<tr><td>Freier Fall</td><td class="f">v = g·t;  h = g·t²/2</td><td>ohne Luftwiderstand</td></tr>
+<tr><td>Winkelgeschwindigkeit</td><td class="f">ω = 2·π·n</td><td>n in 1/s → ω in 1/s (rad/s)</td></tr>
+<tr><td>Zentripetalkraft / Fliehkraft</td><td class="f">F<sub>z</sub> = m·v²/r = m·ω²·r</td><td>wichtig bei Schleifscheiben, Rotoren</td></tr>
+<tr><td>Potenzielle Energie</td><td class="f">E<sub>pot</sub> = m·g·h</td><td>Lageenergie</td></tr>
+<tr><td>Kinetische Energie</td><td class="f">E<sub>kin</sub> = m·v²/2</td><td>Bewegungsenergie</td></tr>
+<tr><td>Rotationsenergie</td><td class="f">E<sub>rot</sub> = J·ω²/2</td><td>J = Massenträgheitsmoment; Vollzylinder J = m·r²/2</td></tr>
+<tr><td>Federenergie</td><td class="f">E = R·s²/2</td><td>R = Federrate</td></tr>
+<tr><td>Impuls</td><td class="f">p = m·v</td><td>Impulserhaltung beim Stoß</td></tr>
+<tr><td>Hydrostatischer Druck</td><td class="f">p = ρ·g·h</td><td>Druck in Flüssigkeit in der Tiefe h</td></tr>
+<tr><td>Auftriebskraft</td><td class="f">F<sub>A</sub> = ρ<sub>Fl</sub>·g·V</td><td>V = verdrängtes Volumen</td></tr>
+<tr><td>Kräfte im rechten Winkel</td><td class="f">F<sub>R</sub> = √(F₁² + F₂²)</td><td>Resultierende</td></tr>
+<tr><td>Kräftezerlegung</td><td class="f">F<sub>x</sub> = F·cos α;  F<sub>y</sub> = F·sin α</td><td>α zur x-Achse</td></tr>
+<tr><td>Gleichgewicht</td><td class="f">ΣF<sub>x</sub> = 0;  ΣF<sub>y</sub> = 0;  ΣM = 0</td><td>Grundlage der Statik (z. B. Lagerkräfte)</td></tr>
+<tr><td>Flächenschwerpunkt</td><td class="f">x<sub>S</sub> = (A₁·x₁ + A₂·x₂ + …) / (A₁ + A₂ + …)</td><td>gilt entsprechend für y<sub>S</sub></td></tr>
+<tr><td>Allgemeine Gasgleichung</td><td class="f">p₁·V₁ / T₁ = p₂·V₂ / T₂</td><td>absolute Drücke, Temperatur in K</td></tr>
+<tr><td>Gewindetrieb (Spindel)</td><td class="f">F·P<sub>h</sub> = F<sub>H</sub>·2·π·r·η</td><td>Hubkraft F durch Handkraft F<sub>H</sub> am Hebel r</td></tr>
+</table>
+
+<!-- Waerme -->
+<h2>Wärmelehre</h2>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Temperatur</td><td class="f">T = ϑ + 273,15</td><td>Temperaturdifferenz: 1 K = 1 °C</td></tr>
+<tr><td>Wärmemenge (Erwärmen)</td><td class="f">Q = m·c·Δϑ</td><td>c = spezifische Wärmekapazität</td></tr>
+<tr><td>Schmelzen / Erstarren</td><td class="f">Q = m·q</td><td>q = spezifische Schmelzwärme</td></tr>
+<tr><td>Verdampfen</td><td class="f">Q = m·r</td><td>r = spezifische Verdampfungswärme</td></tr>
+<tr><td>Verbrennungswärme</td><td class="f">Q = m·H<sub>i</sub></td><td>H<sub>i</sub> = Heizwert</td></tr>
+<tr><td>Wärmeleistung</td><td class="f">P = Q / t</td><td>W = J/s</td></tr>
+<tr><td>Längenausdehnung</td><td class="f">Δl = l₀·α·Δϑ;  l = l₀·(1 + α·Δϑ)</td><td>α = Längenausdehnungskoeffizient</td></tr>
+<tr><td>Volumenausdehnung</td><td class="f">ΔV = V₀·γ·Δϑ</td><td>feste Stoffe: γ ≈ 3·α</td></tr>
+<tr><td>Wärmeleitung durch eine Wand</td><td class="f">Φ = λ·A·Δϑ / s</td><td>λ = Wärmeleitfähigkeit, s = Wanddicke</td></tr>
+<tr><td>Wärmedurchgang</td><td class="f">Φ = U·A·Δϑ</td><td>U = Wärmedurchgangskoeffizient W/(m²·K)</td></tr>
+<tr><td>Schrumpfverbindung</td><td class="f">Δϑ = (Ü + S<sub>F</sub>) / (α·d)</td><td>nötige Erwärmung der Nabe; Ü = Übermaß, S<sub>F</sub> = Fügespiel, d = Fügedurchmesser</td></tr>
+</table>
+<table>
+<tr><th>Stoff</th><th class="c">c in kJ/(kg·K)</th><th class="c">λ in W/(m·K)</th><th class="c">α in 10<sup>−6</sup>/K</th><th class="c">Schmelzwärme q in kJ/kg</th></tr>
+<tr><td>Stahl, unlegiert</td><td class="c">0,48</td><td class="c">≈ 50</td><td class="c">12</td><td class="c">≈ 270</td></tr>
+<tr><td>Nichtrostender Stahl</td><td class="c">0,50</td><td class="c">≈ 15</td><td class="c">16</td><td class="c">–</td></tr>
+<tr><td>Gusseisen</td><td class="c">0,54</td><td class="c">≈ 50</td><td class="c">10</td><td class="c">≈ 125</td></tr>
+<tr><td>Aluminium</td><td class="c">0,90</td><td class="c">≈ 220</td><td class="c">23</td><td class="c">≈ 400</td></tr>
+<tr><td>Kupfer</td><td class="c">0,39</td><td class="c">≈ 390</td><td class="c">17</td><td class="c">≈ 205</td></tr>
+<tr><td>Messing</td><td class="c">0,38</td><td class="c">≈ 110</td><td class="c">18</td><td class="c">≈ 170</td></tr>
+<tr><td>Wasser</td><td class="c">4,19</td><td class="c">0,6</td><td class="c">–</td><td class="c">334 (Eis)</td></tr>
+<tr><td>Luft</td><td class="c">≈ 1,0</td><td class="c">0,026</td><td class="c">–</td><td class="c">–</td></tr>
+</table>
+<p class="small">Verdampfungswärme Wasser: 2257 kJ/kg. Arten der Wärmeübertragung: Wärmeleitung (in festen Stoffen), Konvektion (Strömung von Gasen und Flüssigkeiten), Wärmestrahlung (ohne Trägerstoff).</p>
+
+<!-- 4 -->
+<h2>Festigkeitslehre</h2>
+<table>
+<tr><th>Beanspruchung</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Zug / Druck</td><td class="f">σ = F / S</td><td>S = Querschnittsfläche in mm²</td></tr>
+<tr><td>Abscherung</td><td class="f">τ<sub>a</sub> = F / (S·n)</td><td>n = Anzahl der Scherflächen</td></tr>
+<tr><td>Scherkraft beim Schneiden</td><td class="f">F = S·τ<sub>aB</sub></td><td>τ<sub>aB</sub> ≈ 0,8·R<sub>m</sub></td></tr>
+<tr><td>Flächenpressung</td><td class="f">p = F / A</td><td>bei Bolzen: A = d·l (projizierte Fläche)</td></tr>
+<tr><td>Biegung</td><td class="f">σ<sub>b</sub> = M<sub>b</sub> / W</td><td>W = axiales Widerstandsmoment</td></tr>
+<tr><td>Torsion</td><td class="f">τ<sub>t</sub> = M<sub>t</sub> / W<sub>p</sub></td><td>W<sub>p</sub> = polares Widerstandsmoment</td></tr>
+<tr><td>Dehnung</td><td class="f">ε = Δl / l₀</td><td>in % : ε·100</td></tr>
+<tr><td>Hookesches Gesetz</td><td class="f">σ = E·ε</td><td>E Stahl ≈ 210 000 N/mm²</td></tr>
+<tr><td>Zulässige Spannung</td><td class="f">σ<sub>zul</sub> = R<sub>e</sub> / ν</td><td>ν = Sicherheitszahl (oft 1,5 … 3)</td></tr>
+<tr><td>Bruchdehnung</td><td class="f">A = (L<sub>u</sub> − L₀) / L₀ · 100 %</td><td>aus dem Zugversuch</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Querschnitt</th><th>W axial</th><th>W<sub>p</sub> polar</th></tr>
+<tr><td>Kreis (d)</td><td class="f">π·d³/32 ≈ 0,1·d³</td><td class="f">π·d³/16 ≈ 0,2·d³</td></tr>
+<tr><td>Rechteck (b breit, h hoch)</td><td class="f">b·h²/6</td><td>–</td></tr>
+<tr><td>Quadrat (a)</td><td class="f">a³/6</td><td>–</td></tr>
+</table>
+<table>
+<tr><th>Biegemoment (Träger)</th><th>M<sub>b max</sub></th></tr>
+<tr><td>Einseitig eingespannt, Kraft am Ende</td><td class="f">F·l</td></tr>
+<tr><td>Auf 2 Stützen, Kraft in der Mitte</td><td class="f">F·l / 4</td></tr>
+<tr><td>Auf 2 Stützen, Streckenlast F gesamt</td><td class="f">F·l / 8</td></tr>
+</table>
+</div>
+<p class="small">Kennwerte aus dem Zugversuch: R<sub>e</sub> = Streckgrenze, R<sub>p0,2</sub> = 0,2-%-Dehngrenze (bei Werkstoffen ohne ausgeprägte Streckgrenze), R<sub>m</sub> = Zugfestigkeit. Alle in N/mm² (= MPa).</p>
+
+<h3>Flächenmomente 2. Grades und Widerstandsmomente</h3>
+<table>
+<tr><th>Querschnitt</th><th>I axial</th><th>W axial</th><th>W<sub>p</sub> polar</th></tr>
+<tr><td>Vollkreis (d)</td><td class="f">π·d⁴/64 ≈ 0,05·d⁴</td><td class="f">π·d³/32</td><td class="f">π·d³/16</td></tr>
+<tr><td>Kreisring (D, d)</td><td class="f">π·(D⁴ − d⁴)/64</td><td class="f">π·(D⁴ − d⁴)/(32·D)</td><td class="f">π·(D⁴ − d⁴)/(16·D)</td></tr>
+<tr><td>Rechteck (b, h)</td><td class="f">b·h³/12</td><td class="f">b·h²/6</td><td>–</td></tr>
+</table>
+<p class="small">Biegesteifigkeit hängt von E·I ab. Hochkant gestelltes Flachmaterial (großes h) ist viel steifer als flach liegendes.</p>
+<h3>Knickung (nach Euler, elastischer Bereich)</h3>
+<table>
+<tr><td>Knickkraft</td><td class="f">F<sub>K</sub> = π²·E·I / l<sub>K</sub>²</td><td>zulässige Kraft F = F<sub>K</sub> / ν (ν bei Stahl oft 3 … 5)</td></tr>
+<tr><td>Schlankheitsgrad</td><td class="f">λ = l<sub>K</sub> / i;  i = √(I / A)</td><td>Euler gilt nur für schlanke Stäbe (S235: etwa λ &gt; 104)</td></tr>
+</table>
+<table>
+<tr><th>Euler-Fall</th><th>Lagerung</th><th>Knicklänge l<sub>K</sub></th></tr>
+<tr><td>1</td><td>unten eingespannt, oben frei</td><td class="f">2·l</td></tr>
+<tr><td>2</td><td>beidseitig gelenkig</td><td class="f">l</td></tr>
+<tr><td>3</td><td>eingespannt und gelenkig geführt</td><td class="f">≈ 0,7·l</td></tr>
+<tr><td>4</td><td>beidseitig eingespannt</td><td class="f">0,5·l</td></tr>
+</table>
+<h3>Belastungsfälle und Kerbwirkung</h3>
+<table>
+<tr><th>Lastfall</th><th>Verlauf</th><th>Maßgebender Kennwert</th></tr>
+<tr><td>I – ruhend (statisch)</td><td>Last bleibt konstant</td><td>R<sub>e</sub> bzw. R<sub>p0,2</sub> (zäh), R<sub>m</sub> (spröde)</td></tr>
+<tr><td>II – schwellend</td><td>zwischen 0 und Höchstwert</td><td>Schwellfestigkeit</td></tr>
+<tr><td>III – wechselnd</td><td>zwischen −Höchstwert und +Höchstwert</td><td>Wechselfestigkeit (Stahl, Biegung: grob ≈ 0,5·R<sub>m</sub>)</td></tr>
+</table>
+<p><b>Vergleichsspannung</b> (Gestaltänderungsenergiehypothese) bei Biegung und Torsion: <span class="f">σ<sub>v</sub> = √(σ<sub>b</sub>² + 3·τ<sub>t</sub>²)</span><br>
+<b>Kerbwirkung:</b> Absätze, Nuten, Bohrungen und Gewinde erhöhen die Spannung örtlich (Kerbwirkungszahl β<sub>k</sub>). Abhilfe: große Übergangsradien, Entlastungskerben, feine Oberfläche, Randschichtverfestigung (z. B. Kugelstrahlen, Rollieren).</p>
+
+<!-- Allgemeine Tabellen -->
+<h2 class="pb">Allgemeine Tabellen</h2>
+<h3>Griechisches Alphabet</h3>
+<table>
+<tr><td>Α α Alpha</td><td>Β β Beta</td><td>Γ γ Gamma</td><td>Δ δ Delta</td><td>Ε ε Epsilon</td><td>Ζ ζ Zeta</td></tr>
+<tr><td>Η η Eta</td><td>Θ ϑ Theta</td><td>Ι ι Iota</td><td>Κ κ Kappa</td><td>Λ λ Lambda</td><td>Μ µ My</td></tr>
+<tr><td>Ν ν Ny</td><td>Ξ ξ Xi</td><td>Ο ο Omikron</td><td>Π π Pi</td><td>Ρ ρ Rho</td><td>Σ σ Sigma</td></tr>
+<tr><td>Τ τ Tau</td><td>Υ υ Ypsilon</td><td>Φ φ Phi</td><td>Χ χ Chi</td><td>Ψ ψ Psi</td><td>Ω ω Omega</td></tr>
+</table>
+<h3>Normzahlen (DIN 323 / ISO 3)</h3>
+<table>
+<tr><th>Reihe</th><th>Werte (je Dekade, weiter mit ·10, ·100 …)</th></tr>
+<tr><td>R5</td><td>1,00 – 1,60 – 2,50 – 4,00 – 6,30</td></tr>
+<tr><td>R10</td><td>1,00 – 1,25 – 1,60 – 2,00 – 2,50 – 3,15 – 4,00 – 5,00 – 6,30 – 8,00</td></tr>
+<tr><td>R20</td><td>1,00 – 1,12 – 1,25 – 1,40 – 1,60 – 1,80 – 2,00 – 2,24 – 2,50 – 2,80 – 3,15 – 3,55 – 4,00 – 4,50 – 5,00 – 5,60 – 6,30 – 7,10 – 8,00 – 9,00</td></tr>
+</table>
+<p class="small">Normzahlen sind geometrisch gestuft (R10: Stufensprung ≈ 1,25). Sie werden z. B. für Drehzahl- und Vorschubstufen, Baugrößen und Nennleistungen verwendet.</p>
+<div class="two">
+<table>
+<tr><th>Reibpaarung (Richtwerte)</th><th class="c">Haftreibung µ₀</th><th class="c">Gleitreibung µ</th></tr>
+<tr><td>Stahl / Stahl, trocken</td><td class="c">0,15 – 0,2</td><td class="c">0,1 – 0,15</td></tr>
+<tr><td>Stahl / Stahl, geschmiert</td><td class="c">0,1</td><td class="c">0,01 – 0,05</td></tr>
+<tr><td>Stahl / Grauguss, trocken</td><td class="c">0,2</td><td class="c">0,15 – 0,2</td></tr>
+<tr><td>Stahl / Bronze, geschmiert</td><td class="c">0,1</td><td class="c">0,05 – 0,1</td></tr>
+<tr><td>Stahl / PTFE</td><td class="c">0,04</td><td class="c">0,04</td></tr>
+<tr><td>Bremsbelag / Stahl</td><td class="c">–</td><td class="c">0,3 – 0,5</td></tr>
+<tr><td>Gummi / Asphalt, trocken</td><td class="c">0,7 – 0,9</td><td class="c">0,5 – 0,8</td></tr>
+</table>
+<div>
+<table>
+<tr><th colspan="2">Konstanten</th></tr>
+<tr><td>Fallbeschleunigung</td><td>g = 9,81 m/s²</td></tr>
+<tr><td>Kreiszahl</td><td>π ≈ 3,14159</td></tr>
+<tr><td>Normluftdruck</td><td>1,013 bar</td></tr>
+<tr><td>Dichte Luft (20 °C)</td><td>≈ 1,2 kg/m³</td></tr>
+<tr><td>Schallgeschwindigkeit Luft</td><td>≈ 343 m/s</td></tr>
+<tr><td>Lichtgeschwindigkeit</td><td>≈ 300 000 km/s</td></tr>
+</table>
+<table>
+<tr><th>Zoll</th><td>1/16″</td><td>1/8″</td><td>1/4″</td><td>3/8″</td><td>1/2″</td><td>3/4″</td><td>1″</td></tr>
+<tr><th>mm</th><td>1,588</td><td>3,175</td><td>6,35</td><td>9,525</td><td>12,7</td><td>19,05</td><td>25,4</td></tr>
+</table>
+</div>
+</div>
+
+<!-- 5 -->
+<h2 class="pb">Fertigungstechnik</h2>
+<h3>Grundformeln Spanen</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Einheiten</th></tr>
+<tr><td>Schnittgeschwindigkeit</td><td class="f">v<sub>c</sub> = π·d·n / 1000</td><td>v<sub>c</sub> m/min, d mm, n 1/min</td></tr>
+<tr><td>Drehzahl</td><td class="f">n = v<sub>c</sub>·1000 / (π·d)</td><td>n 1/min</td></tr>
+<tr><td>Vorschubgeschwindigkeit Drehen / Bohren</td><td class="f">v<sub>f</sub> = f·n</td><td>f in mm/U → v<sub>f</sub> in mm/min</td></tr>
+<tr><td>Vorschubgeschwindigkeit Fräsen</td><td class="f">v<sub>f</sub> = f<sub>z</sub>·z·n</td><td>f<sub>z</sub> = Vorschub je Zahn, z = Zähnezahl</td></tr>
+<tr><td>Hauptnutzungszeit</td><td class="f">t<sub>h</sub> = L·i / v<sub>f</sub></td><td>L = Vorschubweg inkl. An- und Überlauf, i = Anzahl Schnitte</td></tr>
+<tr><td>Spanungsquerschnitt</td><td class="f">A = a<sub>p</sub>·f</td><td>a<sub>p</sub> = Schnitttiefe</td></tr>
+<tr><td>Schnittkraft</td><td class="f">F<sub>c</sub> = A·k<sub>c</sub></td><td>k<sub>c</sub> = spezifische Schnittkraft N/mm²</td></tr>
+<tr><td>Schnittleistung</td><td class="f">P<sub>c</sub> = F<sub>c</sub>·v<sub>c</sub> / 60 000</td><td>P<sub>c</sub> in kW (F<sub>c</sub> N, v<sub>c</sub> m/min)</td></tr>
+<tr><td>Antriebsleistung</td><td class="f">P<sub>1</sub> = P<sub>c</sub> / η</td><td></td></tr>
+<tr><td>Theoretische Rautiefe Drehen</td><td class="f">R<sub>th</sub> ≈ f² / (8·r<sub>ε</sub>)</td><td>r<sub>ε</sub> = Eckenradius; Ergebnis ·1000 für µm</td></tr>
+<tr><td>Spitzenlänge Bohrer (118°)</td><td class="f">l<sub>s</sub> ≈ 0,3·d</td><td>beim Anlauf berücksichtigen</td></tr>
+<tr><td>Drehzahl beim Schleifen (Umfangsgeschw.)</td><td class="f">v<sub>s</sub> = π·d·n / (1000·60)</td><td>v<sub>s</sub> in m/s; zulässige v<sub>s</sub> der Scheibe beachten</td></tr>
+</table>
+<h3>Schnittdaten – grobe Richtwerte v<sub>c</sub> in m/min</h3>
+<table>
+<tr><th>Werkstoff</th><th class="c">Drehen HSS</th><th class="c">Drehen HM</th><th class="c">Bohren HSS</th><th class="c">Fräsen HSS</th><th class="c">Fräsen HM</th></tr>
+<tr><td>Baustahl (S235, E295)</td><td class="c">25–40</td><td class="c">150–250</td><td class="c">25–35</td><td class="c">20–35</td><td class="c">120–200</td></tr>
+<tr><td>Vergütungsstahl (C45, 42CrMo4)</td><td class="c">15–30</td><td class="c">100–200</td><td class="c">15–25</td><td class="c">15–25</td><td class="c">100–180</td></tr>
+<tr><td>Nichtrostender Stahl (1.4301)</td><td class="c">10–20</td><td class="c">80–150</td><td class="c">8–15</td><td class="c">10–18</td><td class="c">70–130</td></tr>
+<tr><td>Gusseisen (EN-GJL)</td><td class="c">15–30</td><td class="c">80–180</td><td class="c">15–25</td><td class="c">15–25</td><td class="c">80–150</td></tr>
+<tr><td>Aluminiumlegierungen</td><td class="c">100–300</td><td class="c">300–1000</td><td class="c">50–100</td><td class="c">100–300</td><td class="c">300–1000</td></tr>
+<tr><td>Messing (CuZn)</td><td class="c">50–100</td><td class="c">150–300</td><td class="c">40–80</td><td class="c">40–80</td><td class="c">150–300</td></tr>
+</table>
+<p class="small">Richtwerte je nach Maschine, Werkzeug, Beschichtung und Kühlung sehr unterschiedlich. Herstellerangaben haben Vorrang.</p>
+<div class="two">
+<table>
+<tr><th colspan="2">Spitzenwinkel Spiralbohrer (Richtwerte)</th></tr>
+<tr><td>Stahl, Gusseisen</td><td>118°</td></tr>
+<tr><td>Nichtrostender Stahl, harter Stahl</td><td>130–140°</td></tr>
+<tr><td>Aluminium, Kupfer</td><td>130–140°</td></tr>
+<tr><td>Kunststoffe</td><td>60–90°</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Winkel am Schneidkeil</th></tr>
+<tr><td>Freiwinkel α + Keilwinkel β + Spanwinkel γ</td><td class="f">= 90°</td></tr>
+<tr><td>Weicher Werkstoff</td><td>großes γ, kleines β</td></tr>
+<tr><td>Harter, spröder Werkstoff</td><td>kleines oder negatives γ, großes β</td></tr>
+</table>
+</div>
+<h3>Zerspanungsgruppen (ISO 513) und Hartmetall-Richtwerte Drehen</h3>
+<table>
+<tr><th class="c">Gruppe</th><th>Kennfarbe</th><th>Werkstoffe</th><th class="c">v<sub>c</sub> m/min</th><th class="c">f mm/U</th><th class="c">a<sub>p</sub> mm</th></tr>
+<tr><td class="c"><b>P</b></td><td>blau</td><td>unlegierte und legierte Stähle, Stahlguss</td><td class="c">150 – 350</td><td class="c">0,1 – 0,5</td><td class="c">0,5 – 6</td></tr>
+<tr><td class="c"><b>M</b></td><td>gelb</td><td>nichtrostende Stähle (austenitisch)</td><td class="c">100 – 250</td><td class="c">0,1 – 0,4</td><td class="c">0,5 – 5</td></tr>
+<tr><td class="c"><b>K</b></td><td>rot</td><td>Gusseisen (GJL, GJS)</td><td class="c">150 – 300</td><td class="c">0,1 – 0,5</td><td class="c">0,5 – 6</td></tr>
+<tr><td class="c"><b>N</b></td><td>grün</td><td>Aluminium, Kupfer, NE-Metalle, Kunststoffe</td><td class="c">300 – 1500</td><td class="c">0,1 – 0,4</td><td class="c">0,5 – 6</td></tr>
+<tr><td class="c"><b>S</b></td><td>braun / orange</td><td>Titan, Nickelbasis-Legierungen</td><td class="c">30 – 80</td><td class="c">0,05 – 0,25</td><td class="c">0,3 – 3</td></tr>
+<tr><td class="c"><b>H</b></td><td>grau</td><td>gehärtete Stähle (45 – 65 HRC)</td><td class="c">50 – 150</td><td class="c">0,05 – 0,2</td><td class="c">0,1 – 0,5</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="6">Vorschub Bohren HSS in Stahl (Richtwerte, mm/U)</th></tr>
+<tr><th>Bohrer-Ø</th><th class="c">3</th><th class="c">6</th><th class="c">10</th><th class="c">16</th><th class="c">25</th></tr>
+<tr><td>f</td><td class="c">0,05</td><td class="c">0,10</td><td class="c">0,15</td><td class="c">0,20</td><td class="c">0,30</td></tr>
+<tr><td colspan="6" class="small">Aluminium: etwa 1,5-fach; Edelstahl: etwa 0,7-fach. Ab ≈ 3·d Tiefe Späne entleeren (Entspanen).</td></tr>
+</table>
+<table>
+<tr><th>Fräsen: Zahnvorschub f<sub>z</sub> (mm)</th><th class="c">HSS</th><th class="c">HM</th></tr>
+<tr><td>Stahl</td><td class="c">0,03 – 0,1</td><td class="c">0,05 – 0,2</td></tr>
+<tr><td>Edelstahl</td><td class="c">0,02 – 0,08</td><td class="c">0,04 – 0,15</td></tr>
+<tr><td>Aluminium</td><td class="c">0,05 – 0,15</td><td class="c">0,05 – 0,25</td></tr>
+</table>
+</div>
+<h3>Spezifische Schnittkraft</h3>
+<table>
+<tr><td>Spanungsdicke</td><td class="f">h = f·sin κ</td><td>κ = Einstellwinkel</td></tr>
+<tr><td>Spezifische Schnittkraft</td><td class="f">k<sub>c</sub> = k<sub>c1.1</sub> / h<sup>m<sub>c</sub></sup></td><td>h in mm</td></tr>
+<tr><td>Schnittkraft</td><td class="f">F<sub>c</sub> = b·h·k<sub>c</sub> = a<sub>p</sub>·f·k<sub>c</sub></td><td></td></tr>
+</table>
+<table>
+<tr><th>Werkstoff</th><th class="c">S235JR</th><th class="c">C45</th><th class="c">42CrMo4</th><th class="c">X5CrNi18-10</th><th class="c">EN-GJL-250</th><th class="c">Al-Legierung</th></tr>
+<tr><td>k<sub>c1.1</sub> N/mm² (≈)</td><td class="c">1800</td><td class="c">2200</td><td class="c">2500</td><td class="c">2350</td><td class="c">1150</td><td class="c">700 – 800</td></tr>
+<tr><td>m<sub>c</sub> (≈)</td><td class="c">0,17</td><td class="c">0,14</td><td class="c">0,26</td><td class="c">0,21</td><td class="c">0,26</td><td class="c">0,23</td></tr>
+</table>
+<p class="small">Richtwerte; je nach Quelle, Schneidengeometrie und Verschleiß abweichend.</p>
+
+<h3>Umformen und Trennen</h3>
+<table>
+<tr><td>Gestreckte Länge beim Biegen</td><td class="f">L = l₁ + l₂ + … + Bogenlängen der neutralen Faser</td></tr>
+<tr><td>Neutrale Faser (Bogenlänge)</td><td class="f">l<sub>B</sub> = π·(r<sub>i</sub> + s/2)·α / 180°</td><td>vereinfacht, für r<sub>i</sub> / s &gt; 5</td></tr>
+<tr><td>Schneidkraft (Stanzen)</td><td class="f">F = U·s·τ<sub>aB</sub></td><td>U = Schnittlinienlänge, s = Blechdicke</td></tr>
+</table>
+
+<!-- Fuegen -->
+<h2 class="pb">Fügetechnik</h2>
+<h3>Schweißverfahren im Überblick</h3>
+<table>
+<tr><th>Verfahren</th><th>Prinzip</th><th>Vorteile / Anwendung</th></tr>
+<tr><td>Gasschweißen (311)</td><td>Acetylen-Sauerstoff-Flamme (≈ 3100 °C), Zusatzstab</td><td>ohne Strom, dünne Bleche, Rohre, Reparatur</td></tr>
+<tr><td>Lichtbogenhandschweißen (111)</td><td>Lichtbogen zwischen umhüllter Stabelektrode und Werkstück</td><td>einfache Geräte, Baustelle, auch im Freien</td></tr>
+<tr><td>MAG (135, 136)</td><td>Drahtelektrode, aktives Schutzgas (CO₂ oder Ar + CO₂)</td><td>hohe Leistung, unlegierte und niedriglegierte Stähle</td></tr>
+<tr><td>MIG (131)</td><td>Drahtelektrode, inertes Schutzgas (Ar, He)</td><td>Aluminium, Kupfer, NE-Metalle</td></tr>
+<tr><td>WIG (141)</td><td>nicht abschmelzende Wolframelektrode, Argon, Zusatzstab getrennt</td><td>höchste Nahtqualität, Edelstahl, Al (Wechselstrom), dünne Bleche</td></tr>
+<tr><td>Laserstrahlschweißen (52)</td><td>gebündelter Laserstrahl, schmale tiefe Naht</td><td>wenig Verzug, automatisiert, hohe Geschwindigkeit</td></tr>
+<tr><td>Widerstandspunktschweißen (21)</td><td>Strom durch Elektroden, Erwärmung an der Kontaktstelle</td><td>Karosseriebau, überlappte Bleche</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Schweißpositionen (ISO 6947)</th></tr>
+<tr><td>PA</td><td>Wannenlage (waagerecht, von oben)</td></tr>
+<tr><td>PB</td><td>Horizontal-Vertikal (Kehlnaht)</td></tr>
+<tr><td>PC</td><td>Querposition (an senkrechter Wand)</td></tr>
+<tr><td>PD</td><td>Horizontal-Überkopf</td></tr>
+<tr><td>PE</td><td>Überkopf</td></tr>
+<tr><td>PF</td><td>Steigend</td></tr>
+<tr><td>PG</td><td>Fallend</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Stoßarten</th></tr>
+<tr><td>Stumpfstoß</td><td>Teile in einer Ebene, Stirnflächen gegeneinander</td></tr>
+<tr><td>T-Stoß</td><td>ein Teil steht senkrecht auf dem anderen</td></tr>
+<tr><td>Überlappstoß</td><td>Teile liegen übereinander</td></tr>
+<tr><td>Eckstoß</td><td>Teile treffen sich in einer Ecke</td></tr>
+<tr><td>Parallelstoß</td><td>Teile liegen flächig aufeinander</td></tr>
+<tr><td>Kreuzstoß</td><td>zwei Teile stoßen von beiden Seiten auf ein drittes</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Schutzgase und Elektroden</th></tr>
+<tr><td>MAG</td><td>CO₂ (C1) oder Mischgas Ar + 15–25 % CO₂ (M21)</td></tr>
+<tr><td>MIG / WIG</td><td>Argon (I1), Argon-Helium (I3)</td></tr>
+<tr><td>Umhüllung Stabelektrode</td><td>R = rutil (leicht zu schweißen), B = basisch (zäh, rissunempfindlich, trocken lagern), C = zellulose (Fallnähte), A = sauer</td></tr>
+<tr><td>WIG Stromart</td><td>Stahl / Edelstahl: Gleichstrom, Elektrode am Minuspol; Aluminium: Wechselstrom (Oxidschicht aufreißen)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Schweißeignung und Berechnung</th></tr>
+<tr><td>Kohlenstoffäquivalent</td><td class="f">CEV = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15</td></tr>
+<tr><td>Bewertung (Richtwert)</td><td>CEV ≤ 0,45: gut schweißbar; darüber vorwärmen</td></tr>
+<tr><td>Kehlnaht auf Schub</td><td class="f">τ = F / Σ(a·l)</td></tr>
+<tr><td>Stumpfnaht auf Zug</td><td class="f">σ = F / (s·l)</td></tr>
+<tr><td colspan="2" class="small">l = tragende Nahtlänge (ohne Endkrater), a = Nahtdicke, s = Blechdicke</td></tr>
+</table>
+</div>
+<h3>Löten und Kleben</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Löten</th></tr>
+<tr><td>Weichlöten</td><td>Arbeitstemperatur unter 450 °C; Zinnlote (z. B. Sn99Cu1, bleifrei); Elektronik, Klempnerei</td></tr>
+<tr><td>Hartlöten</td><td>über 450 °C; Silberlote (Ag 30–56 %), Kupfer-Phosphor-Lote (Cu-Rohre, auf Kupfer ohne Flussmittel), Messinglote</td></tr>
+<tr><td>Hochtemperaturlöten</td><td>über 900 °C, unter Schutzgas oder Vakuum, ohne Flussmittel</td></tr>
+<tr><td>Flussmittel</td><td>löst Oxide, verhindert neue Oxidation, verbessert Benetzung; Rückstände entfernen (Korrosion)</td></tr>
+<tr><td>Lötspalt</td><td>Hartlöten etwa 0,05–0,2 mm (Kapillarwirkung)</td></tr>
+<tr><td>Grundwerkstoff</td><td>wird nicht geschmolzen (Unterschied zum Schweißen)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Kleben</th></tr>
+<tr><td>Physikalisch abbindend</td><td>Lösungsmittelkleber, Schmelzkleber (Hotmelt), Haftkleber</td></tr>
+<tr><td>Chemisch reagierend</td><td>2K-Epoxid (hohe Festigkeit), Polyurethan (elastisch), Cyanacrylat (Sekundenkleber), anaerobe Kleber (härten ohne Luft: Schraubensicherung, Welle-Nabe), Methacrylat</td></tr>
+<tr><td>Vorbehandlung</td><td>reinigen, entfetten, aufrauen (Schleifen, Strahlen), ggf. Primer</td></tr>
+<tr><td>Klebgerecht gestalten</td><td>auf Schub belasten, große Klebfläche, Schälen und Spalten vermeiden</td></tr>
+<tr><td>Festigkeit (Überlappung)</td><td class="f">τ = F / (l<sub>ü</sub>·b)</td></tr>
+</table>
+</div>
+<h3>Nieten und Schraubenverbindungen</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Nieten</th></tr>
+<tr><td>Vollniet</td><td>Halbrund- oder Senkkopf, Schließkopf wird angestaucht (Stahlbau früher, Flugzeugbau)</td></tr>
+<tr><td>Blindniet</td><td>Setzen von einer Seite (Hülse + Dorn), Blechbearbeitung</td></tr>
+<tr><td>Halbhohlniet, Stanzniet</td><td>Automobilbau, Mischbauweise</td></tr>
+<tr><td>Schließringbolzen</td><td>hochfest, schwingungssicher</td></tr>
+<tr><td>Rohnietlänge (Richtwert)</td><td>Klemmlänge + 1,3…1,6·d (Halbrundkopf) bzw. + 0,6…1·d (Senkkopf)</td></tr>
+<tr><td>Bohrung</td><td>etwas größer als Nietdurchmesser (z. B. d + 0,1…0,3 mm bei kleinen Nieten)</td></tr>
+<tr><td>Abscherspannung</td><td class="f">τ = F / (n·m·π·d²/4)</td></tr>
+<tr><td colspan="2" class="small">n = Anzahl der Niete, m = Schnittzahl (einschnittig 1, zweischnittig 2)</td></tr>
+</table>
+<table>
+<tr><th>Gewinde</th><th class="c">8.8</th><th class="c">10.9</th><th class="c">12.9</th></tr>
+<tr><td colspan="4" class="small">Anziehdrehmoment M<sub>A</sub> in N·m, Regelgewinde, µ ≈ 0,12 (Richtwerte)</td></tr>
+<tr><td>M4</td><td class="c">3,0</td><td class="c">4,4</td><td class="c">5,1</td></tr>
+<tr><td>M5</td><td class="c">5,9</td><td class="c">8,7</td><td class="c">10</td></tr>
+<tr><td>M6</td><td class="c">10</td><td class="c">15</td><td class="c">18</td></tr>
+<tr><td>M8</td><td class="c">25</td><td class="c">36</td><td class="c">43</td></tr>
+<tr><td>M10</td><td class="c">49</td><td class="c">72</td><td class="c">84</td></tr>
+<tr><td>M12</td><td class="c">85</td><td class="c">125</td><td class="c">145</td></tr>
+<tr><td>M16</td><td class="c">210</td><td class="c">310</td><td class="c">365</td></tr>
+<tr><td>M20</td><td class="c">410</td><td class="c">580</td><td class="c">680</td></tr>
+<tr><td colspan="4" class="small">Abhängig von Reibung, Oberfläche und Schmierung. Herstellerangaben bzw. VDI 2230 beachten. Faustformel: M<sub>A</sub> ≈ 0,17…0,2·F<sub>V</sub>·d</td></tr>
+</table>
+</div>
+
+<!-- Umformen -->
+<h2 class="pb">Umformen und Biegen</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Einteilung (DIN 8582)</th></tr>
+<tr><td>Druckumformen</td><td>Walzen, Freiformschmieden, Gesenkschmieden, Fließpressen, Prägen</td></tr>
+<tr><td>Zugdruckumformen</td><td>Tiefziehen, Drahtziehen, Drücken</td></tr>
+<tr><td>Zugumformen</td><td>Streckziehen, Weiten</td></tr>
+<tr><td>Biegeumformen</td><td>Freibiegen, Gesenkbiegen, Walzrunden, Schwenkbiegen</td></tr>
+<tr><td>Schubumformen</td><td>Verdrehen, Verschieben</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Kalt- und Warmumformung</th></tr>
+<tr><td>Kaltumformung</td><td>unter der Rekristallisationstemperatur: Kaltverfestigung, gute Oberfläche, enge Toleranzen, höhere Kräfte</td></tr>
+<tr><td>Warmumformung</td><td>über der Rekristallisationstemperatur: geringe Kräfte, große Umformgrade, Zunder</td></tr>
+<tr><td>Schmiedetemperatur Stahl</td><td>etwa 1200 °C bis 850 °C (abhängig vom C-Gehalt)</td></tr>
+<tr><td>Volumenkonstanz</td><td class="f">V₀ = V₁  (z. B. A₀·l₀ = A₁·l₁)</td></tr>
+<tr><td>Stauchen</td><td>freie Stauchlänge höchstens ≈ 2,5·d, sonst knickt das Teil aus</td></tr>
+</table>
+</div>
+<h3>Biegen</h3>
+<table>
+<tr><th>Größe</th><th>Formel / Richtwert</th><th>Erklärung</th></tr>
+<tr><td>Lage der neutralen Faser</td><td class="f">y = k·s/2;  k = 0,65 + 0,5·lg(r<sub>i</sub>/s)</td><td>Korrekturfaktor k (für r<sub>i</sub>/s &lt; 5, sonst k = 1)</td></tr>
+<tr><td>Gestreckte Länge mit Ausgleichswert</td><td class="f">L = a + b + … + n·v</td><td>a, b = Außenmaße der Schenkel, n = Anzahl Biegungen; v ist negativ, die gestreckte Länge wird also kürzer</td></tr>
+<tr><td>Ausgleichswert (Biegewinkel β ≥ 90°)</td><td class="f">v = π·(180° − β)/180°·(r<sub>i</sub> + k·s/2) − 2·(r<sub>i</sub> + s)</td><td>für 90° (β = 90°): v = π/2·(r<sub>i</sub> + k·s/2) − 2·(r<sub>i</sub> + s); v ist negativ</td></tr>
+<tr><td>Mindestbiegeradius</td><td>Stahl S235: r<sub>i</sub> ≈ 1…2·s; Al weich ≈ 0,5…1·s; Al hart ≈ 2…4·s</td><td>quer zur Walzrichtung biegen ist günstiger</td></tr>
+<tr><td>Rückfederung</td><td class="f">k<sub>R</sub> = α₂ / α₁</td><td>α₁ = Winkel am Werkzeug, α₂ = am Werkstück; Werkstück überbiegen</td></tr>
+<tr><td>Gesenkbiegen: Gesenköffnung</td><td class="f">w ≈ 6…12·s (oft 8·s)</td><td></td></tr>
+<tr><td>Biegekraft (Richtformel)</td><td class="f">F ≈ 1,33·b·s²·R<sub>m</sub> / w</td><td>b = Biegelänge</td></tr>
+</table>
+<h3>Tiefziehen und Schneiden</h3>
+<table>
+<tr><td>Zuschnitt zylindrischer Napf ohne Flansch</td><td class="f">D = √(d² + 4·d·h)</td><td>d = mittlerer Napfdurchmesser, h = Höhe</td></tr>
+<tr><td>Ziehverhältnis</td><td class="f">β = D / d</td><td>1. Zug: β ≈ 1,8…2,0 (Tiefziehblech); Weiterzüge ≈ 1,2…1,3</td></tr>
+<tr><td>Ziehkraft (Richtwert)</td><td class="f">F ≈ π·d·s·R<sub>m</sub>·n</td><td>n ≈ 0,5…1 je nach Ziehverhältnis</td></tr>
+<tr><td>Schneidkraft</td><td class="f">F = l<sub>s</sub>·s·τ<sub>aB</sub></td><td>l<sub>s</sub> = Schnittlinienlänge; τ<sub>aB</sub> ≈ 0,8·R<sub>m</sub></td></tr>
+<tr><td>Schneidspalt</td><td>≈ 3…10 % von s</td><td>je nach Werkstoff und gewünschter Schnittfläche</td></tr>
+<tr><td>Ausnutzungsgrad Blechstreifen</td><td class="f">η = n·A<sub>Teil</sub> / A<sub>Streifen</sub></td><td></td></tr>
+</table>
+
+<!-- Technische Kommunikation -->
+<h2 class="pb">Technische Kommunikation und Normung</h2>
+<div class="two">
+<table>
+<tr><th>Normart</th><th>Herausgeber / Geltung</th></tr>
+<tr><td>DIN</td><td>Deutsches Institut für Normung (national)</td></tr>
+<tr><td>EN</td><td>Europäische Norm (CEN), muss national übernommen werden</td></tr>
+<tr><td>ISO</td><td>International Organization for Standardization (weltweit)</td></tr>
+<tr><td>IEC</td><td>internationale Normen der Elektrotechnik</td></tr>
+<tr><td>DIN EN / DIN ISO</td><td>europäische bzw. internationale Norm als DIN übernommen</td></tr>
+<tr><td>DIN EN ISO</td><td>ISO-Norm, die auch als EN und DIN gilt</td></tr>
+<tr><td>VDI / VDE</td><td>Richtlinien der Fachverbände</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Zweck der Normung</th></tr>
+<tr><td colspan="2">Austauschbarkeit von Teilen, weniger Typenvielfalt (Kosten), Sicherheit, einheitliche Qualität, eindeutige Verständigung zwischen Konstruktion, Fertigung, Prüfung und Kunde.</td></tr>
+<tr><th colspan="2">Zeichnungsarten</th></tr>
+<tr><td>Gesamtzeichnung</td><td>ganze Maschine oder Anlage im zusammengebauten Zustand</td></tr>
+<tr><td>Gruppenzeichnung</td><td>Baugruppe mit Positionsnummern</td></tr>
+<tr><td>Einzelteilzeichnung</td><td>ein Teil mit allen Angaben zur Fertigung</td></tr>
+<tr><td>Explosionsdarstellung</td><td>Teile auseinandergezogen (Montage, Ersatzteile)</td></tr>
+<tr><td>Skizze</td><td>freihand, nicht unbedingt maßstäblich</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Schriftfeld (ISO 7200) – wichtige Felder</th></tr>
+<tr><td>Pflichtangaben</td><td>Sachnummer / Zeichnungsnummer, Benennung, Erstellt durch, Genehmigt durch, Dokumentart, Ausgabedatum, rechtlicher Eigentümer, Blattnummer</td></tr>
+<tr><td>Übliche Zusatzangaben</td><td>Maßstab, Werkstoff, Allgemeintoleranz, Tolerierungsgrundsatz, Oberflächenangabe, Änderungsindex, Projektionssymbol, Masse</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Stückliste</th></tr>
+<tr><td>Spalten</td><td>Pos.-Nr., Menge, Einheit, Benennung, Sachnummer / Normbezeichnung, Werkstoff, Bemerkung</td></tr>
+<tr><td>Positionsnummern</td><td>in der Zeichnung mit Hinweislinie und Punkt am Teil, möglichst geordnet (z. B. im Uhrzeigersinn)</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Normschrift (ISO 3098)</th><td>Schrifthöhen h: 2,5 – 3,5 – 5 – 7 – 10 – 14 – 20 mm; Schriftform B (Linienbreite h/10), senkrecht oder kursiv 75°</td></tr>
+<tr><th>Liniengruppen (ISO 128)</th><td>breit : schmal = 2 : 1, z. B. Liniengruppe 0,5 → 0,5 mm / 0,25 mm; Liniengruppe 0,7 → 0,7 mm / 0,35 mm</td></tr>
+</table>
+<h3>Normbezeichnung von Normteilen (Beispiele)</h3>
+<table>
+<tr><th>Normteil</th><th>Norm</th><th>Bezeichnungsbeispiel</th></tr>
+<tr><td>Sechskantschraube mit Schaft</td><td>ISO 4014</td><td>Sechskantschraube ISO 4014 – M12 × 80 – 8.8</td></tr>
+<tr><td>Sechskantschraube, Gewinde bis Kopf</td><td>ISO 4017</td><td>Sechskantschraube ISO 4017 – M10 × 40 – 8.8</td></tr>
+<tr><td>Zylinderschraube mit Innensechskant</td><td>ISO 4762</td><td>Zylinderschraube ISO 4762 – M8 × 25 – 12.9</td></tr>
+<tr><td>Senkschraube mit Innensechskant</td><td>ISO 10642</td><td>Senkschraube ISO 10642 – M6 × 20 – 10.9</td></tr>
+<tr><td>Sechskantmutter</td><td>ISO 4032</td><td>Sechskantmutter ISO 4032 – M10 – 8</td></tr>
+<tr><td>Flache Scheibe</td><td>ISO 7089</td><td>Scheibe ISO 7089 – 10 – 200 HV</td></tr>
+<tr><td>Gewindestift</td><td>ISO 4026 … 4029</td><td>Gewindestift ISO 4027 – M6 × 10 – 45H</td></tr>
+<tr><td>Zylinderstift</td><td>ISO 2338 / ISO 8734 (gehärtet)</td><td>Zylinderstift ISO 2338 – 6 m6 × 30 – St</td></tr>
+<tr><td>Kegelstift</td><td>ISO 2339</td><td>Kegelstift ISO 2339 – A – 8 × 40 – St</td></tr>
+<tr><td>Spannstift</td><td>ISO 8752</td><td>Spannstift ISO 8752 – 6 × 30 – St</td></tr>
+<tr><td>Passfeder</td><td>DIN 6885</td><td>Passfeder DIN 6885 – A 8 × 7 × 40</td></tr>
+<tr><td>Sicherungsring für Wellen / Bohrungen</td><td>DIN 471 / DIN 472</td><td>Sicherungsring DIN 471 – 30 × 1,5</td></tr>
+<tr><td>Rillenkugellager</td><td>DIN 625</td><td>Rillenkugellager DIN 625 – 6205-2RS</td></tr>
+</table>
+
+<!-- CAD -->
+<h2>CAD (rechnerunterstütztes Konstruieren)</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Begriffe</th></tr>
+<tr><td>CAD / CAM</td><td>Konstruieren / Fertigung (z. B. NC-Programm aus dem Modell) mit dem Rechner</td></tr>
+<tr><td>CAQ, PDM, PLM</td><td>Qualitätssicherung, Produktdatenverwaltung, Verwaltung über den ganzen Produktlebenszyklus</td></tr>
+<tr><td>2D-CAD</td><td>elektronisches Zeichenbrett (Linien, Kreise, Bemaßung)</td></tr>
+<tr><td>3D-Volumenmodell</td><td>Körper mit Volumen, Masse und Schwerpunkt berechenbar</td></tr>
+<tr><td>Flächen- / Drahtmodell</td><td>nur Oberflächen bzw. nur Kanten</td></tr>
+<tr><td>Parametrisch</td><td>Maße (Parameter) steuern die Geometrie; Änderungen wirken sich überall aus</td></tr>
+<tr><td>Featurebasiert</td><td>Modell entsteht aus Formelementen in einer Reihenfolge (Modellbaum)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Arbeitsablauf</th></tr>
+<tr><td colspan="2">Skizze auf Ebene (XY, XZ, YZ) → Abhängigkeiten und Maße → Feature (z. B. Extrusion) → weitere Features → Bauteil → Baugruppe → abgeleitete Zeichnung mit Stückliste → Datenaustausch / CAM</td></tr>
+<tr><th colspan="2">Skizzenabhängigkeiten</th></tr>
+<tr><td>Geometrisch</td><td>horizontal, vertikal, parallel, senkrecht, tangential, koinzident, konzentrisch, gleich, symmetrisch, fixiert</td></tr>
+<tr><td>Maßlich</td><td>Längen, Winkel, Radien, Abstände</td></tr>
+<tr><td colspan="2" class="small">Ziel: vollständig bestimmte Skizze (keine Freiheitsgrade mehr)</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Features (Formelemente)</th></tr>
+<tr><td>Extrusion</td><td>Skizze geradlinig ausziehen (Material hinzu oder weg)</td></tr>
+<tr><td>Rotation</td><td>Skizze um eine Achse drehen (Drehteile)</td></tr>
+<tr><td>Austragung (Sweep)</td><td>Profil entlang eines Pfades (Rohre, Federn)</td></tr>
+<tr><td>Erhebung (Loft)</td><td>Übergang zwischen mehreren Profilen</td></tr>
+<tr><td>Bohrung, Gewinde</td><td>Normbohrungen mit Senkung, Gewinde</td></tr>
+<tr><td>Fase, Verrundung</td><td>Kanten brechen bzw. runden</td></tr>
+<tr><td>Schale, Rippe</td><td>Hohlkörper, Versteifungen</td></tr>
+<tr><td>Muster, Spiegeln</td><td>Elemente linear / kreisförmig vervielfältigen</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Baugruppe und Datenaustausch</th></tr>
+<tr><td>Freiheitsgrade</td><td>ein Teil hat 6: 3 Verschiebungen, 3 Drehungen</td></tr>
+<tr><td>Zwangsbedingungen</td><td>passend / koinzident, fluchtend / konzentrisch, Abstand, Winkel, tangential</td></tr>
+<tr><td>STEP (.stp)</td><td>neutrales 3D-Format (ISO 10303), Standard für Austausch</td></tr>
+<tr><td>IGES (.igs)</td><td>älteres neutrales Format (Flächen)</td></tr>
+<tr><td>STL</td><td>Dreiecksnetz, z. B. für 3D-Druck</td></tr>
+<tr><td>DXF / DWG</td><td>2D-Zeichnungen, Laser- und Wasserstrahlschneiden</td></tr>
+<tr><td>PDF</td><td>Zeichnungsweitergabe ohne CAD-System</td></tr>
+</table>
+</div>
+
+<!-- Technisches Zeichnen -->
+<h2 class="pb">Technisches Zeichnen</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Linienarten (ISO 128)</th></tr>
+<tr><td>Volllinie breit</td><td>sichtbare Kanten und Umrisse, Gewindeende, Gewindespitzen (außen) / Kernloch (innen)</td></tr>
+<tr><td>Volllinie schmal</td><td>Maß- und Maßhilfslinien, Hinweislinien, Schraffur, Gewindegrund, Lichtkanten, Diagonalkreuz für ebene Flächen</td></tr>
+<tr><td>Strichlinie schmal</td><td>verdeckte Kanten</td></tr>
+<tr><td>Strich-Punkt schmal</td><td>Mittellinien, Symmetrieachsen, Teilkreise, Lochkreise</td></tr>
+<tr><td>Strich-Punkt breit</td><td>Enden und Knicke des Schnittverlaufs, Flächen mit besonderer Behandlung</td></tr>
+<tr><td>Strich-Zweipunkt schmal</td><td>benachbarte Teile, Endstellungen beweglicher Teile, Rohteilkontur</td></tr>
+<tr><td>Freihand / Zickzack schmal</td><td>Bruchkanten, Begrenzung von Teilschnitten</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Ansichten und Maßstäbe</th></tr>
+<tr><td>Projektionsmethode 1 (Europa)</td><td>Draufsicht <b>unter</b> der Vorderansicht, Seitenansicht von links steht <b>rechts</b> daneben</td></tr>
+<tr><td>Projektionsmethode 3 (USA)</td><td>Draufsicht <b>über</b> der Vorderansicht, Ansicht von links steht links</td></tr>
+<tr><td>Projektionssymbol</td><td>Kegelstumpf in zwei Ansichten im Schriftfeld</td></tr>
+<tr><td>Vorderansicht</td><td>zeigt das Teil in Gebrauchs- oder Fertigungslage mit den meisten Informationen</td></tr>
+<tr><td>Vergrößerung</td><td>2:1, 5:1, 10:1, 20:1, 50:1</td></tr>
+<tr><td>Natürlich</td><td>1:1</td></tr>
+<tr><td>Verkleinerung</td><td>1:2, 1:5, 1:10, 1:20, 1:50, 1:100</td></tr>
+<tr><td>Papierformate</td><td>A4 210×297, A3 297×420, A2 420×594, A1 594×841, A0 841×1189 mm</td></tr>
+</table>
+</div>
+<h3>Schnittdarstellung</h3>
+<table>
+<tr><th>Schnittart</th><th>Beschreibung</th></tr>
+<tr><td>Vollschnitt</td><td>Teil wird ganz entlang einer Ebene geschnitten</td></tr>
+<tr><td>Halbschnitt</td><td>bei symmetrischen Teilen: eine Hälfte Ansicht, eine Hälfte Schnitt; Trennung durch Mittellinie; verdeckte Kanten in der Ansichtshälfte entfallen</td></tr>
+<tr><td>Teilschnitt (Ausbruch)</td><td>nur ein Bereich geschnitten, Begrenzung durch Freihandlinie</td></tr>
+<tr><td>Profilschnitt</td><td>Querschnitt in die Ansicht gedreht (schmale Volllinie) oder herausgezogen</td></tr>
+<tr><td>Abgewinkelter / Stufenschnitt</td><td>Schnittverlauf über mehrere Ebenen, Kennzeichnung mit Buchstaben (A–A)</td></tr>
+<tr><td>Einzelheit</td><td>Bereich mit schmalem Kreis und Großbuchstaben markiert, vergrößert dargestellt: „Z (5:1)“</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>In Längsrichtung nicht geschnitten werden</th></tr>
+<tr><td>Wellen, Achsen, Bolzen, Stifte, Schrauben, Muttern, Scheiben, Niete, Passfedern, Keile, Rippen, Speichen, Wälzkörper (Kugeln, Rollen)</td></tr>
+</table>
+<table>
+<tr><th>Schraffur</th></tr>
+<tr><td>schmale Volllinien, meist 45° zur Hauptachse; benachbarte Teile in Gegenrichtung oder mit anderem Abstand; gleiches Teil in allen Schnitten gleich schraffiert; Maßzahlen werden ausgespart; sehr dünne Querschnitte geschwärzt</td></tr>
+</table>
+</div>
+<h3>Gewindedarstellung (ISO 6410)</h3>
+<div class="figs f3">
+<figure><svg viewBox="0 0 120 60"><g class="s"><line class="b" x1="13" y1="15" x2="110" y2="15"/><line class="b" x1="13" y1="45" x2="110" y2="45"/><line class="b" x1="10" y1="18" x2="13" y2="15"/><line class="b" x1="10" y1="42" x2="13" y2="45"/><line class="b" x1="10" y1="18" x2="10" y2="42"/><line class="b" x1="110" y1="15" x2="110" y2="45"/><line class="t" x1="10" y1="18.5" x2="80" y2="18.5"/><line class="t" x1="10" y1="41.5" x2="80" y2="41.5"/><line class="b" x1="80" y1="15" x2="80" y2="45"/><line class="cl" x1="3" y1="30" x2="117" y2="30"/></g></svg>Außengewinde, Ansicht</figure>
+<figure><svg viewBox="0 0 120 60"><g class="s"><circle class="b" cx="60" cy="30" r="15"/><path class="t" d="M72,30 A12,12 0 1,1 60,18"/><line class="cl" x1="40" y1="30" x2="80" y2="30"/><line class="cl" x1="60" y1="10" x2="60" y2="50"/></g></svg>Außengewinde, Stirnansicht (Gewindegrund als ¾-Kreis)</figure>
+<figure><svg viewBox="0 0 120 60"><defs><pattern id="hG" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#111" stroke-width="0.6"/></pattern></defs><g class="s"><rect x="10" y="6" width="100" height="48" fill="url(#hG)" class="b"/><polygon points="10,18 80,18 86.9,30 80,42 10,42" fill="#fff" stroke="none"/><polyline class="b" points="10,18 80,18 86.9,30 80,42 10,42"/><line class="t" x1="10" y1="15" x2="60" y2="15"/><line class="t" x1="10" y1="45" x2="60" y2="45"/><line class="b" x1="60" y1="15" x2="60" y2="18"/><line class="b" x1="60" y1="42" x2="60" y2="45"/><line class="b" x1="80" y1="18" x2="80" y2="42"/><line class="cl" x1="4" y1="30" x2="94" y2="30"/></g></svg>Grundlochgewinde im Schnitt: Schraffur bis zur breiten Linie (Kernloch)</figure>
+</div>
+<table>
+<tr><th></th><th>Außengewinde (Bolzen)</th><th>Innengewinde (Bohrung)</th></tr>
+<tr><td>Breite Volllinie</td><td>Außendurchmesser (Gewindespitzen)</td><td>Kerndurchmesser (Kernloch)</td></tr>
+<tr><td>Schmale Volllinie</td><td>Kerndurchmesser (Gewindegrund)</td><td>Nenndurchmesser (Gewindegrund)</td></tr>
+<tr><td>Stirnansicht</td><td>Gewindegrund als ca. ¾-Kreis, schmal</td><td>Nenndurchmesser als ca. ¾-Kreis, schmal</td></tr>
+<tr><td>Schraffur im Schnitt</td><td colspan="2">immer bis zur breiten Volllinie; Gewindeende als breite Volllinie quer</td></tr>
+<tr><td>Verschraubung</td><td colspan="2">das Außengewinde verdeckt das Innengewinde (Bolzen wird „über“ der Bohrung gezeichnet)</td></tr>
+</table>
+<p class="small">Vereinfachungen: Symmetriezeichen (zwei kurze parallele Striche an den Enden der Mittellinie) für halbe Darstellung, unterbrochene Darstellung langer Teile, ebene Flächen an Wellen mit schmalem Diagonalkreuz, Wiederholelemente nur einmal zeichnen.</p>
+
+<!-- Bemaßung -->
+<h2 class="pb">Bemaßung (ISO 129-1)</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Maßeintragung</th></tr>
+<tr><td>Maßlinie</td><td>schmale Volllinie, Abstand zur Körperkante ≈ 10 mm, zwischen parallelen Maßlinien ≈ 7 mm</td></tr>
+<tr><td>Maßhilfslinie</td><td>schmale Volllinie, steht ≈ 1–2 mm über die Maßlinie hinaus</td></tr>
+<tr><td>Begrenzung</td><td>gefüllter Pfeil (Standard, ca. 15°), offener Pfeil, Schrägstrich 45° (Bauwesen), Punkt (bei Platzmangel)</td></tr>
+<tr><td>Maßzahl</td><td>über der Maßlinie, lesbar von unten oder von rechts; Einheit mm wird nicht angegeben</td></tr>
+<tr><td>Hinweislinie</td><td>endet mit Punkt in Flächen, mit Pfeil an Kanten, ohne Zeichen an Maßlinien</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Grundregeln</th></tr>
+<tr><td colspan="2">
+<ul>
+<li>Jedes Maß nur einmal eintragen; keine geschlossenen Maßketten.</li>
+<li>Maße dort eintragen, wo das Formelement am deutlichsten zu sehen ist.</li>
+<li>Verdeckte Kanten nach Möglichkeit nicht bemaßen.</li>
+<li>Mittellinien und Körperkanten sind keine Maßlinien.</li>
+<li>Kleine Maße innen, große außen (Kreuzungen vermeiden).</li>
+<li>Nach Funktion, Fertigung und Prüfung bemaßen; Bezugskante festlegen.</li>
+</ul></td></tr>
+</table>
+</div>
+<div class="figs f3">
+<figure class="w2"><svg viewBox="0 0 200 92"><g class="s"><polygon class="b" points="30,64 30,34 100,34 100,44 170,44 170,64"/><line class="t" x1="30" y1="66" x2="30" y2="84"/><line class="t" x1="170" y1="66" x2="170" y2="84"/><line class="t" x1="35" y1="80" x2="165" y2="80"/><polygon class="ah" points="30,80 36,78.3 36,81.7"/><polygon class="ah" points="170,80 164,78.3 164,81.7"/><text x="93" y="77" style="font-size:8px">140</text><line class="t" x1="30" y1="32" x2="30" y2="14"/><line class="t" x1="100" y1="32" x2="100" y2="14"/><line class="t" x1="35" y1="18" x2="95" y2="18"/><polygon class="ah" points="30,18 36,16.3 36,19.7"/><polygon class="ah" points="100,18 94,16.3 94,19.7"/><text x="59" y="15" style="font-size:8px">70</text><line class="t" x1="28" y1="34" x2="10" y2="34"/><line class="t" x1="28" y1="64" x2="10" y2="64"/><line class="t" x1="14" y1="39" x2="14" y2="59"/><polygon class="ah" points="14,34 12.3,40 15.7,40"/><polygon class="ah" points="14,64 12.3,58 15.7,58"/><text x="4" y="52" style="font-size:8px">30</text><text x="104" y="16">← Maßzahl über der Maßlinie</text><text x="112" y="30">Maßhilfslinie ragt ≈ 2 mm über</text><text x="176" y="74">Maßlinie</text></g></svg>Maßlinie, Maßhilfslinie, Maßlinienbegrenzung (Pfeil) und Maßzahl</figure>
+<figure><svg viewBox="0 0 100 92"><g class="s"><circle class="b" cx="50" cy="46" r="26"/><circle class="b" cx="50" cy="46" r="8"/><line class="cl" x1="18" y1="46" x2="82" y2="46"/><line class="cl" x1="50" y1="14" x2="50" y2="78"/><line class="t" x1="31.6" y1="27.6" x2="68.4" y2="64.4"/><polygon class="ah" points="31.6,27.6 37.1,30.2 34.6,32.7"/><polygon class="ah" points="68.4,64.4 62.9,61.8 65.4,59.3"/><text x="56" y="38" style="font-size:8px">Ø52</text><line class="t" x1="50" y1="46" x2="80" y2="16"/><text x="72" y="14" style="font-size:8px">Ø16</text></g></svg>Durchmesserbemaßung</figure>
+</div>
+<table>
+<tr><th>Bemaßungsart</th><th>Merkmal</th><th>Hinweis</th></tr>
+<tr><td>Parallelbemaßung</td><td>alle Maße von einer gemeinsamen Bezugskante</td><td>Abweichungen addieren sich nicht</td></tr>
+<tr><td>Kettenbemaßung</td><td>Maße hintereinander</td><td>Toleranzen addieren sich – nur wo Abstände zueinander wichtig sind</td></tr>
+<tr><td>Steigende Bemaßung</td><td>eine Maßlinie, Ursprung mit Kreis und „0“, Maßzahlen an den Maßhilfslinien</td><td>platzsparende Parallelbemaßung</td></tr>
+<tr><td>Koordinatenbemaßung</td><td>Tabelle mit Positionsnummern und x-, y-Werten (ggf. Ø)</td><td>für Bohrbilder, CNC-gerecht</td></tr>
+<tr><td>Polarkoordinaten</td><td>Radius und Winkel vom Ursprung</td><td>Lochkreise, Teilungen</td></tr>
+</table>
+<h3>Bemaßungszeichen und Sonderangaben</h3>
+<table>
+<tr><th>Angabe</th><th>Bedeutung</th><th>Angabe</th><th>Bedeutung</th></tr>
+<tr><td>Ø 20</td><td>Durchmesser</td><td>R 5</td><td>Radius</td></tr>
+<tr><td>SØ 30 / SR 15</td><td>Kugeldurchmesser / Kugelradius</td><td>□ 16</td><td>Quadrat (Seitenlänge)</td></tr>
+<tr><td>SW 13</td><td>Schlüsselweite</td><td>⌒ 40</td><td>Bogenlänge (Bogen vor der Maßzahl)</td></tr>
+<tr><td>2 × 45°</td><td>Fase 2 mm unter 45°</td><td>15°, 30′</td><td>Winkelmaße (Grad, Minuten)</td></tr>
+<tr><td>Kegel 1:10</td><td>Kegelverjüngung (Kegelsymbol vor dem Verhältnis)</td><td>Neigung 1:20</td><td>Neigung einer Fläche (Neigungssymbol)</td></tr>
+<tr><td>(25)</td><td>Hilfsmaß, nur zur Information, nicht toleriert</td><td><u>25</u></td><td>Maß nicht maßstäblich gezeichnet</td></tr>
+<tr><td><span class="box">25</span></td><td>theoretisch genaues Maß (für Form- und Lagetoleranzen)</td><td><span class="oval">25</span></td><td>Prüfmaß (besonders zu prüfen)</td></tr>
+<tr><td>6 × Ø 8</td><td>6 gleiche Bohrungen</td><td>8 × 15 (= 120)</td><td>Wiederholmaß: 8 Teilungen à 15 mm</td></tr>
+<tr><td>EQS</td><td>gleichmäßig verteilt (z. B. auf Lochkreis)</td><td>Ø 8 ↧ 12</td><td>Bohrung Ø 8, Tiefe 12 (früher „t = 12“)</td></tr>
+</table>
+<p class="small">Werkstückkanten (ISO 13715): Kantensymbol mit „+“ = Grat bzw. Übergang bis zum Wert zulässig, „−“ = Abtrag (z. B. Fase / Rundung) bis zum Wert; ± = beides möglich. Beispiel: −0,3 bedeutet Kante um bis zu 0,3 mm gebrochen.</p>
+
+<!-- Senkungen -->
+<h2 class="pb">Senkungen, Gewindebohrungen und Formelemente</h2>
+<h3>Flachsenkungen für Zylinderschrauben ISO 4762 (Richtwerte, Kopf bündig)</h3>
+<table>
+<tr><th>Gewinde</th><th class="c">M3</th><th class="c">M4</th><th class="c">M5</th><th class="c">M6</th><th class="c">M8</th><th class="c">M10</th><th class="c">M12</th><th class="c">M16</th><th class="c">M20</th></tr>
+<tr><td>Durchgangsloch (mittel) mm</td><td class="c">3,4</td><td class="c">4,5</td><td class="c">5,5</td><td class="c">6,6</td><td class="c">9</td><td class="c">11</td><td class="c">13,5</td><td class="c">17,5</td><td class="c">22</td></tr>
+<tr><td>Kopfdurchmesser d<sub>k</sub> mm</td><td class="c">5,5</td><td class="c">7</td><td class="c">8,5</td><td class="c">10</td><td class="c">13</td><td class="c">16</td><td class="c">18</td><td class="c">24</td><td class="c">30</td></tr>
+<tr><td>Senkdurchmesser mm</td><td class="c">6,5</td><td class="c">8</td><td class="c">10</td><td class="c">11</td><td class="c">15</td><td class="c">18</td><td class="c">20</td><td class="c">26</td><td class="c">33</td></tr>
+<tr><td>Senktiefe (ohne Scheibe) mm</td><td class="c">3,4</td><td class="c">4,4</td><td class="c">5,4</td><td class="c">6,4</td><td class="c">8,6</td><td class="c">10,6</td><td class="c">12,6</td><td class="c">16,6</td><td class="c">20,6</td></tr>
+</table>
+<p class="small">Kopfhöhe ISO 4762 = Gewindenenndurchmesser d; Senktiefe = Kopfhöhe + kleine Zugabe. Mit Unterlegscheibe tiefer senken. Genaue Werte: DIN 974-1 bzw. Tabellenbuch.</p>
+<h3>Kegelsenkungen für Senkschrauben</h3>
+<p>Senkwinkel <b>90°</b> für metrische Senkschrauben (ISO 10642, ISO 2009, ISO 7046). Der Senkdurchmesser wird etwas größer als der Kopfdurchmesser der Schraube gewählt, damit der Kopf bündig oder leicht versenkt sitzt. Für Senkniete und Blechschrauben gibt es andere Winkel (z. B. 75°, 60°). Die Werte stehen in ISO 15065 und DIN 74.</p>
+<h3>Darstellung im Schnitt</h3>
+<div class="figs f3">
+<figure><svg viewBox="0 0 100 70"><defs><pattern id="hK1" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#111" stroke-width="0.6"/></pattern></defs><g class="s"><rect x="5" y="15" width="90" height="45" fill="url(#hK1)" class="b"/><polygon points="36,15 64,15 64,30 58,30 58,60 42,60 42,30 36,30" fill="#fff" stroke="none"/><polyline class="b" points="36,15 36,30 42,30 42,60"/><polyline class="b" points="64,15 64,30 58,30 58,60"/><line class="cl" x1="50" y1="6" x2="50" y2="66"/><text x="42" y="11" style="font-size:5.5px">Ø11</text><text x="66" y="25" style="font-size:5.5px">6,4</text></g></svg>Flachsenkung (Zylinderschraube)</figure>
+<figure><svg viewBox="0 0 100 70"><defs><pattern id="hK2" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#111" stroke-width="0.6"/></pattern></defs><g class="s"><rect x="5" y="15" width="90" height="45" fill="url(#hK2)" class="b"/><polygon points="34,15 66,15 58,23 58,60 42,60 42,23" fill="#fff" stroke="none"/><polyline class="b" points="34,15 42,23 42,60"/><polyline class="b" points="66,15 58,23 58,60"/><line class="cl" x1="50" y1="6" x2="50" y2="66"/><text x="44" y="11" style="font-size:5.5px">90°</text></g></svg>Kegelsenkung 90° (Senkschraube)</figure>
+<figure><svg viewBox="0 0 100 70"><defs><pattern id="hK3" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#111" stroke-width="0.6"/></pattern></defs><g class="s"><rect x="5" y="15" width="90" height="45" fill="url(#hK3)" class="b"/><polygon points="42,15 58,15 58,45 50,49.6 42,45" fill="#fff" stroke="none"/><polyline class="b" points="42,15 42,45 50,49.6 58,45 58,15"/><line class="t" x1="40" y1="15" x2="40" y2="35"/><line class="t" x1="60" y1="15" x2="60" y2="35"/><line class="b" x1="40" y1="35" x2="42" y2="35"/><line class="b" x1="58" y1="35" x2="60" y2="35"/><line class="b" x1="42" y1="45" x2="58" y2="45"/><line class="cl" x1="50" y1="6" x2="50" y2="66"/><text x="63" y="30" style="font-size:5px">Gewindetiefe</text><text x="63" y="50" style="font-size:5px">Bohrspitze 120°</text></g></svg>Gewinde-Grundloch</figure>
+</div>
+<h3>Angabe von Bohrungen und Senkungen in der Zeichnung</h3>
+<table>
+<tr><th>Element</th><th>Angabe an der Hinweislinie (Beispiel)</th><th>Bedeutung</th></tr>
+<tr><td>Durchgangsbohrung</td><td>Ø 6,6</td><td>Bohrung 6,6 mm durchgehend</td></tr>
+<tr><td>Sacklochbohrung</td><td>Ø 8 ↧ 15</td><td>Bohrung Ø 8, zylindrische Tiefe 15 (Bohrspitze 118°/120° zusätzlich, wird nicht bemaßt)</td></tr>
+<tr><td>Flachsenkung</td><td>Ø 6,6 ⌴ Ø 11 ↧ 6,4</td><td>Durchgang Ø 6,6, zylindrische Senkung Ø 11, Tiefe 6,4</td></tr>
+<tr><td>Kegelsenkung</td><td>Ø 6,6 ⌵ Ø 13 × 90°</td><td>Durchgang Ø 6,6, Kegelsenkung Ø 13, Winkel 90°</td></tr>
+<tr><td>Durchgehendes Gewinde</td><td>M8</td><td>Gewinde über die ganze Länge</td></tr>
+<tr><td>Grundlochgewinde</td><td>M8 ↧ 12 / Ø 6,8 ↧ 16</td><td>Gewindetiefe 12, Kernlochbohrung Ø 6,8 mit Tiefe 16</td></tr>
+<tr><td>Passbohrung</td><td>Ø 8 H7</td><td>Bohrung mit Passungstoleranz, meist gerieben</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Faustregeln Gewindebohrung</th></tr>
+<tr><td>Kernlochtiefe</td><td>≈ Gewindetiefe + 3…5·P (Auslauf und Bohrspitze)</td></tr>
+<tr><td>Mindesteinschraubtiefe Stahl</td><td>≈ 1·d</td></tr>
+<tr><td>Grauguss</td><td>≈ 1,25·d</td></tr>
+<tr><td>Aluminiumlegierung</td><td>≈ 2·d</td></tr>
+<tr><td>Gewindeanfang</td><td>mit Fase / Senkung 90° bis Nenndurchmesser</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Freistiche (DIN 509) und Gewindefreistiche (DIN 76)</th></tr>
+<tr><td>Form E</td><td>für Teile mit einer weiterzubearbeitenden Fläche (Zylinder)</td></tr>
+<tr><td>Form F</td><td>für Teile mit zwei rechtwinklig zueinander stehenden Bearbeitungsflächen (Zylinder und Plan)</td></tr>
+<tr><td>Bezeichnung</td><td>Freistich DIN 509 – E 1 × 0,2 (Radius × Einstichtiefe)</td></tr>
+<tr><td>DIN 76</td><td>Gewindeauslauf und Gewindefreistich für Außen- (Form A, B) und Innengewinde (C, D)</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Zentrierbohrungen (ISO 6411 / ISO 866)</th></tr>
+<tr><td>Form A</td><td>60°-Kegel, ohne Schutzsenkung</td></tr>
+<tr><td>Form B</td><td>60°-Kegel mit 120°-Schutzsenkung</td></tr>
+<tr><td>Form R</td><td>gewölbte Laufflächen (Radius)</td></tr>
+<tr><td>Bezeichnung</td><td>ISO 6411 – A 2,5 / 5,3 (Bohrungs-Ø / Senk-Ø)</td></tr>
+<tr><td>Symbole</td><td>Angabe, ob die Zentrierung am Fertigteil bleiben muss, bleiben darf oder nicht bleiben darf</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Rändel (DIN 82)</th></tr>
+<tr><td>RAA</td><td>Rändel mit achsparallelen Riefen</td></tr>
+<tr><td>RBR / RBL</td><td>Rechtsrändel / Linksrändel</td></tr>
+<tr><td>RGE / RGV</td><td>Kreuzrändel, Spitzen erhöht / vertieft</td></tr>
+<tr><td>RKE / RKV</td><td>Kordel, Spitzen erhöht / vertieft</td></tr>
+<tr><td>Bezeichnung</td><td>Rändel DIN 82 – RGE 0,8 (Teilung 0,8 mm)</td></tr>
+</table>
+</div>
+
+<!-- Symbole -->
+<h2 class="pb">Symbole der Metalltechnik</h2>
+<h3>Schweißnähte (ISO 2553)</h3>
+<div class="figs">
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><line x1="37" y1="34" x2="37" y2="18"/><line x1="43" y1="34" x2="43" y2="18"/></g></svg>I-Naht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><polyline points="31,18 40,34 49,18"/></g></svg>V-Naht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><line x1="37" y1="34" x2="37" y2="18"/><line x1="37" y1="34" x2="48" y2="18"/></g></svg>HV-Naht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><line x1="40" y1="34" x2="40" y2="27"/><line x1="40" y1="27" x2="32" y2="17"/><line x1="40" y1="27" x2="48" y2="17"/></g></svg>Y-Naht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><line x1="40" y1="34" x2="40" y2="29"/><path d="M31,16 C31,31 49,31 49,16"/></g></svg>U-Naht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><polygon points="34,34 34,18 50,34"/></g></svg>Kehlnaht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="30" x2="72" y2="30"/><circle cx="40" cy="30" r="7"/></g></svg>Punktnaht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="30" x2="72" y2="30"/><circle cx="40" cy="30" r="7"/><line x1="28" y1="26" x2="52" y2="26"/><line x1="28" y1="34" x2="52" y2="34"/></g></svg>Liniennaht</figure>
+<figure><svg viewBox="0 0 80 46"><g class="s"><line x1="8" y1="34" x2="72" y2="34"/><polyline points="32,18 32,34"/><polyline points="48,18 48,34"/><line x1="32" y1="34" x2="48" y2="34" class="b"/></g></svg>Lochnaht</figure>
+<figure class="w3"><svg viewBox="0 0 200 64"><g class="s"><line x1="16" y1="54" x2="44" y2="32"/><polygon class="ah" points="14,56 19.4,54.7 16.2,50.9"/><line x1="44" y1="32" x2="160" y2="32"/><line class="d" x1="44" y1="38" x2="160" y2="38"/><polygon points="86,32 86,17 101,32"/><text x="68" y="29">a5</text><text x="104" y="29">300</text><circle cx="44" cy="32" r="4"/><line x1="44" y1="32" x2="44" y2="10"/><polygon class="fill" points="44,10 57,14 44,18"/><line x1="160" y1="32" x2="168" y2="24"/><line x1="160" y1="32" x2="168" y2="40"/><text x="170" y="35">135</text><line x1="2" y1="58" x2="40" y2="58" class="b"/><line x1="10" y1="58" x2="10" y2="40" class="b"/></g></svg>Beispiel: Kehlnaht a = 5 mm, Länge 300 mm, auf der Pfeilseite, ringsum (Kreis), Montagenaht (Fähnchen), MAG (135)</figure>
+<figure class="w3"><svg viewBox="0 0 200 64"><g class="s"><line x1="10" y1="40" x2="190" y2="40"/><polygon points="40,40 40,24 56,40"/><text x="28" y="56">auf Volllinie: Naht auf Pfeilseite</text><line class="d" x1="10" y1="46" x2="190" y2="46"/><polygon points="130,46 130,62 146,46"/><text x="108" y="16">auf Strichlinie: Gegenseite</text><line x1="10" y1="40" x2="10" y2="10"/></g></svg>Lage der Nahtsymbole an der Bezugslinie (System A)</figure>
+</div>
+<div class="two">
+<table>
+<tr><th>Nahtart</th><th>Grundsymbol (Form)</th></tr>
+<tr><td>I-Naht</td><td>zwei senkrechte parallele Striche ‖</td></tr>
+<tr><td>V-Naht</td><td>V</td></tr>
+<tr><td>HV-Naht</td><td>halbes V (senkrechter Strich und Schräge)</td></tr>
+<tr><td>Y-Naht / HY-Naht</td><td>Y bzw. halbes Y</td></tr>
+<tr><td>U-Naht / HU-Naht (J)</td><td>U bzw. halbes U</td></tr>
+<tr><td>Kehlnaht</td><td>rechtwinkliges Dreieck ◺</td></tr>
+<tr><td>Punktnaht</td><td>Kreis ○</td></tr>
+<tr><td>Liniennaht (Rollennaht)</td><td>Kreis mit zwei waagerechten Linien</td></tr>
+<tr><td>Lochnaht / Schlitznaht</td><td>Rechteck (oben offen)</td></tr>
+<tr><td>Gegenlage / Wurzellage</td><td>flacher Bogen</td></tr>
+</table>
+<table>
+<tr><th>Zusatzzeichen</th><th>Bedeutung</th></tr>
+<tr><td>Gerader Strich über dem Symbol</td><td>Nahtoberfläche flach (eben)</td></tr>
+<tr><td>Bogen nach außen / innen</td><td>Oberfläche gewölbt / hohl</td></tr>
+<tr><td>Kreis am Knick der Pfeillinie</td><td>Naht ringsum</td></tr>
+<tr><td>Fähnchen am Knick</td><td>Montagenaht (auf der Baustelle)</td></tr>
+<tr><td>Gabel am Ende der Bezugslinie</td><td>Zusatzangaben, z. B. Schweißprozess (Kennzahl)</td></tr>
+<tr><th colspan="2">Lage der Naht (System A)</th></tr>
+<tr><td>Symbol auf der Volllinie</td><td>Naht auf der Pfeilseite</td></tr>
+<tr><td>Symbol auf der Strichlinie</td><td>Naht auf der Gegenseite</td></tr>
+</table>
+</div>
+<p><b>Kehlnaht bemaßen:</b> a = Nahtdicke (Höhe des einbeschriebenen gleichschenkligen Dreiecks), z = Schenkellänge; <span class="f">a ≈ 0,7·z</span>, <span class="f">z ≈ 1,4·a</span>. Beispiel „a5 ◺ 4 × 100 (200)“: Kehlnaht a = 5 mm, unterbrochen, 4 Nähte je 100 mm lang, Abstand 200 mm.</p>
+<div class="two">
+<table>
+<tr><th>Kennzahl (ISO 4063)</th><th>Schweißprozess</th></tr>
+<tr><td>111</td><td>Lichtbogenhandschweißen (E-Hand)</td></tr>
+<tr><td>121</td><td>Unterpulverschweißen</td></tr>
+<tr><td>131</td><td>MIG-Schweißen (inertes Gas)</td></tr>
+<tr><td>135</td><td>MAG-Schweißen mit Massivdraht</td></tr>
+<tr><td>136</td><td>MAG-Schweißen mit Fülldraht</td></tr>
+<tr><td>141</td><td>WIG-Schweißen</td></tr>
+<tr><td>15</td><td>Plasmaschweißen</td></tr>
+<tr><td>21</td><td>Widerstandspunktschweißen</td></tr>
+<tr><td>311</td><td>Gasschweißen (Sauerstoff-Acetylen)</td></tr>
+<tr><td>52</td><td>Laserstrahlschweißen</td></tr>
+</table>
+<table>
+<tr><th>Gasflaschen (Kennfarbe Schulter, EN 1089-3)</th><th>Farbe</th></tr>
+<tr><td>Sauerstoff</td><td>weiß</td></tr>
+<tr><td>Acetylen</td><td>kastanienbraun</td></tr>
+<tr><td>Argon</td><td>dunkelgrün</td></tr>
+<tr><td>Stickstoff</td><td>schwarz</td></tr>
+<tr><td>Kohlendioxid</td><td>grau</td></tr>
+<tr><td>Helium</td><td>braun</td></tr>
+<tr><td>Wasserstoff</td><td>rot</td></tr>
+<tr><td>Schutzgasgemische (z. B. Ar/CO₂)</td><td>leuchtendgrün</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Sicherheitszeichen (ISO 7010)</th></tr>
+<tr><td>Verbotszeichen</td><td>rund, roter Rand, Querbalken</td></tr>
+<tr><td>Warnzeichen</td><td>Dreieck, gelb mit schwarzem Rand</td></tr>
+<tr><td>Gebotszeichen</td><td>rund, blau (z. B. Gehörschutz, Schutzbrille)</td></tr>
+<tr><td>Rettungszeichen</td><td>rechteckig, grün (Notausgang, Erste Hilfe)</td></tr>
+<tr><td>Brandschutzzeichen</td><td>rechteckig, rot (Feuerlöscher)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Kennzeichnung von Rohrleitungen (DIN 2403)</th></tr>
+<tr><td>Wasser</td><td>grün</td></tr>
+<tr><td>Wasserdampf</td><td>rot</td></tr>
+<tr><td>Luft</td><td>grau</td></tr>
+<tr><td>Brennbare Gase</td><td>gelb</td></tr>
+<tr><td>Säuren / Laugen</td><td>orange / violett</td></tr>
+<tr><td>Brennbare Flüssigkeiten</td><td>braun</td></tr>
+<tr><td>Sauerstoff</td><td>blau</td></tr>
+</table>
+</div>
+
+<!-- 6 -->
+<h2 class="pb">ISO-System für Grenzmaße und Passungen (ISO 286)</h2>
+<h3>Begriffe</h3>
+<div class="two">
+<table>
+<tr><th>Begriff</th><th>Bohrung</th><th>Welle</th></tr>
+<tr><td>Nennmaß</td><td>N</td><td>N</td></tr>
+<tr><td>Oberes Abmaß</td><td>ES</td><td>es</td></tr>
+<tr><td>Unteres Abmaß</td><td>EI</td><td>ei</td></tr>
+<tr><td>Höchstmaß</td><td class="f">G<sub>oB</sub> = N + ES</td><td class="f">G<sub>oW</sub> = N + es</td></tr>
+<tr><td>Mindestmaß</td><td class="f">G<sub>uB</sub> = N + EI</td><td class="f">G<sub>uW</sub> = N + ei</td></tr>
+<tr><td>Toleranz</td><td class="f">T = ES − EI</td><td class="f">T = es − ei</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Passungen</th></tr>
+<tr><td>Höchstspiel</td><td class="f">P<sub>SH</sub> = G<sub>oB</sub> − G<sub>uW</sub></td></tr>
+<tr><td>Mindestspiel</td><td class="f">P<sub>SM</sub> = G<sub>uB</sub> − G<sub>oW</sub></td></tr>
+<tr><td>Höchstübermaß</td><td class="f">P<sub>ÜH</sub> = G<sub>uB</sub> − G<sub>oW</sub></td></tr>
+<tr><td>Mindestübermaß</td><td class="f">P<sub>ÜM</sub> = G<sub>oB</sub> − G<sub>uW</sub></td></tr>
+<tr><td colspan="2" class="small">Ergebnis positiv = Spiel, negativ = Übermaß</td></tr>
+</table>
+</div>
+<p><b>Großbuchstabe</b> = Bohrung (H7), <b>Kleinbuchstabe</b> = Welle (g6). Der Buchstabe gibt die <b>Lage</b> des Toleranzfeldes an, die Zahl den <b>Toleranzgrad (IT)</b> und damit die Größe.<br>
+<b>Einheitsbohrung:</b> Bohrung immer H (EI = 0), Welle wird angepasst. Am häufigsten im Maschinenbau.<br>
+<b>Einheitswelle:</b> Welle immer h (es = 0), Bohrung wird angepasst (z. B. bei gezogenen Wellen).</p>
+<table>
+<tr><th>Passungsart</th><th>Kennzeichen</th><th>Beispiele (Einheitsbohrung)</th><th>Anwendung</th></tr>
+<tr><td>Spielpassung</td><td>Welle immer kleiner als Bohrung</td><td>H7/f7, H7/g6, H7/h6, H8/f7, H11/c11</td><td>Gleitlager, verschiebbare Teile, Führungen</td></tr>
+<tr><td>Übergangspassung</td><td>Spiel oder Übermaß möglich</td><td>H7/j6, H7/k6, H7/m6, H7/n6</td><td>Zahnräder, Riemenscheiben, Wälzlager auf Welle</td></tr>
+<tr><td>Übermaßpassung</td><td>Welle immer größer als Bohrung</td><td>H7/p6, H7/r6, H7/s6, H8/u8</td><td>Pressverbände, Buchsen, Schrumpfverbindungen</td></tr>
+</table>
+
+<h3>Grundtoleranzen IT in µm</h3>
+<table>
+<tr><th>Nennmaß über … bis mm</th><th class="c">IT5</th><th class="c">IT6</th><th class="c">IT7</th><th class="c">IT8</th><th class="c">IT9</th><th class="c">IT10</th><th class="c">IT11</th></tr>
+<tr><td>– 3</td><td class="c">4</td><td class="c">6</td><td class="c">10</td><td class="c">14</td><td class="c">25</td><td class="c">40</td><td class="c">60</td></tr>
+<tr><td>3 – 6</td><td class="c">5</td><td class="c">8</td><td class="c">12</td><td class="c">18</td><td class="c">30</td><td class="c">48</td><td class="c">75</td></tr>
+<tr><td>6 – 10</td><td class="c">6</td><td class="c">9</td><td class="c">15</td><td class="c">22</td><td class="c">36</td><td class="c">58</td><td class="c">90</td></tr>
+<tr><td>10 – 18</td><td class="c">8</td><td class="c">11</td><td class="c">18</td><td class="c">27</td><td class="c">43</td><td class="c">70</td><td class="c">110</td></tr>
+<tr><td>18 – 30</td><td class="c">9</td><td class="c">13</td><td class="c">21</td><td class="c">33</td><td class="c">52</td><td class="c">84</td><td class="c">130</td></tr>
+<tr><td>30 – 50</td><td class="c">11</td><td class="c">16</td><td class="c">25</td><td class="c">39</td><td class="c">62</td><td class="c">100</td><td class="c">160</td></tr>
+<tr><td>50 – 80</td><td class="c">13</td><td class="c">19</td><td class="c">30</td><td class="c">46</td><td class="c">74</td><td class="c">120</td><td class="c">190</td></tr>
+<tr><td>80 – 120</td><td class="c">15</td><td class="c">22</td><td class="c">35</td><td class="c">54</td><td class="c">87</td><td class="c">140</td><td class="c">220</td></tr>
+<tr><td>120 – 180</td><td class="c">18</td><td class="c">25</td><td class="c">40</td><td class="c">63</td><td class="c">100</td><td class="c">160</td><td class="c">250</td></tr>
+<tr><td>180 – 250</td><td class="c">20</td><td class="c">29</td><td class="c">46</td><td class="c">72</td><td class="c">115</td><td class="c">185</td><td class="c">290</td></tr>
+<tr><td>250 – 315</td><td class="c">23</td><td class="c">32</td><td class="c">52</td><td class="c">81</td><td class="c">130</td><td class="c">210</td><td class="c">320</td></tr>
+<tr><td>315 – 400</td><td class="c">25</td><td class="c">36</td><td class="c">57</td><td class="c">89</td><td class="c">140</td><td class="c">230</td><td class="c">360</td></tr>
+<tr><td>400 – 500</td><td class="c">27</td><td class="c">40</td><td class="c">63</td><td class="c">97</td><td class="c">155</td><td class="c">250</td><td class="c">400</td></tr>
+</table>
+
+<h3>Beispiel: Nennmaß Ø 25 mm (Bereich 18–30), Abmaße in µm</h3>
+<table>
+<tr><th>Toleranzfeld</th><th class="c">H7</th><th class="c">f7</th><th class="c">g6</th><th class="c">h6</th><th class="c">k6</th><th class="c">n6</th><th class="c">p6</th><th class="c">s6</th></tr>
+<tr><td>oberes Abmaß</td><td class="c">+21</td><td class="c">−20</td><td class="c">−7</td><td class="c">0</td><td class="c">+15</td><td class="c">+28</td><td class="c">+35</td><td class="c">+48</td></tr>
+<tr><td>unteres Abmaß</td><td class="c">0</td><td class="c">−41</td><td class="c">−20</td><td class="c">−13</td><td class="c">+2</td><td class="c">+15</td><td class="c">+22</td><td class="c">+35</td></tr>
+</table>
+<p><b>Rechenbeispiel Ø25 H7/g6:</b> Bohrung 25,000 … 25,021; Welle 24,980 … 24,993.
+Höchstspiel = 25,021 − 24,980 = <b>0,041 mm</b>; Mindestspiel = 25,000 − 24,993 = <b>0,007 mm</b> → Spielpassung.</p>
+<p class="small">Grundsatz: Die Bohrung bekommt meist einen Toleranzgrad gröber als die Welle (z. B. H7 mit g6), weil Bohrungen schwerer genau zu fertigen sind.</p>
+
+<h3>Grundabmaße für Wellen in µm (Auswahl)</h3>
+<table>
+<tr><th rowspan="2">Nennmaß über … bis mm</th><th colspan="5" class="c">oberes Abmaß es</th><th colspan="6" class="c">unteres Abmaß ei</th></tr>
+<tr><th class="c">d</th><th class="c">e</th><th class="c">f</th><th class="c">g</th><th class="c">h</th><th class="c">k*</th><th class="c">m</th><th class="c">n</th><th class="c">p</th><th class="c">r</th><th class="c">s</th></tr>
+<tr><td>– 3</td><td class="c">−20</td><td class="c">−14</td><td class="c">−6</td><td class="c">−2</td><td class="c">0</td><td class="c">0</td><td class="c">+2</td><td class="c">+4</td><td class="c">+6</td><td class="c">+10</td><td class="c">+14</td></tr>
+<tr><td>3 – 6</td><td class="c">−30</td><td class="c">−20</td><td class="c">−10</td><td class="c">−4</td><td class="c">0</td><td class="c">+1</td><td class="c">+4</td><td class="c">+8</td><td class="c">+12</td><td class="c">+15</td><td class="c">+19</td></tr>
+<tr><td>6 – 10</td><td class="c">−40</td><td class="c">−25</td><td class="c">−13</td><td class="c">−5</td><td class="c">0</td><td class="c">+1</td><td class="c">+6</td><td class="c">+10</td><td class="c">+15</td><td class="c">+19</td><td class="c">+23</td></tr>
+<tr><td>10 – 18</td><td class="c">−50</td><td class="c">−32</td><td class="c">−16</td><td class="c">−6</td><td class="c">0</td><td class="c">+1</td><td class="c">+7</td><td class="c">+12</td><td class="c">+18</td><td class="c">+23</td><td class="c">+28</td></tr>
+<tr><td>18 – 30</td><td class="c">−65</td><td class="c">−40</td><td class="c">−20</td><td class="c">−7</td><td class="c">0</td><td class="c">+2</td><td class="c">+8</td><td class="c">+15</td><td class="c">+22</td><td class="c">+28</td><td class="c">+35</td></tr>
+<tr><td>30 – 50</td><td class="c">−80</td><td class="c">−50</td><td class="c">−25</td><td class="c">−9</td><td class="c">0</td><td class="c">+2</td><td class="c">+9</td><td class="c">+17</td><td class="c">+26</td><td class="c">+34</td><td class="c">+43</td></tr>
+<tr><td>50 – 65 / 65 – 80</td><td class="c">−100</td><td class="c">−60</td><td class="c">−30</td><td class="c">−10</td><td class="c">0</td><td class="c">+2</td><td class="c">+11</td><td class="c">+20</td><td class="c">+32</td><td class="c">+41 / +43</td><td class="c">+53 / +59</td></tr>
+<tr><td>80 – 100 / 100 – 120</td><td class="c">−120</td><td class="c">−72</td><td class="c">−36</td><td class="c">−12</td><td class="c">0</td><td class="c">+3</td><td class="c">+13</td><td class="c">+23</td><td class="c">+37</td><td class="c">+51 / +54</td><td class="c">+71 / +79</td></tr>
+</table>
+<p class="small">* k gilt für IT4 bis IT7; bei gröberen Graden ist ei = 0. js: Abmaße ±IT/2.<br>
+<b>Zweites Abmaß berechnen:</b> Wellen a … h: ei = es − IT; Wellen k … zc: es = ei + IT. Beispiel Ø40 f7: es = −25 µm, IT7 = 25 µm → ei = −50 µm.<br>
+<b>Bohrungen:</b> Für A … H gilt EI = −es der gleichnamigen Welle (z. B. Ø40 F7: EI = +25, ES = +50). Für J … ZC gelten Sonderregeln (Δ-Wert) – hier die Tabelle der Norm bzw. das Tabellenbuch benutzen.</p>
+<h3>Abmaße häufiger Toleranzfelder in µm – Bohrungen (oben: oberes Abmaß, unten: unteres Abmaß)</h3>
+<table><tr><th>Feld</th><th class="c">– 3</th><th class="c">3 – 6</th><th class="c">6 – 10</th><th class="c">10 – 18</th><th class="c">18 – 30</th><th class="c">30 – 50</th><th class="c">50 – 80</th><th class="c">80 – 120</th></tr><tr><th>H7</th><td class="c">+10<br>0</td><td class="c">+12<br>0</td><td class="c">+15<br>0</td><td class="c">+18<br>0</td><td class="c">+21<br>0</td><td class="c">+25<br>0</td><td class="c">+30<br>0</td><td class="c">+35<br>0</td></tr><tr><th>H8</th><td class="c">+14<br>0</td><td class="c">+18<br>0</td><td class="c">+22<br>0</td><td class="c">+27<br>0</td><td class="c">+33<br>0</td><td class="c">+39<br>0</td><td class="c">+46<br>0</td><td class="c">+54<br>0</td></tr><tr><th>H11</th><td class="c">+60<br>0</td><td class="c">+75<br>0</td><td class="c">+90<br>0</td><td class="c">+110<br>0</td><td class="c">+130<br>0</td><td class="c">+160<br>0</td><td class="c">+190<br>0</td><td class="c">+220<br>0</td></tr><tr><th>F7</th><td class="c">+16<br>+6</td><td class="c">+22<br>+10</td><td class="c">+28<br>+13</td><td class="c">+34<br>+16</td><td class="c">+41<br>+20</td><td class="c">+50<br>+25</td><td class="c">+60<br>+30</td><td class="c">+71<br>+36</td></tr><tr><th>G7</th><td class="c">+12<br>+2</td><td class="c">+16<br>+4</td><td class="c">+20<br>+5</td><td class="c">+24<br>+6</td><td class="c">+28<br>+7</td><td class="c">+34<br>+9</td><td class="c">+40<br>+10</td><td class="c">+47<br>+12</td></tr><tr><th>K7</th><td class="c">0<br>−10</td><td class="c">+3<br>−9</td><td class="c">+5<br>−10</td><td class="c">+6<br>−12</td><td class="c">+6<br>−15</td><td class="c">+7<br>−18</td><td class="c">+9<br>−21</td><td class="c">+10<br>−25</td></tr><tr><th>M7</th><td class="c">−2<br>−12</td><td class="c">0<br>−12</td><td class="c">0<br>−15</td><td class="c">0<br>−18</td><td class="c">0<br>−21</td><td class="c">0<br>−25</td><td class="c">0<br>−30</td><td class="c">0<br>−35</td></tr><tr><th>N7</th><td class="c">−4<br>−14</td><td class="c">−4<br>−16</td><td class="c">−4<br>−19</td><td class="c">−5<br>−23</td><td class="c">−7<br>−28</td><td class="c">−8<br>−33</td><td class="c">−9<br>−39</td><td class="c">−10<br>−45</td></tr><tr><th>P7</th><td class="c">−6<br>−16</td><td class="c">−8<br>−20</td><td class="c">−9<br>−24</td><td class="c">−11<br>−29</td><td class="c">−14<br>−35</td><td class="c">−17<br>−42</td><td class="c">−21<br>−51</td><td class="c">−24<br>−59</td></tr></table>
+<h3>Abmaße häufiger Toleranzfelder in µm – Wellen</h3>
+<table><tr><th>Feld</th><th class="c">– 3</th><th class="c">3 – 6</th><th class="c">6 – 10</th><th class="c">10 – 18</th><th class="c">18 – 30</th><th class="c">30 – 50</th><th class="c">50 – 80</th><th class="c">80 – 120</th></tr><tr><th>f7</th><td class="c">−6<br>−16</td><td class="c">−10<br>−22</td><td class="c">−13<br>−28</td><td class="c">−16<br>−34</td><td class="c">−20<br>−41</td><td class="c">−25<br>−50</td><td class="c">−30<br>−60</td><td class="c">−36<br>−71</td></tr><tr><th>g6</th><td class="c">−2<br>−8</td><td class="c">−4<br>−12</td><td class="c">−5<br>−14</td><td class="c">−6<br>−17</td><td class="c">−7<br>−20</td><td class="c">−9<br>−25</td><td class="c">−10<br>−29</td><td class="c">−12<br>−34</td></tr><tr><th>h6</th><td class="c">0<br>−6</td><td class="c">0<br>−8</td><td class="c">0<br>−9</td><td class="c">0<br>−11</td><td class="c">0<br>−13</td><td class="c">0<br>−16</td><td class="c">0<br>−19</td><td class="c">0<br>−22</td></tr><tr><th>h9</th><td class="c">0<br>−25</td><td class="c">0<br>−30</td><td class="c">0<br>−36</td><td class="c">0<br>−43</td><td class="c">0<br>−52</td><td class="c">0<br>−62</td><td class="c">0<br>−74</td><td class="c">0<br>−87</td></tr><tr><th>h11</th><td class="c">0<br>−60</td><td class="c">0<br>−75</td><td class="c">0<br>−90</td><td class="c">0<br>−110</td><td class="c">0<br>−130</td><td class="c">0<br>−160</td><td class="c">0<br>−190</td><td class="c">0<br>−220</td></tr><tr><th>k6</th><td class="c">+6<br>0</td><td class="c">+9<br>+1</td><td class="c">+10<br>+1</td><td class="c">+12<br>+1</td><td class="c">+15<br>+2</td><td class="c">+18<br>+2</td><td class="c">+21<br>+2</td><td class="c">+25<br>+3</td></tr><tr><th>m6</th><td class="c">+8<br>+2</td><td class="c">+12<br>+4</td><td class="c">+15<br>+6</td><td class="c">+18<br>+7</td><td class="c">+21<br>+8</td><td class="c">+25<br>+9</td><td class="c">+30<br>+11</td><td class="c">+35<br>+13</td></tr><tr><th>n6</th><td class="c">+10<br>+4</td><td class="c">+16<br>+8</td><td class="c">+19<br>+10</td><td class="c">+23<br>+12</td><td class="c">+28<br>+15</td><td class="c">+33<br>+17</td><td class="c">+39<br>+20</td><td class="c">+45<br>+23</td></tr><tr><th>p6</th><td class="c">+12<br>+6</td><td class="c">+20<br>+12</td><td class="c">+24<br>+15</td><td class="c">+29<br>+18</td><td class="c">+35<br>+22</td><td class="c">+42<br>+26</td><td class="c">+51<br>+32</td><td class="c">+59<br>+37</td></tr><tr><th>r6</th><td class="c">+16<br>+10</td><td class="c">+23<br>+15</td><td class="c">+28<br>+19</td><td class="c">+34<br>+23</td><td class="c">+41<br>+28</td><td class="c">+50<br>+34</td><td class="c">+60/+62<br>+41/+43</td><td class="c">+73/+76<br>+51/+54</td></tr><tr><th>s6</th><td class="c">+20<br>+14</td><td class="c">+27<br>+19</td><td class="c">+32<br>+23</td><td class="c">+39<br>+28</td><td class="c">+48<br>+35</td><td class="c">+59<br>+43</td><td class="c">+72/+78<br>+53/+59</td><td class="c">+93/+101<br>+71/+79</td></tr></table>
+<p class="small">Bei r6 und s6 über 50 mm gelten zwei Werte: 50–65 / 65–80 bzw. 80–100 / 100–120 mm. Werte nach ISO 286-2; vor dem Einsatz mit der Norm oder dem Tabellenbuch abgleichen.</p>
+<h3>Empfohlene Passungen (Einheitsbohrung) und Anwendung</h3>
+<table>
+<tr><th>Passung</th><th>Art</th><th>Charakter</th><th>Anwendungsbeispiel</th></tr>
+<tr><td>H7/s6, H7/r6</td><td>Übermaß</td><td>Pressverband, nur mit Presse oder Erwärmung fügbar</td><td>Bronzebuchsen, Zahnkränze, Kupplungsnaben</td></tr>
+<tr><td>H7/p6</td><td>Übermaß (leicht)</td><td>leichter Presssitz</td><td>Lagerbuchsen, Zentrierringe</td></tr>
+<tr><td>H7/n6</td><td>Übergang</td><td>überwiegend Übermaß, mit Hammer fügbar</td><td>Zahnräder und Kupplungen auf Wellen</td></tr>
+<tr><td>H7/m6, H7/k6</td><td>Übergang</td><td>Festsitz, Haftsitz</td><td>Riemenscheiben, Wälzlagerinnenringe, Zylinderstifte</td></tr>
+<tr><td>H7/j6</td><td>Übergang</td><td>leicht montierbar, wenig Spiel</td><td>oft auszubauende Teile, Handräder</td></tr>
+<tr><td>H7/h6</td><td>Spiel (Mindestspiel 0)</td><td>Gleitsitz, von Hand verschiebbar</td><td>Zentrierungen, Wechselräder, Stellringe</td></tr>
+<tr><td>H7/g6</td><td>Spiel</td><td>enger Laufsitz</td><td>genaue Gleitlager, verschiebbare Räder</td></tr>
+<tr><td>H7/f7, H8/f7</td><td>Spiel</td><td>Laufsitz</td><td>Gleitlager, Kolben in Zylindern</td></tr>
+<tr><td>H8/e8, H8/d9</td><td>Spiel</td><td>weiter Laufsitz</td><td>mehrfach gelagerte Wellen, Hebellager</td></tr>
+<tr><td>H11/c11, H11/d11</td><td>Spiel</td><td>großes Spiel</td><td>Landmaschinen, grobe Gelenke, Scharniere</td></tr>
+</table>
+
+<!-- 7 -->
+<h2 class="pb">Toleranzangaben in Zeichnungen und Allgemeintoleranzen</h2>
+<h3>Arten der Toleranzangabe</h3>
+<table>
+<tr><th>Angabe in der Zeichnung</th><th>Bedeutung</th><th class="c">Höchstmaß</th><th class="c">Mindestmaß</th></tr>
+<tr><td>Ø 25 H7</td><td>ISO-Toleranzkurzzeichen (Bohrung)</td><td class="c">25,021</td><td class="c">25,000</td></tr>
+<tr><td>Ø 25 g6</td><td>ISO-Toleranzkurzzeichen (Welle)</td><td class="c">24,993</td><td class="c">24,980</td></tr>
+<tr><td>Ø 25 H7 <span class="stk"><span>(+0,021)</span><span>(0)</span></span></td><td>Kurzzeichen mit Abmaßen in Klammern zur Information</td><td class="c">25,021</td><td class="c">25,000</td></tr>
+<tr><td>40 ±0,1</td><td>gleich große Abmaße</td><td class="c">40,1</td><td class="c">39,9</td></tr>
+<tr><td>40 <span class="stk"><span>+0,2</span><span>−0,1</span></span></td><td>ungleiche Abmaße, oberes Abmaß oben</td><td class="c">40,2</td><td class="c">39,9</td></tr>
+<tr><td>40 <span class="stk"><span>+0,3</span><span>+0,1</span></span></td><td>beide Abmaße positiv</td><td class="c">40,3</td><td class="c">40,1</td></tr>
+<tr><td>40 <span class="stk"><span>0</span><span>−0,2</span></span></td><td>ein Abmaß null</td><td class="c">40,0</td><td class="c">39,8</td></tr>
+<tr><td><span class="stk" style="font-size:9pt"><span>40,2</span><span>39,9</span></span></td><td>Grenzmaße direkt angegeben</td><td class="c">40,2</td><td class="c">39,9</td></tr>
+<tr><td>R 5 max / 40 min</td><td>einseitig begrenzt</td><td colspan="2" class="c">nur eine Grenze festgelegt</td></tr>
+<tr><td>Ø 25 H7/g6</td><td>Passmaß im Zusammenbau: Bohrung zuerst bzw. oben</td><td colspan="2" class="c">siehe Einzeltoleranzen</td></tr>
+<tr><td>30° ±0°30′</td><td>tolerierter Winkel</td><td class="c">30°30′</td><td class="c">29°30′</td></tr>
+</table>
+<p class="small">Regeln: Beide Abmaße mit gleicher Anzahl Dezimalstellen (außer 0). Abmaß in gleicher Schrifthöhe wie die Maßzahl oder eine Stufe kleiner. Ohne Toleranzangabe gilt die Allgemeintoleranz aus dem Schriftfeld. Der Tolerierungsgrundsatz (z. B. ISO 8015) wird im oder am Schriftfeld angegeben.</p>
+<h3>Allgemeintoleranzen für Längenmaße (ISO 2768-1), Grenzabmaße in mm</h3>
+<table>
+<tr><th>Toleranzklasse</th><th class="c">0,5–3</th><th class="c">über 3–6</th><th class="c">über 6–30</th><th class="c">über 30–120</th><th class="c">über 120–400</th><th class="c">über 400–1000</th><th class="c">über 1000–2000</th></tr>
+<tr><td>f (fein)</td><td class="c">±0,05</td><td class="c">±0,05</td><td class="c">±0,1</td><td class="c">±0,15</td><td class="c">±0,2</td><td class="c">±0,3</td><td class="c">±0,5</td></tr>
+<tr><td>m (mittel)</td><td class="c">±0,1</td><td class="c">±0,1</td><td class="c">±0,2</td><td class="c">±0,3</td><td class="c">±0,5</td><td class="c">±0,8</td><td class="c">±1,2</td></tr>
+<tr><td>c (grob)</td><td class="c">±0,2</td><td class="c">±0,3</td><td class="c">±0,5</td><td class="c">±0,8</td><td class="c">±1,2</td><td class="c">±2</td><td class="c">±3</td></tr>
+<tr><td>v (sehr grob)</td><td class="c">–</td><td class="c">±0,5</td><td class="c">±1</td><td class="c">±1,5</td><td class="c">±2,5</td><td class="c">±4</td><td class="c">±6</td></tr>
+</table>
+<p class="small">Angabe im Schriftfeld z. B. „ISO 2768-mK“: m = Längen- und Winkelmaße mittel, K = Form- und Lagetoleranzklasse nach ISO 2768-2 (H, K, L). ISO 2768-2 gilt inzwischen als zurückgezogen, steht aber noch auf vielen Zeichnungen.</p>
+
+<div class="two">
+<table>
+<tr><th colspan="5">Winkelmaße ISO 2768-1 (Länge des kürzeren Schenkels in mm)</th></tr>
+<tr><th>Klasse</th><th class="c">bis 10</th><th class="c">10–50</th><th class="c">50–120</th><th class="c">120–400</th></tr>
+<tr><td>f, m</td><td class="c">±1°</td><td class="c">±0°30′</td><td class="c">±0°20′</td><td class="c">±0°10′</td></tr>
+<tr><td>c</td><td class="c">±1°30′</td><td class="c">±1°</td><td class="c">±0°30′</td><td class="c">±0°15′</td></tr>
+<tr><td>v</td><td class="c">±3°</td><td class="c">±2°</td><td class="c">±1°</td><td class="c">±0°30′</td></tr>
+<tr><td colspan="5" class="small">über 400 mm: f, m ±0°5′; c ±0°10′; v ±0°20′</td></tr>
+</table>
+<table>
+<tr><th colspan="4">Rundungshalbmesser und Fasenhöhen ISO 2768-1 (mm)</th></tr>
+<tr><th>Klasse</th><th class="c">0,5–3</th><th class="c">über 3–6</th><th class="c">über 6</th></tr>
+<tr><td>f, m</td><td class="c">±0,2</td><td class="c">±0,5</td><td class="c">±1</td></tr>
+<tr><td>c, v</td><td class="c">±0,4</td><td class="c">±1</td><td class="c">±2</td></tr>
+</table>
+</div>
+<h3>Allgemeintoleranzen für Form und Lage (ISO 2768-2), Werte in mm</h3>
+<table>
+<tr><th>Eigenschaft</th><th>Klasse</th><th class="c">bis 10</th><th class="c">10–30</th><th class="c">30–100</th><th class="c">100–300</th><th class="c">300–1000</th><th class="c">1000–3000</th></tr>
+<tr><td rowspan="3">Geradheit und Ebenheit</td><td>H</td><td class="c">0,02</td><td class="c">0,05</td><td class="c">0,1</td><td class="c">0,2</td><td class="c">0,3</td><td class="c">0,4</td></tr>
+<tr><td>K</td><td class="c">0,05</td><td class="c">0,1</td><td class="c">0,2</td><td class="c">0,4</td><td class="c">0,6</td><td class="c">0,8</td></tr>
+<tr><td>L</td><td class="c">0,1</td><td class="c">0,2</td><td class="c">0,4</td><td class="c">0,8</td><td class="c">1,2</td><td class="c">1,6</td></tr>
+</table>
+<table>
+<tr><th>Eigenschaft</th><th>Klasse</th><th class="c">bis 100</th><th class="c">100–300</th><th class="c">300–1000</th><th class="c">1000–3000</th></tr>
+<tr><td rowspan="3">Rechtwinkligkeit (kürzerer Schenkel)</td><td>H</td><td class="c">0,2</td><td class="c">0,3</td><td class="c">0,4</td><td class="c">0,5</td></tr>
+<tr><td>K</td><td class="c">0,4</td><td class="c">0,6</td><td class="c">0,8</td><td class="c">1</td></tr>
+<tr><td>L</td><td class="c">0,6</td><td class="c">1</td><td class="c">1,5</td><td class="c">2</td></tr>
+<tr><td rowspan="3">Symmetrie</td><td>H</td><td class="c" colspan="4">0,5</td></tr>
+<tr><td>K</td><td class="c">0,6</td><td class="c">0,6</td><td class="c">0,8</td><td class="c">1</td></tr>
+<tr><td>L</td><td class="c">0,6</td><td class="c">1</td><td class="c">1,5</td><td class="c">2</td></tr>
+<tr><td>Lauf (Rund- und Planlauf)</td><td colspan="5">H: 0,1 &nbsp;&nbsp; K: 0,2 &nbsp;&nbsp; L: 0,5</td></tr>
+</table>
+<p class="small">Rundheit: höchstens die Durchmessertoleranz, aber nicht größer als die Rundlauftoleranz. Parallelität: Maß- oder Geradheits-/Ebenheitstoleranz, der größere Wert. Nachfolger von ISO 2768-2 ist ISO 22081 (allgemeine geometrische Spezifikationen mit Profiltoleranz und Bezugssystem).</p>
+
+<!-- ISO GPS -->
+<h2 class="pb">ISO-GPS und Form- und Lagetolerierung</h2>
+<p><b>GPS</b> = Geometrische Produktspezifikation. Diese Normenreihe legt fest, wie Maß, Form, Lage und Oberfläche eindeutig angegeben und geprüft werden.</p>
+<h3>Grundsätze (ISO 8015) und Begriffe</h3>
+<table>
+<tr><th>Grundsatz / Begriff</th><th>Bedeutung</th></tr>
+<tr><td>Aufrufprinzip</td><td>Sobald eine ISO-GPS-Norm auf der Zeichnung verwendet wird (z. B. ein ISO-Toleranzkurzzeichen), gilt das gesamte GPS-System.</td></tr>
+<tr><td>Unabhängigkeitsprinzip</td><td>Standardfall: Jede Anforderung (Maß, Form, Lage) gilt für sich allein. Eine Maßtoleranz begrenzt <b>nicht</b> die Formabweichung.</td></tr>
+<tr><td>Hüllbedingung Ⓔ</td><td>Das Formelement darf die geometrisch ideale Hülle mit Maximum-Material-Maß nicht überschreiten; Formabweichungen liegen innerhalb der Maßtoleranz. Angabe am Maß: Ø25 h6 Ⓔ, oder allgemein am Schriftfeld (früher in Deutschland Standard nach DIN 7167).</td></tr>
+<tr><td>Maximum-Material-Bedingung Ⓜ</td><td>Die geometrische Toleranz darf um die Abweichung vom Maximum-Material-Maß vergrößert werden („Bonustoleranz“). Sichert die Paarung (Montierbarkeit), prüfbar mit Lehre.</td></tr>
+<tr><td>Minimum-Material-Bedingung Ⓛ</td><td>sichert z. B. eine Mindestwanddicke</td></tr>
+<tr><td>Reziprozitätsbedingung Ⓡ</td><td>Zusatz zu Ⓜ / Ⓛ: auch die Maßtoleranz darf um nicht genutzte geometrische Toleranz vergrößert werden</td></tr>
+<tr><td>Projizierte Toleranzzone Ⓟ</td><td>Toleranzzone außerhalb des Teils, z. B. für Gewindebohrungen (Lage der eingeschraubten Schraube)</td></tr>
+<tr><td>Freier Zustand Ⓕ</td><td>für nicht formstabile Teile (Gummi, dünne Bleche)</td></tr>
+<tr><td>CZ</td><td>gemeinsame Toleranzzone für mehrere Elemente</td></tr>
+<tr><td>Maximum-Material-Maß (MMS)</td><td>Welle: Höchstmaß; Bohrung: Mindestmaß (am meisten Material)</td></tr>
+<tr><td>Minimum-Material-Maß (LMS)</td><td>Welle: Mindestmaß; Bohrung: Höchstmaß</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Modifikatoren für Größenmaße (ISO 14405-1)</th></tr>
+<tr><td>LP</td><td>Zweipunktmaß (Standard, z. B. Messschraube)</td></tr>
+<tr><td>GG</td><td>Ausgleichselement nach kleinsten Quadraten (Gauß)</td></tr>
+<tr><td>GX</td><td>größtes einbeschriebenes Element (Bohrung: Lehrdorn)</td></tr>
+<tr><td>GN</td><td>kleinstes umschriebenes Element (Welle: Lehrring)</td></tr>
+<tr><td>CC</td><td>Umfangsdurchmesser (aus dem Umfang berechnet)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Bezüge</th></tr>
+<tr><td>Bezugsdreieck</td><td>ausgefüllt oder leer, mit Großbuchstabe im Rahmen</td></tr>
+<tr><td>Dreieck an Kontur / Maßhilfslinie (versetzt)</td><td>Bezug ist die Fläche</td></tr>
+<tr><td>Dreieck in Verlängerung der Maßlinie</td><td>Bezug ist Achse oder Mittelebene</td></tr>
+<tr><td>A | B | C</td><td>Bezugssystem: primär, sekundär, tertiär</td></tr>
+<tr><td>A-B</td><td>gemeinsamer Bezug (z. B. Achse zweier Lagersitze)</td></tr>
+<tr><td>A1, A2 …</td><td>Bezugsstellen (punkt-, linien- oder flächenförmig)</td></tr>
+</table>
+</div>
+<h3>Geometrische Eigenschaften und Symbole (ISO 1101)</h3>
+<table>
+<tr><th>Gruppe</th><th>Eigenschaft</th><th class="c">Symbol</th><th>Bezug nötig?</th></tr>
+<tr><td rowspan="4">Form</td><td>Geradheit</td><td class="c">⏤</td><td>nein</td></tr>
+<tr><td>Ebenheit</td><td class="c">⏥</td><td>nein</td></tr>
+<tr><td>Rundheit</td><td class="c">○</td><td>nein</td></tr>
+<tr><td>Zylinderform</td><td class="c">⌭</td><td>nein</td></tr>
+<tr><td rowspan="2">Profil</td><td>Linienform</td><td class="c">⌒</td><td>mit oder ohne</td></tr>
+<tr><td>Flächenform</td><td class="c">⌓</td><td>mit oder ohne</td></tr>
+<tr><td rowspan="3">Richtung</td><td>Parallelität</td><td class="c">∥</td><td>ja</td></tr>
+<tr><td>Rechtwinkligkeit</td><td class="c">⊥</td><td>ja</td></tr>
+<tr><td>Neigung</td><td class="c">∠</td><td>ja</td></tr>
+<tr><td rowspan="3">Ort</td><td>Position</td><td class="c">⌖</td><td>meist ja</td></tr>
+<tr><td>Koaxialität / Konzentrizität</td><td class="c">◎</td><td>ja</td></tr>
+<tr><td>Symmetrie</td><td class="c">⌯</td><td>ja</td></tr>
+<tr><td rowspan="2">Lauf</td><td>Rundlauf / Planlauf</td><td class="c">↗</td><td>ja</td></tr>
+<tr><td>Gesamtrundlauf / Gesamtplanlauf</td><td class="c">⌰</td><td>ja</td></tr>
+</table>
+<p>Toleranzrahmen von links nach rechts: <b>Symbol | Toleranzwert (mm, ggf. mit Ø) | Bezugsbuchstabe(n)</b>. Das Bezugselement wird mit einem Bezugsdreieck und Großbuchstaben (A, B, C …) gekennzeichnet.</p>
+<p>Beispiele:
+<table class="tf"><tr><td>⏥</td><td>0,05</td></tr></table> Ebenheit 0,05 mm (ohne Bezug) &nbsp;&nbsp;
+<table class="tf"><tr><td>⊥</td><td>0,1</td><td>A</td></tr></table> Rechtwinkligkeit 0,1 zu Bezug A &nbsp;&nbsp;
+<table class="tf"><tr><td>⌖</td><td>Ø0,1 Ⓜ</td><td>A</td><td>B</td><td>C</td></tr></table> Position, zylindrische Zone Ø0,1 mit Maximum-Material-Bedingung</p>
+<h3>Toleranzzonen</h3>
+<table>
+<tr><th>Eigenschaft</th><th>Toleranzzone (t = Toleranzwert)</th></tr>
+<tr><td>Geradheit</td><td>Achse: Zylinder Ø t (Ø vor dem Wert); Linie auf einer Fläche: zwei parallele Geraden im Abstand t</td></tr>
+<tr><td>Ebenheit</td><td>zwei parallele Ebenen im Abstand t</td></tr>
+<tr><td>Rundheit</td><td>in jedem Querschnitt zwei konzentrische Kreise mit Radiusdifferenz t</td></tr>
+<tr><td>Zylinderform</td><td>zwei koaxiale Zylinder mit Radiusdifferenz t</td></tr>
+<tr><td>Linien- / Flächenform</td><td>Band bzw. Schale der Breite t um das theoretisch genaue Profil</td></tr>
+<tr><td>Parallelität</td><td>zwei Ebenen parallel zum Bezug im Abstand t (Achse: Zylinder Ø t)</td></tr>
+<tr><td>Rechtwinkligkeit</td><td>zwei Ebenen senkrecht zum Bezug im Abstand t (Achse: Zylinder Ø t)</td></tr>
+<tr><td>Neigung</td><td>zwei Ebenen im theoretisch genauen Winkel zum Bezug, Abstand t</td></tr>
+<tr><td>Position</td><td>Zylinder Ø t (oder Ebenen) um den theoretisch genauen Ort; Lage über eingerahmte Maße</td></tr>
+<tr><td>Koaxialität</td><td>Zylinder Ø t koaxial zur Bezugsachse</td></tr>
+<tr><td>Symmetrie</td><td>zwei Ebenen im Abstand t, symmetrisch zur Bezugsmittelebene</td></tr>
+<tr><td>Rundlauf</td><td>in jeder Messebene zwei konzentrische Kreise im Abstand t bei Drehung um die Bezugsachse</td></tr>
+<tr><td>Planlauf</td><td>auf jedem Messzylinder zwei Kreise im axialen Abstand t</td></tr>
+<tr><td>Gesamtrund- / Gesamtplanlauf</td><td>zwei koaxiale Zylinder bzw. zwei Ebenen senkrecht zur Bezugsachse im Abstand t (ganze Fläche)</td></tr>
+</table>
+<p class="small">Regel: Formtoleranz ≤ Richtungstoleranz ≤ Ortstoleranz. Eine Positionstoleranz begrenzt also auch Richtung und Form des Elements.</p>
+
+<!-- Oberflaechen -->
+<h2 class="pb">Technische Oberflächen</h2>
+<h3>Rauheitswerte und Fertigungsverfahren</h3>
+<div class="two">
+<table>
+<tr><th>Rauheitsklasse (alt)</th><th class="c">Ra in µm</th><th>typisch erreichbar durch</th></tr>
+<tr><td>N12</td><td class="c">50</td><td rowspan="2">Brennschneiden, Sägen, Schmieden</td></tr>
+<tr><td>N11</td><td class="c">25</td></tr>
+<tr><td>N10</td><td class="c">12,5</td><td rowspan="2">Schruppen (Drehen, Fräsen)</td></tr>
+<tr><td>N9</td><td class="c">6,3</td></tr>
+<tr><td>N8</td><td class="c">3,2</td><td rowspan="2">Schlichten (Drehen, Fräsen), Reiben</td></tr>
+<tr><td>N7</td><td class="c">1,6</td></tr>
+<tr><td>N6</td><td class="c">0,8</td><td rowspan="2">Feindrehen, Schleifen</td></tr>
+<tr><td>N5</td><td class="c">0,4</td></tr>
+<tr><td>N4</td><td class="c">0,2</td><td rowspan="2">Feinschleifen, Honen, Läppen</td></tr>
+<tr><td>N3 … N1</td><td class="c">0,1 … 0,025</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Kenngrößen und Symbol</th></tr>
+<tr><td>Ra</td><td>arithmetischer Mittenrauwert</td></tr>
+<tr><td>Rz</td><td>gemittelte Rautiefe (Mittel aus 5 Einzelmessstrecken)</td></tr>
+<tr><td>Faustregel</td><td>Rz ≈ 4 … 7 · Ra (nur grobe Schätzung)</td></tr>
+<tr><td>√ (Grundsymbol)</td><td>Bearbeitungsverfahren beliebig</td></tr>
+<tr><td>√ mit Querstrich</td><td>materialabtrennende Bearbeitung gefordert</td></tr>
+<tr><td>√ mit Kreis</td><td>materialabtrennende Bearbeitung nicht zulässig</td></tr>
+</table>
+</div>
+
+<h3>Oberflächensymbole</h3>
+<div class="figs f4">
+<figure><svg viewBox="0 0 80 50"><g class="s"><polyline points="22,28 30,42 47,10"/></g></svg>Grundsymbol: Verfahren beliebig</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><polyline points="22,28 30,42 47,10"/><line x1="22" y1="28" x2="37.4" y2="28"/></g></svg>materialabtrennend</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><polyline points="22,28 30,42 47,10"/><circle cx="31.5" cy="31.5" r="4.2"/></g></svg>materialabtrennend nicht zulässig</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><polyline points="12,28 20,42 37,10"/><line x1="12" y1="28" x2="27.4" y2="28"/><line x1="37" y1="10" x2="76" y2="10"/><text x="40" y="8">geschliffen</text><text x="38" y="21">Ra 0,8</text><text x="38" y="30">Rz 4</text><text x="40" y="44">⊥</text><text x="2" y="38">0,2</text></g></svg>vollständig: Verfahren, Kenngrößen, Rillenrichtung, Zugabe</figure>
+</div>
+<h3>Vollständiges Oberflächensymbol</h3>
+<div class="two">
+<table>
+<tr><th>Position am Symbol</th><th>Angabe</th></tr>
+<tr><td>a (unter dem langen Schenkel)</td><td>Kenngröße mit Grenzwert, z. B. Ra 1,6 oder Rz 6,3</td></tr>
+<tr><td>b</td><td>zweite Anforderung</td></tr>
+<tr><td>c (über dem Querstrich)</td><td>Fertigungsverfahren, Behandlung, Beschichtung (z. B. „geschliffen“)</td></tr>
+<tr><td>d (rechts neben dem Haken)</td><td>Rillenrichtung</td></tr>
+<tr><td>e (links)</td><td>Bearbeitungszugabe in mm</td></tr>
+<tr><td>U / L vor der Kenngröße</td><td>oberer / unterer Grenzwert (ohne Angabe: oberer)</td></tr>
+<tr><td>„max“ nach der Kenngröße</td><td>Höchstwertregel: kein Messwert darf den Grenzwert überschreiten (sonst gilt die 16-%-Regel)</td></tr>
+</table>
+<table>
+<tr><th>Rillenrichtung</th><th>Bedeutung</th></tr>
+<tr><td>=</td><td>parallel zur Projektionsebene der Ansicht</td></tr>
+<tr><td>⊥</td><td>senkrecht zur Projektionsebene</td></tr>
+<tr><td>X</td><td>gekreuzt, schräg in zwei Richtungen</td></tr>
+<tr><td>M</td><td>viele Richtungen</td></tr>
+<tr><td>C</td><td>annähernd kreisförmig zur Mitte</td></tr>
+<tr><td>R</td><td>annähernd radial zur Mitte</td></tr>
+<tr><td>P</td><td>nicht rillig, punktartig (z. B. gestrahlt)</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th>Ra in µm</th><th class="c">Grenzwellenlänge λc mm</th><th class="c">Messstrecke ln mm</th></tr>
+<tr><td>über 0,006 bis 0,02</td><td class="c">0,08</td><td class="c">0,4</td></tr>
+<tr><td>über 0,02 bis 0,1</td><td class="c">0,25</td><td class="c">1,25</td></tr>
+<tr><td>über 0,1 bis 2</td><td class="c">0,8</td><td class="c">4</td></tr>
+<tr><td>über 2 bis 10</td><td class="c">2,5</td><td class="c">12,5</td></tr>
+<tr><td>über 10 bis 80</td><td class="c">8</td><td class="c">40</td></tr>
+<tr><td colspan="3" class="small">Messstrecke ln = 5 Einzelmessstrecken lr (lr = λc)</td></tr>
+</table>
+<table>
+<tr><th>Toleranzgrad</th><th>sinnvolle Rauheit (Richtwert)</th></tr>
+<tr><td>IT5 – IT6</td><td>Ra 0,2 – 0,8</td></tr>
+<tr><td>IT7</td><td>Ra 0,8 – 1,6</td></tr>
+<tr><td>IT8</td><td>Ra 1,6 – 3,2</td></tr>
+<tr><td>IT9 – IT11</td><td>Ra 3,2 – 6,3</td></tr>
+<tr><td>gröber</td><td>Ra 12,5 und mehr</td></tr>
+</table>
+</div>
+<p class="small">Weitere Kenngrößen: Rt = Gesamthöhe des Profils, Rp / Rv = Spitzenhöhe / Riefentiefe, Rmr = Materialanteil (wichtig für Gleitflächen). Allgemeine Oberflächenangabe neben dem Schriftfeld; Abweichungen in Klammern dahinter. Seit 2021 ersetzt ISO 21920 die Normen ISO 1302, 4287 und 4288; viele Zeichnungen verwenden noch die alten Angaben.</p>
+<table>
+<tr><th>Oberflächenbehandlung</th><th>Werkstoff</th><th>Zweck</th></tr>
+<tr><td>Verzinken (galvanisch / Feuerverzinken)</td><td>Stahl</td><td>Korrosionsschutz</td></tr>
+<tr><td>Brünieren</td><td>Stahl</td><td>leichter Korrosionsschutz, schwarze Oberfläche, keine Maßänderung</td></tr>
+<tr><td>Eloxieren (anodisieren)</td><td>Aluminium</td><td>harte Oxidschicht, Korrosionsschutz, färbbar</td></tr>
+<tr><td>Hartverchromen</td><td>Stahl</td><td>Verschleißschutz (Kolbenstangen)</td></tr>
+<tr><td>Chemisch Nickel</td><td>Stahl, Al</td><td>gleichmäßige Schichtdicke, Korrosions- und Verschleißschutz</td></tr>
+<tr><td>Pulverbeschichten / Lackieren</td><td>Stahl, Al</td><td>Korrosionsschutz, Optik</td></tr>
+</table>
+
+<!-- Messtechnik -->
+<h2 class="pb">Messtechnik und Qualitätssicherung</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Begriffe</th></tr>
+<tr><td>Prüfen</td><td>Oberbegriff: feststellen, ob ein Merkmal die Anforderung erfüllt (subjektiv oder objektiv)</td></tr>
+<tr><td>Messen</td><td>Vergleich mit einer Maßverkörperung → Messwert = Zahlenwert × Einheit</td></tr>
+<tr><td>Lehren</td><td>Vergleich mit einer Lehre → nur „gut“ oder „Ausschuss“, kein Zahlenwert</td></tr>
+<tr><td>Kalibrieren</td><td>Abweichung eines Messgeräts gegenüber einem Normal feststellen und dokumentieren</td></tr>
+<tr><td>Bezugstemperatur</td><td>20 °C (Messgerät und Werkstück gleich temperieren)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Messabweichungen</th></tr>
+<tr><td>Systematisch</td><td>gleiche Größe und Richtung, korrigierbar (Temperatur, falsche Nullstellung, abgenutzte Messflächen)</td></tr>
+<tr><td>Zufällig</td><td>schwanken unvorhersehbar, durch Mehrfachmessung und Mittelwert verringern</td></tr>
+<tr><td>Parallaxe</td><td>Ablesefehler durch schrägen Blick auf die Skala</td></tr>
+<tr><td>Abbe-Prinzip</td><td>Messstrecke soll in Verlängerung der Maßverkörperung liegen (Messschraube erfüllt es, Messschieber nicht)</td></tr>
+<tr><td>Goldene Regel</td><td>Messunsicherheit ≤ 1/10 (höchstens 1/5) der Toleranz</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Messgerät</th><th>Skalenteilungs- / Ziffernschrittwert</th><th>Hinweise</th></tr>
+<tr><td>Stahlmaßstab, Bandmaß</td><td>1 mm (0,5 mm)</td><td>grobe Längenmessung</td></tr>
+<tr><td>Messschieber</td><td>Nonius 0,1 / 0,05 / 0,02 mm; digital 0,01 mm</td><td>Außen-, Innen-, Tiefenmessung</td></tr>
+<tr><td>Bügelmessschraube</td><td>0,01 mm (mit Nonius 0,001 mm)</td><td>Spindelsteigung 0,5 mm, Trommel mit 50 Teilen; Ratsche für gleiche Messkraft</td></tr>
+<tr><td>Innenmessschraube, Dreipunkt-Innenmessgerät</td><td>0,01 / 0,005 mm</td><td>Bohrungen</td></tr>
+<tr><td>Messuhr / Feinzeiger</td><td>0,01 mm / 0,001 mm</td><td>Unterschiedsmessung, Rundlauf, Planlauf</td></tr>
+<tr><td>Fühlhebelmessgerät</td><td>0,01 / 0,002 mm</td><td>Ausrichten, Rundlauf an schwer zugänglichen Stellen</td></tr>
+<tr><td>Universalwinkelmesser</td><td>5′</td><td>mit Nonius</td></tr>
+<tr><td>Parallelendmaße</td><td>Toleranzklassen K, 0, 1, 2</td><td>K und 0 zum Kalibrieren, 1 und 2 für die Werkstatt; durch Ansprengen kombinierbar</td></tr>
+<tr><td>Koordinatenmessgerät (KMG)</td><td>≈ 0,001 mm</td><td>Form, Lage und Maß, rechnergestützte Auswertung</td></tr>
+<tr><td>Tastschnittgerät</td><td>µm-Bereich</td><td>Rauheitsmessung (Ra, Rz)</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Ablesen</th></tr>
+<tr><td>Nonius</td><td>Ganze mm links vom Nonius-Nullstrich ablesen, dann den Noniusstrich suchen, der sich mit einem Strich der Hauptskala deckt: Anzahl Striche × Noniuswert addieren</td></tr>
+<tr><td>Noniuswert</td><td>1 mm / Anzahl der Noniusteilungen (10 → 0,1; 20 → 0,05; 50 → 0,02)</td></tr>
+<tr><td>Messschraube</td><td>Hülsenskala (mm und 0,5 mm) + Trommelskala × 0,01 mm</td></tr>
+<tr><td>Sinuslineal</td><td class="f">h = L·sin α</td></tr>
+<tr><td>Temperaturfehler</td><td class="f">Δl = l·(α<sub>W</sub> − α<sub>M</sub>)·(ϑ − 20 °C)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Grenzlehren (Taylor-Grundsatz)</th></tr>
+<tr><td>Grenzlehrdorn (Bohrung)</td><td>Gutseite = Mindestmaß, muss hineingehen; Ausschussseite = Höchstmaß, darf nicht hineingehen (rot markiert, kürzer)</td></tr>
+<tr><td>Grenzrachenlehre (Welle)</td><td>Gutseite = Höchstmaß, muss darübergehen; Ausschussseite = Mindestmaß, darf nicht darübergehen</td></tr>
+<tr><td>Taylor-Grundsatz</td><td>Gutlehre prüft die Paarung über die ganze Länge (Form), Ausschusslehre prüft einzelne Maße punktförmig</td></tr>
+<tr><td>Gewindelehren</td><td>Gewindelehrdorn / Gewindelehrring mit Gut- und Ausschussseite; Gewindeschablone für die Steigung</td></tr>
+</table>
+</div>
+<h3>Statistische Prozesslenkung (SPC)</h3>
+<table>
+<tr><th>Kennwert</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Arithmetischer Mittelwert</td><td class="f">x̄ = (x₁ + x₂ + … + x<sub>n</sub>) / n</td><td></td></tr>
+<tr><td>Spannweite</td><td class="f">R = x<sub>max</sub> − x<sub>min</sub></td><td></td></tr>
+<tr><td>Standardabweichung</td><td class="f">s = √( Σ(x<sub>i</sub> − x̄)² / (n − 1) )</td><td>Maß für die Streuung</td></tr>
+<tr><td>Prozessfähigkeit</td><td class="f">C<sub>p</sub> = (OGW − UGW) / (6·s)</td><td>nur Streuung</td></tr>
+<tr><td>Prozessfähigkeitskennwert</td><td class="f">C<sub>pk</sub> = min(OGW − x̄ ; x̄ − UGW) / (3·s)</td><td>Streuung und Lage</td></tr>
+<tr><td>Anforderung (üblich)</td><td colspan="2">Prozess: C<sub>pk</sub> ≥ 1,33; Maschine: C<sub>m</sub>, C<sub>mk</sub> ≥ 1,67</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Normalverteilung</th></tr>
+<tr><td>x̄ ± 1·s</td><td>68,27 % aller Werte</td></tr>
+<tr><td>x̄ ± 2·s</td><td>95,45 %</td></tr>
+<tr><td>x̄ ± 3·s</td><td>99,73 %</td></tr>
+<tr><th colspan="2">Qualitätsregelkarte – Eingriff nötig bei</th></tr>
+<tr><td colspan="2">Punkt außerhalb der Eingriffsgrenzen; Run (7 Punkte hintereinander auf einer Seite der Mittellinie); Trend (7 Punkte steigend oder fallend); auffällige Häufung nahe den Grenzen (Middle Third verletzt)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Qualitätswerkzeuge</th></tr>
+<tr><td>Fehlersammelliste</td><td>Fehler nach Art zählen</td></tr>
+<tr><td>Histogramm</td><td>Häufigkeitsverteilung</td></tr>
+<tr><td>Pareto-Diagramm</td><td>wenige Ursachen machen die meisten Fehler aus (80/20)</td></tr>
+<tr><td>Ishikawa-Diagramm</td><td>Ursache-Wirkung; Hauptäste: Mensch, Maschine, Material, Methode, Mitwelt, Messung</td></tr>
+<tr><td>Korrelationsdiagramm</td><td>Zusammenhang zweier Merkmale</td></tr>
+<tr><td>PDCA-Zyklus</td><td>Plan – Do – Check – Act (kontinuierliche Verbesserung)</td></tr>
+<tr><td>ISO 9001</td><td>Norm für Qualitätsmanagementsysteme</td></tr>
+</table>
+</div>
+
+<!-- 8 -->
+
+<!-- 9 -->
+<h2 class="pb">Werkstoffe: Stahlbezeichnungen (EN 10027-1)</h2>
+<h3>Gruppe 1: Kurzname nach Verwendung und Eigenschaft</h3>
+<table>
+<tr><th>Kennbuchstabe</th><th>Bedeutung</th><th>Zahl danach</th><th>Beispiel</th></tr>
+<tr><td>S</td><td>Stahl für den Stahlbau</td><td>Mindeststreckgrenze R<sub>e</sub> in N/mm²</td><td>S235JR, S355J2</td></tr>
+<tr><td>E</td><td>Maschinenbaustahl</td><td>Mindeststreckgrenze</td><td>E295, E335</td></tr>
+<tr><td>P</td><td>Druckbehälterstahl</td><td>Mindeststreckgrenze</td><td>P265GH</td></tr>
+<tr><td>L</td><td>Leitungsrohrstahl</td><td>Mindeststreckgrenze</td><td>L360</td></tr>
+<tr><td>B</td><td>Betonstahl</td><td>charakteristische Streckgrenze</td><td>B500B</td></tr>
+<tr><td>D</td><td>Flacherzeugnis zum Kaltumformen</td><td>C = kaltgewalzt, D = warmgewalzt</td><td>DC01, DD11</td></tr>
+<tr><td>G (vorangestellt)</td><td>Stahlguss</td><td></td><td>GE240</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Kerbschlagarbeit (Zusatzsymbol)</th></tr>
+<tr><td>JR</td><td>27 J bei +20 °C</td></tr>
+<tr><td>J0</td><td>27 J bei 0 °C</td></tr>
+<tr><td>J2</td><td>27 J bei −20 °C</td></tr>
+<tr><td>K2</td><td>40 J bei −20 °C</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Häufige weitere Zusatzsymbole</th></tr>
+<tr><td>+N</td><td>normalgeglüht</td></tr>
+<tr><td>+QT</td><td>vergütet</td></tr>
+<tr><td>+C</td><td>kaltverfestigt (gezogen)</td></tr>
+<tr><td>+A</td><td>weichgeglüht</td></tr>
+<tr><td>G, C, W</td><td>z. B. GH = Hochtemperatur, C = Kaltumformung, W = wetterfest</td></tr>
+</table>
+</div>
+<p><b>Beispiel S235JR:</b> Baustahl, Mindeststreckgrenze 235 N/mm², Kerbschlagarbeit 27 J bei +20 °C.</p>
+
+<h3>Gruppe 2: Kurzname nach chemischer Zusammensetzung</h3>
+<table>
+<tr><th>Art</th><th>Aufbau</th><th>Beispiel und Bedeutung</th></tr>
+<tr><td>Unlegierte Stähle (Mn &lt; 1 %)</td><td>C + Kohlenstoffkennzahl (C-Gehalt · 100)</td><td><b>C45</b> = 0,45 % C; C45E: E = vorgeschriebener max. S-Gehalt</td></tr>
+<tr><td>Niedriglegierte Stähle (jedes Element &lt; 5 %)</td><td>Kennzahl C · 100, Legierungselemente nach fallendem Gehalt, Gehalte mit Faktor multipliziert</td><td><b>42CrMo4</b> = 0,42 % C, 4/4 = 1 % Cr, wenig Mo<br><b>16MnCr5</b> = 0,16 % C, 5/4 = 1,25 % Mn, wenig Cr</td></tr>
+<tr><td>Hochlegierte Stähle (mind. ein Element ≥ 5 %)</td><td>X + C · 100, Elemente, Gehalte in % direkt (ohne Faktor)</td><td><b>X5CrNi18-10</b> = 0,05 % C, 18 % Cr, 10 % Ni</td></tr>
+<tr><td>Schnellarbeitsstähle</td><td>HS + Gehalte in % in der Reihenfolge W-Mo-V-Co</td><td><b>HS6-5-2-5</b> = 6 % W, 5 % Mo, 2 % V, 5 % Co</td></tr>
+</table>
+<table>
+<tr><th>Multiplikationsfaktor (nur niedriglegiert)</th><th>Elemente</th></tr>
+<tr><td class="c"><b>4</b></td><td>Cr, Co, Mn, Ni, Si, W</td></tr>
+<tr><td class="c"><b>10</b></td><td>Al, Be, Cu, Mo, Nb, Pb, Ta, Ti, V, Zr</td></tr>
+<tr><td class="c"><b>100</b></td><td>Ce, N, P, S, C</td></tr>
+<tr><td class="c"><b>1000</b></td><td>B</td></tr>
+</table>
+<p class="small">Merksatz für Faktor 4: „Chrom, Cobalt, Mangan, Nickel, Silizium, Wolfram“.</p>
+
+<h3>Gusseisen (EN 1560)</h3>
+<table>
+<tr><th>Kurzzeichen</th><th>Bedeutung</th><th>Beispiel</th></tr>
+<tr><td>EN-GJL</td><td>Gusseisen mit Lamellengraphit (Grauguss)</td><td>EN-GJL-250: Zugfestigkeit 250 N/mm²</td></tr>
+<tr><td>EN-GJS</td><td>Gusseisen mit Kugelgraphit (Sphäroguss)</td><td>EN-GJS-400-15: 400 N/mm², 15 % Bruchdehnung</td></tr>
+<tr><td>EN-GJM</td><td>Temperguss (W = weiß, B = schwarz)</td><td>EN-GJMW-400-5</td></tr>
+<tr><td>EN-GJV</td><td>Gusseisen mit Vermiculargraphit</td><td>EN-GJV-400</td></tr>
+</table>
+<p class="small">Buchstaben: GJ = Gusseisen, L = lamellar, S = sphärisch, M = Temperkohle, V = vermicular.</p>
+
+<!-- 10 -->
+<h2 class="pb">Werkstoffnummern (EN 10027-2) und Kennwerte</h2>
+<p>Aufbau: <b>1 . XX YY</b> → 1 = Werkstoffhauptgruppe, XX = Stahlgruppennummer, YY = Zählnummer.</p>
+<div class="two">
+<table>
+<tr><th>Hauptgruppe</th><th>Werkstoff</th></tr>
+<tr><td>0</td><td>Roheisen, Gusseisen</td></tr>
+<tr><td>1</td><td>Stahl, Stahlguss</td></tr>
+<tr><td>2</td><td>Schwermetalle außer Eisen (z. B. Cu)</td></tr>
+<tr><td>3</td><td>Leichtmetalle (z. B. Al, Ti)</td></tr>
+<tr><td>4 – 8</td><td>Nichtmetallische Werkstoffe</td></tr>
+</table>
+<table>
+<tr><th>Stahlgruppe XX</th><th>Bedeutung</th></tr>
+<tr><td>00, 90</td><td>Grundstähle</td></tr>
+<tr><td>01 – 07, 91 – 97</td><td>unlegierte Qualitätsstähle</td></tr>
+<tr><td>10 – 19</td><td>unlegierte Edelstähle</td></tr>
+<tr><td>20 – 29</td><td>legierte Werkzeugstähle</td></tr>
+<tr><td>30 – 39</td><td>verschiedene legierte Stähle (z. B. Wälzlager- und Schnellarbeitsstähle)</td></tr>
+<tr><td>40 – 49</td><td>nichtrostende und hitzebeständige Stähle</td></tr>
+<tr><td>50 – 89</td><td>legierte Bau-, Maschinenbau- und Behälterstähle</td></tr>
+</table>
+</div>
+<h3>Häufige Werkstoffe</h3>
+<table>
+<tr><th>Kurzname</th><th>Werkstoffnr.</th><th>Art</th><th>typische Verwendung</th></tr>
+<tr><td>S235JR</td><td>1.0038</td><td>Baustahl</td><td>Stahlbau, einfache Konstruktionsteile, schweißbar</td></tr>
+<tr><td>S355J2</td><td>1.0577</td><td>Baustahl, höherfest</td><td>Tragwerke, Maschinengestelle</td></tr>
+<tr><td>E295</td><td>1.0050</td><td>Maschinenbaustahl</td><td>Wellen, Achsen, Bolzen</td></tr>
+<tr><td>11SMnPb30</td><td>1.0718</td><td>Automatenstahl</td><td>Drehteile in großen Stückzahlen</td></tr>
+<tr><td>C45</td><td>1.0503</td><td>Vergütungsstahl unlegiert</td><td>Wellen, Zahnräder, Bolzen</td></tr>
+<tr><td>C45E</td><td>1.1191</td><td>Vergütungsstahl (Edelstahl)</td><td>wie C45, engere Analyse</td></tr>
+<tr><td>C60</td><td>1.0601</td><td>Vergütungsstahl</td><td>Federn, verschleißfeste Teile</td></tr>
+<tr><td>42CrMo4</td><td>1.7225</td><td>Vergütungsstahl legiert</td><td>hochbelastete Wellen, Schrauben, Zahnräder</td></tr>
+<tr><td>34CrNiMo6</td><td>1.6582</td><td>Vergütungsstahl legiert</td><td>schwere Wellen, große Querschnitte</td></tr>
+<tr><td>16MnCr5</td><td>1.7131</td><td>Einsatzstahl</td><td>Zahnräder, Nockenwellen (einsatzgehärtet)</td></tr>
+<tr><td>51CrV4</td><td>1.8159</td><td>Federstahl</td><td>Federn, Tellerfedern</td></tr>
+<tr><td>100Cr6</td><td>1.3505</td><td>Wälzlagerstahl</td><td>Lagerringe, Kugeln, Messzeug</td></tr>
+<tr><td>90MnCrV8</td><td>1.2842</td><td>Kaltarbeitsstahl</td><td>Schneidwerkzeuge, Lehren</td></tr>
+<tr><td>X153CrMoV12</td><td>1.2379</td><td>Kaltarbeitsstahl</td><td>Stanz- und Schneidwerkzeuge</td></tr>
+<tr><td>X210Cr12</td><td>1.2080</td><td>Kaltarbeitsstahl</td><td>Schneidstempel, Ziehwerkzeuge</td></tr>
+<tr><td>HS6-5-2</td><td>1.3343</td><td>Schnellarbeitsstahl</td><td>Bohrer, Fräser, Gewindebohrer</td></tr>
+<tr><td>X5CrNi18-10</td><td>1.4301</td><td>nichtrostend (V2A)</td><td>Lebensmittel, Haushalt, Apparatebau</td></tr>
+<tr><td>X2CrNiMo17-12-2</td><td>1.4404</td><td>nichtrostend (V4A)</td><td>chemische Industrie, chloridhaltige Medien (für Meerwasser Duplex-Stahl wählen)</td></tr>
+<tr><td>X6CrNiMoTi17-12-2</td><td>1.4571</td><td>nichtrostend (V4A, Ti-stabilisiert)</td><td>geschweißte Bauteile, Chemie</td></tr>
+<tr><td>EN AW-AlMg3</td><td>3.3535</td><td>Aluminiumlegierung</td><td>Blechteile, Schiffbau</td></tr>
+<tr><td>EN AW-AlCuMg1</td><td>3.1325</td><td>Aluminiumlegierung (aushärtbar)</td><td>Flugzeugbau, hochfeste Teile</td></tr>
+<tr><td>CuZn39Pb3</td><td>2.0401</td><td>Messing (Automatenmessing)</td><td>Drehteile, Armaturen</td></tr>
+</table>
+<h3>Festigkeitswerte (Richtwerte, kleine Abmessungen)</h3>
+<table>
+<tr><th>Werkstoff</th><th>Zustand</th><th class="c">R<sub>m</sub> N/mm²</th><th class="c">R<sub>e</sub> / R<sub>p0,2</sub> N/mm² (min.)</th><th class="c">A % (min.)</th></tr>
+<tr><td>S235JR</td><td>warmgewalzt</td><td class="c">360 – 510</td><td class="c">235</td><td class="c">26</td></tr>
+<tr><td>S275JR</td><td>warmgewalzt</td><td class="c">410 – 560</td><td class="c">275</td><td class="c">23</td></tr>
+<tr><td>S355J2</td><td>warmgewalzt</td><td class="c">470 – 630</td><td class="c">355</td><td class="c">22</td></tr>
+<tr><td>E295</td><td>warmgewalzt</td><td class="c">470 – 610</td><td class="c">295</td><td class="c">20</td></tr>
+<tr><td>E335</td><td>warmgewalzt</td><td class="c">570 – 710</td><td class="c">335</td><td class="c">16</td></tr>
+<tr><td>C45</td><td>normalgeglüht (+N)</td><td class="c">≥ 620</td><td class="c">340</td><td class="c">14</td></tr>
+<tr><td>C45</td><td>vergütet (+QT), ≤ 16 mm</td><td class="c">700 – 850</td><td class="c">490</td><td class="c">14</td></tr>
+<tr><td>42CrMo4</td><td>vergütet (+QT), ≤ 16 mm</td><td class="c">1100 – 1300</td><td class="c">900</td><td class="c">10</td></tr>
+<tr><td>34CrNiMo6</td><td>vergütet (+QT), ≤ 16 mm</td><td class="c">1200 – 1400</td><td class="c">1000</td><td class="c">9</td></tr>
+<tr><td>X5CrNi18-10 (1.4301)</td><td>lösungsgeglüht</td><td class="c">500 – 700</td><td class="c">190</td><td class="c">45</td></tr>
+<tr><td>X2CrNiMo17-12-2 (1.4404)</td><td>lösungsgeglüht</td><td class="c">500 – 700</td><td class="c">200</td><td class="c">40</td></tr>
+<tr><td>EN-GJL-250</td><td>Guss</td><td class="c">250 – 350</td><td class="c">–</td><td class="c">≈ 0,5</td></tr>
+<tr><td>EN-GJS-400-15</td><td>Guss</td><td class="c">≥ 400</td><td class="c">250</td><td class="c">15</td></tr>
+<tr><td>EN-GJS-600-3</td><td>Guss</td><td class="c">≥ 600</td><td class="c">370</td><td class="c">3</td></tr>
+<tr><td>EN AW-5754 (AlMg3)</td><td>H111 (weich)</td><td class="c">190 – 240</td><td class="c">80</td><td class="c">17</td></tr>
+<tr><td>EN AW-6082 (AlSi1MgMn)</td><td>T6 (warmausgehärtet)</td><td class="c">≥ 310</td><td class="c">260</td><td class="c">6 – 10</td></tr>
+<tr><td>EN AW-2017A (AlCuMg1)</td><td>T4 (kaltausgehärtet)</td><td class="c">≥ 390</td><td class="c">250</td><td class="c">12</td></tr>
+<tr><td>EN AW-7075 (AlZn5,5MgCu)</td><td>T6</td><td class="c">≥ 540</td><td class="c">470</td><td class="c">7</td></tr>
+<tr><td>CuZn39Pb3</td><td>gezogen</td><td class="c">≈ 360 – 500</td><td class="c">≈ 250</td><td class="c">≈ 10</td></tr>
+</table>
+<p class="small">Die Werte hängen von Erzeugnisform, Abmessung und Wärmebehandlungszustand ab. Verbindliche Werte stehen in den Werkstoffnormen (z. B. EN 10025, EN 10083, EN 10088, EN 485, EN 755) und im Abnahmeprüfzeugnis.</p>
+
+<h3>Physikalische Kennwerte (Richtwerte)</h3>
+<table>
+<tr><th>Werkstoff</th><th class="c">Dichte kg/dm³</th><th class="c">E-Modul N/mm²</th><th class="c">Schmelztemperatur °C</th><th class="c">Längenausdehnung α in 10<sup>−6</sup>/K</th></tr>
+<tr><td>Stahl</td><td class="c">7,85</td><td class="c">210 000</td><td class="c">≈ 1500</td><td class="c">12</td></tr>
+<tr><td>Nichtrostender Stahl (1.4301)</td><td class="c">7,9</td><td class="c">200 000</td><td class="c">≈ 1450</td><td class="c">16</td></tr>
+<tr><td>Gusseisen (GJL)</td><td class="c">7,25</td><td class="c">≈ 80 000 – 140 000</td><td class="c">≈ 1200</td><td class="c">10</td></tr>
+<tr><td>Aluminium</td><td class="c">2,7</td><td class="c">70 000</td><td class="c">660</td><td class="c">23</td></tr>
+<tr><td>Kupfer</td><td class="c">8,9</td><td class="c">≈ 120 000</td><td class="c">1083</td><td class="c">17</td></tr>
+<tr><td>Messing</td><td class="c">≈ 8,5</td><td class="c">≈ 100 000</td><td class="c">≈ 900</td><td class="c">18</td></tr>
+<tr><td>Titan</td><td class="c">4,5</td><td class="c">≈ 110 000</td><td class="c">1668</td><td class="c">9</td></tr>
+<tr><td>Blei</td><td class="c">11,3</td><td class="c">≈ 16 000</td><td class="c">327</td><td class="c">29</td></tr>
+</table>
+
+<!-- 11 -->
+<h2>Wärmebehandlung</h2>
+<table>
+<tr><th>Verfahren</th><th>Ablauf</th><th>Ziel</th></tr>
+<tr><td>Normalglühen</td><td>Erwärmen knapp über die Umwandlungstemperatur (bei C45 ca. 840–880 °C), Abkühlen an ruhender Luft</td><td>feines, gleichmäßiges Gefüge</td></tr>
+<tr><td>Weichglühen</td><td>längeres Halten um ca. 680–720 °C, langsam abkühlen</td><td>gute Zerspan- und Umformbarkeit</td></tr>
+<tr><td>Spannungsarmglühen</td><td>ca. 550–650 °C, langsam abkühlen</td><td>Eigenspannungen abbauen (z. B. nach Schweißen)</td></tr>
+<tr><td>Rekristallisationsglühen</td><td>ca. 550–700 °C</td><td>Kaltverfestigung aufheben</td></tr>
+<tr><td>Härten</td><td>Erwärmen auf Härtetemperatur, schnelles Abschrecken (Wasser, Öl, Luft je nach Stahl)</td><td>Martensit → hohe Härte</td></tr>
+<tr><td>Anlassen</td><td>nach dem Härten Erwärmen auf ca. 150–650 °C</td><td>Sprödigkeit verringern, Zähigkeit erhöhen</td></tr>
+<tr><td>Vergüten</td><td>Härten + Anlassen bei hoher Temperatur (ca. 500–650 °C)</td><td>hohe Festigkeit bei guter Zähigkeit</td></tr>
+<tr><td>Einsatzhärten</td><td>Aufkohlen der Randschicht, dann Härten und Anlassen</td><td>harter Rand, zäher Kern (Stähle mit wenig C, z. B. 16MnCr5)</td></tr>
+<tr><td>Nitrieren</td><td>Stickstoff in die Randschicht bei ca. 500–580 °C</td><td>harte, verschleißfeste Oberfläche, kaum Verzug</td></tr>
+<tr><td>Flamm- / Induktionshärten</td><td>nur die Randschicht schnell erwärmen und abschrecken</td><td>örtliche Randhärtung</td></tr>
+</table>
+<p class="small">Härtbar ohne Aufkohlen sind Stähle ab ca. 0,2–0,3 % C. Anlassfarben (blankes Werkzeug, grob): Hellgelb ≈ 220 °C, Braun ≈ 260 °C, Purpur ≈ 280 °C, Blau ≈ 300 °C.</p>
+<table>
+<tr><th>Härteprüfung</th><th>Prüfkörper</th><th>Angabe</th></tr>
+<tr><td>Brinell (HBW)</td><td>Hartmetallkugel</td><td>z. B. 180 HBW 10/3000</td></tr>
+<tr><td>Vickers (HV)</td><td>Diamantpyramide 136°</td><td>z. B. 640 HV 10</td></tr>
+<tr><td>Rockwell (HRC)</td><td>Diamantkegel 120°</td><td>z. B. 60 HRC (gehärteter Stahl)</td></tr>
+</table>
+
+<!-- Kunststoffe -->
+<h2 class="pb">Kunststoffe</h2>
+<table>
+<tr><th>Gruppe</th><th>Aufbau</th><th>Eigenschaften</th><th>Verarbeitung</th></tr>
+<tr><td>Thermoplaste</td><td>lange, unvernetzte Fadenmoleküle (amorph oder teilkristallin)</td><td>bei Wärme weich und schmelzbar, wieder formbar, schweißbar, recycelbar</td><td>Spritzgießen, Extrudieren, Blasformen, Thermoformen</td></tr>
+<tr><td>Duroplaste</td><td>engmaschig räumlich vernetzt</td><td>hart, temperaturfest, nicht schmelzbar, nicht schweißbar</td><td>Pressen, Gießen, Laminieren</td></tr>
+<tr><td>Elastomere</td><td>weitmaschig vernetzt</td><td>gummielastisch, nicht schmelzbar</td><td>Vulkanisieren, Spritzgießen</td></tr>
+</table>
+<table>
+<tr><th>Kurzzeichen</th><th>Name</th><th>Gruppe</th><th class="c">Dichte g/cm³</th><th class="c">Gebrauchstemp. °C (ca.)</th><th>Typische Anwendung</th></tr>
+<tr><td>PE-LD / PE-HD</td><td>Polyethylen</td><td>Thermoplast</td><td class="c">0,92 / 0,95</td><td class="c">−50 … +80</td><td>Folien, Behälter, Rohre</td></tr>
+<tr><td>PP</td><td>Polypropylen</td><td>Thermoplast</td><td class="c">0,91</td><td class="c">0 … +100</td><td>Gehäuse, Scharniere, Rohre</td></tr>
+<tr><td>PVC-U / PVC-P</td><td>Polyvinylchlorid hart / weich</td><td>Thermoplast</td><td class="c">1,38 / 1,25</td><td class="c">−10 … +60</td><td>Rohre, Profile / Kabelisolierung, Schläuche</td></tr>
+<tr><td>ABS</td><td>Acrylnitril-Butadien-Styrol</td><td>Thermoplast</td><td class="c">1,05</td><td class="c">−40 … +85</td><td>Gehäuse, Abdeckungen, 3D-Druck</td></tr>
+<tr><td>PA 6 / PA 66</td><td>Polyamid</td><td>Thermoplast</td><td class="c">1,14</td><td class="c">−40 … +100</td><td>Zahnräder, Gleitlager, Dübel (nimmt Wasser auf, quillt)</td></tr>
+<tr><td>POM</td><td>Polyoxymethylen</td><td>Thermoplast</td><td class="c">1,41</td><td class="c">−40 … +100</td><td>Präzisionsteile, Zahnräder, Gleitelemente (maßhaltig)</td></tr>
+<tr><td>PC</td><td>Polycarbonat</td><td>Thermoplast</td><td class="c">1,20</td><td class="c">−40 … +120</td><td>Schutzscheiben, Helme, Leuchtenabdeckungen</td></tr>
+<tr><td>PMMA</td><td>Polymethylmethacrylat (Acrylglas)</td><td>Thermoplast</td><td class="c">1,18</td><td class="c">−40 … +80</td><td>Scheiben, Lichtleiter, Schaugläser</td></tr>
+<tr><td>PET</td><td>Polyethylenterephthalat</td><td>Thermoplast</td><td class="c">1,38</td><td class="c">−20 … +100</td><td>Flaschen, Fasern, Gleitteile</td></tr>
+<tr><td>PTFE</td><td>Polytetrafluorethylen</td><td>Thermoplast</td><td class="c">2,2</td><td class="c">−200 … +260</td><td>Dichtungen, Gleitlager, chemisch beständig</td></tr>
+<tr><td>PEEK</td><td>Polyetheretherketon</td><td>Thermoplast</td><td class="c">1,32</td><td class="c">bis +250</td><td>Hochleistungsteile, Medizintechnik</td></tr>
+<tr><td>EP</td><td>Epoxidharz</td><td>Duroplast</td><td class="c">1,2</td><td class="c">bis ≈ +130</td><td>Klebstoffe, Gießharz, Matrix für GFK / CFK</td></tr>
+<tr><td>UP</td><td>ungesättigtes Polyesterharz</td><td>Duroplast</td><td class="c">1,2</td><td class="c">bis ≈ +120</td><td>GFK-Bootsbau, Behälter</td></tr>
+<tr><td>PF</td><td>Phenolharz</td><td>Duroplast</td><td class="c">1,3–1,4</td><td class="c">bis ≈ +150</td><td>Griffe, Isolierteile, Hartgewebe</td></tr>
+<tr><td>PUR</td><td>Polyurethan</td><td>Duroplast / Elastomer</td><td class="c">1,1–1,25</td><td class="c">−40 … +80</td><td>Schaumstoffe, Rollen, Dichtungen</td></tr>
+<tr><td>NBR</td><td>Nitrilkautschuk</td><td>Elastomer</td><td class="c">≈ 1,3</td><td class="c">−30 … +100</td><td>O-Ringe, ölbeständige Dichtungen</td></tr>
+<tr><td>EPDM</td><td>Ethylen-Propylen-Dien-Kautschuk</td><td>Elastomer</td><td class="c">≈ 1,2</td><td class="c">−40 … +130</td><td>Wasser, Dampf, Witterung (nicht ölbeständig)</td></tr>
+<tr><td>FKM</td><td>Fluorkautschuk</td><td>Elastomer</td><td class="c">≈ 1,9</td><td class="c">−20 … +200</td><td>Dichtungen für hohe Temperatur und Chemikalien</td></tr>
+<tr><td>VMQ</td><td>Silikonkautschuk</td><td>Elastomer</td><td class="c">≈ 1,2</td><td class="c">−60 … +200</td><td>Lebensmittel, Medizin, Hitze</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Spanen von Kunststoffen</th></tr>
+<tr><td>Werkzeuge</td><td>sehr scharf, große Frei- und Spanwinkel, polierte Spanflächen</td></tr>
+<tr><td>Schnittgeschwindigkeit</td><td>hoch, Vorschub mäßig; Wärmestau vermeiden</td></tr>
+<tr><td>Kühlung</td><td>Druckluft oder Wasser; kein Öl bei spannungsrissempfindlichen Kunststoffen (PC, PMMA)</td></tr>
+<tr><td>Spannen</td><td>geringe Spannkräfte (Verformung), Wärmeausdehnung beachten (α ≈ 10× Stahl)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Fügen und Verbundwerkstoffe</th></tr>
+<tr><td>Schweißen (nur Thermoplaste)</td><td>Heizelement-, Warmgas-, Ultraschall-, Reib-, Laserschweißen</td></tr>
+<tr><td>GFK / CFK</td><td>glas- bzw. kohlenstofffaserverstärkter Kunststoff: Fasern tragen die Last, Matrix (z. B. EP) verbindet</td></tr>
+<tr><td>Recycling-Code</td><td>1 PET, 2 PE-HD, 3 PVC, 4 PE-LD, 5 PP, 6 PS, 7 Sonstige</td></tr>
+</table>
+</div>
+
+<!-- 12 -->
+<h2 class="pb">Maschinenelemente: Gewinde und Schrauben</h2>
+<h3>Metrisches ISO-Regelgewinde (Auswahl)</h3>
+<table>
+<tr><th>Gewinde</th><th class="c">Steigung P mm</th><th class="c">Kernlochbohrer mm</th><th class="c">Spannungsquerschnitt A<sub>s</sub> mm²</th><th class="c">Schlüsselweite SW mm (ISO)</th><th class="c">Durchgangsloch fein / mittel / grob mm</th></tr>
+<tr><td>M3</td><td class="c">0,5</td><td class="c">2,5</td><td class="c">5,03</td><td class="c">5,5</td><td class="c">3,2 / 3,4 / 3,6</td></tr>
+<tr><td>M4</td><td class="c">0,7</td><td class="c">3,3</td><td class="c">8,78</td><td class="c">7</td><td class="c">4,3 / 4,5 / 4,8</td></tr>
+<tr><td>M5</td><td class="c">0,8</td><td class="c">4,2</td><td class="c">14,2</td><td class="c">8</td><td class="c">5,3 / 5,5 / 5,8</td></tr>
+<tr><td>M6</td><td class="c">1</td><td class="c">5</td><td class="c">20,1</td><td class="c">10</td><td class="c">6,4 / 6,6 / 7</td></tr>
+<tr><td>M8</td><td class="c">1,25</td><td class="c">6,8</td><td class="c">36,6</td><td class="c">13</td><td class="c">8,4 / 9 / 10</td></tr>
+<tr><td>M10</td><td class="c">1,5</td><td class="c">8,5</td><td class="c">58,0</td><td class="c">16</td><td class="c">10,5 / 11 / 12</td></tr>
+<tr><td>M12</td><td class="c">1,75</td><td class="c">10,2</td><td class="c">84,3</td><td class="c">18</td><td class="c">13 / 13,5 / 14,5</td></tr>
+<tr><td>M16</td><td class="c">2</td><td class="c">14</td><td class="c">157</td><td class="c">24</td><td class="c">17 / 17,5 / 18,5</td></tr>
+<tr><td>M20</td><td class="c">2,5</td><td class="c">17,5</td><td class="c">245</td><td class="c">30</td><td class="c">21 / 22 / 24</td></tr>
+<tr><td>M24</td><td class="c">3</td><td class="c">21</td><td class="c">353</td><td class="c">36</td><td class="c">25 / 26 / 28</td></tr>
+<tr><td>M30</td><td class="c">3,5</td><td class="c">26,5</td><td class="c">561</td><td class="c">46</td><td class="c">31 / 33 / 35</td></tr>
+</table>
+<p class="small">Faustformel Kernlochbohrer: d<sub>Kern</sub> ≈ d − P. Alte DIN-Schlüsselweiten: M10 = 17, M12 = 19 (heute ISO: 16 bzw. 18).
+Feingewinde wird mit Steigung angegeben, z. B. M12×1,5. Linksgewinde: Zusatz LH.</p>
+<div class="two">
+<table>
+<tr><th colspan="2">Gewindearten (Kurzzeichen)</th></tr>
+<tr><td>M</td><td>metrisches ISO-Gewinde (60°)</td></tr>
+<tr><td>Tr</td><td>metrisches Trapezgewinde (30°), Bewegungsgewinde</td></tr>
+<tr><td>S</td><td>Sägengewinde, hohe einseitige Kräfte</td></tr>
+<tr><td>Rd</td><td>Rundgewinde, unempfindlich gegen Schmutz</td></tr>
+<tr><td>G</td><td>Rohrgewinde zylindrisch (nicht dichtend, 55°)</td></tr>
+<tr><td>R / Rp / Rc</td><td>Whitworth-Rohrgewinde, dichtend (kegelig / zylindrisch innen / kegelig innen)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Festigkeitsklassen Schrauben (ISO 898-1)</th></tr>
+<tr><td colspan="2">Beispiel <b>8.8</b>: R<sub>m</sub> = 8 · 100 = 800 N/mm²; R<sub>e</sub> = 0,8 · 800 = 640 N/mm²</td></tr>
+<tr><td>4.6</td><td>R<sub>m</sub> 400, R<sub>e</sub> 240 N/mm²</td></tr>
+<tr><td>8.8</td><td>R<sub>m</sub> 800, R<sub>p0,2</sub> 640 N/mm²</td></tr>
+<tr><td>10.9</td><td>R<sub>m</sub> 1000, R<sub>p0,2</sub> 900 N/mm²</td></tr>
+<tr><td>12.9</td><td>R<sub>m</sub> 1200, R<sub>p0,2</sub> 1080 N/mm²</td></tr>
+<tr><td>Muttern</td><td>Klasse = erste Zahl der Schraube (8.8 → Mutter 8)</td></tr>
+<tr><td>Edelstahl</td><td>A2-70, A4-80: A2 = V2A, A4 = V4A, 70 → R<sub>m</sub> 700 N/mm²</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Gewindeformel</th><th>Formel</th></tr>
+<tr><td>Steigungswinkel</td><td class="f">tan φ = P / (π·d₂)</td></tr>
+<tr><td>Mehrgängiges Gewinde</td><td class="f">P<sub>h</sub> = n·P</td><td>P<sub>h</sub> = Steigung je Umdrehung, n = Gangzahl</td></tr>
+<tr><td>Zulässige Vorspannkraft (vereinfacht)</td><td class="f">F = A<sub>s</sub>·σ<sub>zul</sub></td></tr>
+</table>
+<h3>Schraubensicherungen und weitere Verbindungselemente</h3>
+<table>
+<tr><td><b>Sicherungsarten</b></td><td>kraftschlüssig (Kontermutter, Federring – heute kaum noch empfohlen), formschlüssig (Kronenmutter mit Splint, Sicherungsblech), stoffschlüssig (Schraubensicherungslack/-klebstoff)</td></tr>
+<tr><td><b>Stifte</b></td><td>Zylinderstift (Lagesicherung, Toleranz m6), Kegelstift (Kegel 1:50), Spannstift (geschlitzt, federnd)</td></tr>
+<tr><td><b>Passfedern</b></td><td>Form A (rundstirnig), Form B (geradstirnig); formschlüssige Welle-Nabe-Verbindung; Abmessung b × h nach Wellendurchmesser</td></tr>
+<tr><td><b>Sicherungsringe</b></td><td>für Wellen (außen) und Bohrungen (innen) zur axialen Sicherung</td></tr>
+</table>
+
+<!-- Normteile -->
+<h2 class="pb">Normteile: Maßtabellen</h2>
+<h3>Sechskantschrauben (ISO 4014 / 4017) und Sechskantmuttern (ISO 4032)</h3>
+<table>
+<tr><th>Gewinde d</th><th class="c">M3</th><th class="c">M4</th><th class="c">M5</th><th class="c">M6</th><th class="c">M8</th><th class="c">M10</th><th class="c">M12</th><th class="c">M16</th><th class="c">M20</th><th class="c">M24</th><th class="c">M30</th></tr>
+<tr><td>Steigung P</td><td class="c">0,5</td><td class="c">0,7</td><td class="c">0,8</td><td class="c">1</td><td class="c">1,25</td><td class="c">1,5</td><td class="c">1,75</td><td class="c">2</td><td class="c">2,5</td><td class="c">3</td><td class="c">3,5</td></tr>
+<tr><td>Schlüsselweite s</td><td class="c">5,5</td><td class="c">7</td><td class="c">8</td><td class="c">10</td><td class="c">13</td><td class="c">16</td><td class="c">18</td><td class="c">24</td><td class="c">30</td><td class="c">36</td><td class="c">46</td></tr>
+<tr><td>Eckmaß e (min.)</td><td class="c">6,0</td><td class="c">7,7</td><td class="c">8,8</td><td class="c">11,1</td><td class="c">14,4</td><td class="c">17,8</td><td class="c">20,0</td><td class="c">26,8</td><td class="c">33,5</td><td class="c">40,0</td><td class="c">50,9</td></tr>
+<tr><td>Kopfhöhe k</td><td class="c">2</td><td class="c">2,8</td><td class="c">3,5</td><td class="c">4</td><td class="c">5,3</td><td class="c">6,4</td><td class="c">7,5</td><td class="c">10</td><td class="c">12,5</td><td class="c">15</td><td class="c">18,7</td></tr>
+<tr><td>Mutterhöhe m (max.)</td><td class="c">2,4</td><td class="c">3,2</td><td class="c">4,7</td><td class="c">5,2</td><td class="c">6,8</td><td class="c">8,4</td><td class="c">10,8</td><td class="c">14,8</td><td class="c">18</td><td class="c">21,5</td><td class="c">25,6</td></tr>
+</table>
+<p class="small">Gängige Längen (mm): 6 – 8 – 10 – 12 – 16 – 20 – 25 – 30 – 35 – 40 – 45 – 50 – 55 – 60 – 65 – 70 – 80 – 90 – 100 – 110 – 120 – 130 – 140 – 150 – 160 – 180 – 200. ISO 4014 hat einen Schaft, ISO 4017 Gewinde bis zum Kopf.</p>
+<h3>Zylinderschrauben (ISO 4762) und Senkschrauben (ISO 10642) mit Innensechskant</h3>
+<table>
+<tr><th>Gewinde d</th><th class="c">M3</th><th class="c">M4</th><th class="c">M5</th><th class="c">M6</th><th class="c">M8</th><th class="c">M10</th><th class="c">M12</th><th class="c">M16</th><th class="c">M20</th></tr>
+<tr><td>ISO 4762: Kopf-Ø d<sub>k</sub></td><td class="c">5,5</td><td class="c">7</td><td class="c">8,5</td><td class="c">10</td><td class="c">13</td><td class="c">16</td><td class="c">18</td><td class="c">24</td><td class="c">30</td></tr>
+<tr><td>ISO 4762: Kopfhöhe k</td><td class="c">3</td><td class="c">4</td><td class="c">5</td><td class="c">6</td><td class="c">8</td><td class="c">10</td><td class="c">12</td><td class="c">16</td><td class="c">20</td></tr>
+<tr><td>ISO 4762: Innensechskant s</td><td class="c">2,5</td><td class="c">3</td><td class="c">4</td><td class="c">5</td><td class="c">6</td><td class="c">8</td><td class="c">10</td><td class="c">14</td><td class="c">17</td></tr>
+<tr><td>ISO 10642: Kopf-Ø d<sub>k</sub> (theor.)</td><td class="c">6,7</td><td class="c">9,0</td><td class="c">11,2</td><td class="c">13,4</td><td class="c">17,9</td><td class="c">22,4</td><td class="c">26,9</td><td class="c">33,6</td><td class="c">40,3</td></tr>
+<tr><td>ISO 10642: Innensechskant s</td><td class="c">2</td><td class="c">2,5</td><td class="c">3</td><td class="c">4</td><td class="c">5</td><td class="c">6</td><td class="c">8</td><td class="c">10</td><td class="c">12</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Scheibe ISO 7089</th><th class="c">d₁ innen</th><th class="c">d₂ außen</th><th class="c">h</th></tr>
+<tr><td>für M3</td><td class="c">3,2</td><td class="c">7</td><td class="c">0,5</td></tr>
+<tr><td>für M4</td><td class="c">4,3</td><td class="c">9</td><td class="c">0,8</td></tr>
+<tr><td>für M5</td><td class="c">5,3</td><td class="c">10</td><td class="c">1</td></tr>
+<tr><td>für M6</td><td class="c">6,4</td><td class="c">12</td><td class="c">1,6</td></tr>
+<tr><td>für M8</td><td class="c">8,4</td><td class="c">16</td><td class="c">1,6</td></tr>
+<tr><td>für M10</td><td class="c">10,5</td><td class="c">20</td><td class="c">2</td></tr>
+<tr><td>für M12</td><td class="c">13</td><td class="c">24</td><td class="c">2,5</td></tr>
+<tr><td>für M16</td><td class="c">17</td><td class="c">30</td><td class="c">3</td></tr>
+<tr><td>für M20</td><td class="c">21</td><td class="c">37</td><td class="c">3</td></tr>
+<tr><td>für M24</td><td class="c">25</td><td class="c">44</td><td class="c">4</td></tr>
+</table>
+<table>
+<tr><th>Feingewinde</th><th class="c">Kernlochbohrer</th></tr>
+<tr><td>M8 × 1</td><td class="c">7</td></tr>
+<tr><td>M10 × 1 / M10 × 1,25</td><td class="c">9 / 8,8</td></tr>
+<tr><td>M12 × 1,25 / M12 × 1,5</td><td class="c">10,8 / 10,5</td></tr>
+<tr><td>M16 × 1,5</td><td class="c">14,5</td></tr>
+<tr><td>M20 × 1,5</td><td class="c">18,5</td></tr>
+<tr><td>M24 × 2</td><td class="c">22</td></tr>
+<tr><td colspan="2" class="small">Kernloch ≈ d − P</td></tr>
+</table>
+</div>
+<h3>Passfedern (DIN 6885, Form A) und Nuttiefen</h3>
+<table>
+<tr><th>Wellen-Ø über … bis</th><th class="c">b × h</th><th class="c">t₁ Welle</th><th class="c">t₂ Nabe</th><th>Wellen-Ø über … bis</th><th class="c">b × h</th><th class="c">t₁ Welle</th><th class="c">t₂ Nabe</th></tr>
+<tr><td>6 – 8</td><td class="c">2 × 2</td><td class="c">1,2</td><td class="c">1,0</td><td>44 – 50</td><td class="c">14 × 9</td><td class="c">5,5</td><td class="c">3,8</td></tr>
+<tr><td>8 – 10</td><td class="c">3 × 3</td><td class="c">1,8</td><td class="c">1,4</td><td>50 – 58</td><td class="c">16 × 10</td><td class="c">6,0</td><td class="c">4,3</td></tr>
+<tr><td>10 – 12</td><td class="c">4 × 4</td><td class="c">2,5</td><td class="c">1,8</td><td>58 – 65</td><td class="c">18 × 11</td><td class="c">7,0</td><td class="c">4,4</td></tr>
+<tr><td>12 – 17</td><td class="c">5 × 5</td><td class="c">3,0</td><td class="c">2,3</td><td>65 – 75</td><td class="c">20 × 12</td><td class="c">7,5</td><td class="c">4,9</td></tr>
+<tr><td>17 – 22</td><td class="c">6 × 6</td><td class="c">3,5</td><td class="c">2,8</td><td>75 – 85</td><td class="c">22 × 14</td><td class="c">9,0</td><td class="c">5,4</td></tr>
+<tr><td>22 – 30</td><td class="c">8 × 7</td><td class="c">4,0</td><td class="c">3,3</td><td>85 – 95</td><td class="c">25 × 14</td><td class="c">9,0</td><td class="c">5,4</td></tr>
+<tr><td>30 – 38</td><td class="c">10 × 8</td><td class="c">5,0</td><td class="c">3,3</td><td>95 – 110</td><td class="c">28 × 16</td><td class="c">10,0</td><td class="c">6,4</td></tr>
+<tr><td>38 – 44</td><td class="c">12 × 8</td><td class="c">5,0</td><td class="c">3,3</td><td colspan="4" class="small">Längen: 6 … 200 mm (z. B. 10, 12, 14, 16, 18, 20, 22, 25, 28, 32, 36, 40, 45, 50, 56, 63, 70, 80 …)</td></tr>
+</table>
+<p class="small">Nutbreite Welle: N9 (fester Sitz) oder P9; Nabe: JS9 (Gleitsitz) oder P9. Tragfähigkeit: Flächenpressung an der Flanke p = 2·M / (d·(h − t₁)·l<sub>tr</sub>), l<sub>tr</sub> = tragende Länge (Form A: l − b).</p>
+<div class="two">
+<table>
+<tr><th>Sicherungsring DIN 471 (Welle)</th><th class="c">s</th><th class="c">Nut-Ø d₂</th><th class="c">Nutbreite m</th></tr>
+<tr><td>Welle 10</td><td class="c">1</td><td class="c">9,6</td><td class="c">1,1</td></tr>
+<tr><td>Welle 12</td><td class="c">1</td><td class="c">11,5</td><td class="c">1,1</td></tr>
+<tr><td>Welle 15</td><td class="c">1</td><td class="c">14,3</td><td class="c">1,1</td></tr>
+<tr><td>Welle 17</td><td class="c">1</td><td class="c">16,2</td><td class="c">1,1</td></tr>
+<tr><td>Welle 20</td><td class="c">1,2</td><td class="c">19</td><td class="c">1,3</td></tr>
+<tr><td>Welle 25</td><td class="c">1,2</td><td class="c">23,9</td><td class="c">1,3</td></tr>
+<tr><td>Welle 30</td><td class="c">1,5</td><td class="c">28,6</td><td class="c">1,6</td></tr>
+<tr><td>Welle 35</td><td class="c">1,5</td><td class="c">33</td><td class="c">1,6</td></tr>
+<tr><td>Welle 40</td><td class="c">1,75</td><td class="c">37,5</td><td class="c">1,85</td></tr>
+<tr><td>Welle 50</td><td class="c">2</td><td class="c">47</td><td class="c">2,15</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Stifte</th></tr>
+<tr><td>Zylinderstift ISO 2338</td><td>Toleranz m6, ungehärtet; d 1 … 50 mm</td></tr>
+<tr><td>Zylinderstift ISO 8734</td><td>gehärtet, m6; für Passbohrungen H7</td></tr>
+<tr><td>Kegelstift ISO 2339</td><td>Kegel 1:50, Nenn-Ø am kleinen Ende</td></tr>
+<tr><td>Spannstift ISO 8752</td><td>geschlitzt, federnd; Bohrung H12 = Nenn-Ø</td></tr>
+<tr><td>Bohrung für Zylinderstift</td><td>H7, gerieben (Übergangs- bis Übermaßpassung)</td></tr>
+</table>
+</div>
+<h3>Rillenkugellager (DIN 625): Hauptmaße d × D × B in mm</h3>
+<table>
+<tr><th>Kennzahl</th><th class="c">00</th><th class="c">01</th><th class="c">02</th><th class="c">03</th><th class="c">04</th><th class="c">05</th><th class="c">06</th><th class="c">07</th><th class="c">08</th><th class="c">10</th></tr>
+<tr><td>Bohrung d</td><td class="c">10</td><td class="c">12</td><td class="c">15</td><td class="c">17</td><td class="c">20</td><td class="c">25</td><td class="c">30</td><td class="c">35</td><td class="c">40</td><td class="c">50</td></tr>
+<tr><td>Reihe 60.. (D × B)</td><td class="c">26 × 8</td><td class="c">28 × 8</td><td class="c">32 × 9</td><td class="c">35 × 10</td><td class="c">42 × 12</td><td class="c">47 × 12</td><td class="c">55 × 13</td><td class="c">62 × 14</td><td class="c">68 × 15</td><td class="c">80 × 16</td></tr>
+<tr><td>Reihe 62.. (D × B)</td><td class="c">30 × 9</td><td class="c">32 × 10</td><td class="c">35 × 11</td><td class="c">40 × 12</td><td class="c">47 × 14</td><td class="c">52 × 15</td><td class="c">62 × 16</td><td class="c">72 × 17</td><td class="c">80 × 18</td><td class="c">90 × 20</td></tr>
+<tr><td>Reihe 63.. (D × B)</td><td class="c">35 × 11</td><td class="c">37 × 12</td><td class="c">42 × 13</td><td class="c">47 × 14</td><td class="c">52 × 15</td><td class="c">62 × 17</td><td class="c">72 × 19</td><td class="c">80 × 21</td><td class="c">90 × 23</td><td class="c">110 × 27</td></tr>
+</table>
+<p class="small">Tragzahlen (C, C₀) sind herstellerabhängig – Herstellerkatalog verwenden. Zusätze: Z / 2Z = Deckscheibe(n), RS / 2RS = Dichtscheibe(n), C3 = vergrößerte Lagerluft.</p>
+
+
+<!-- 13 -->
+<h2 class="pb">Lager, Zahnräder, Antriebe, Federn</h2>
+<h3>Wälzlager</h3>
+<div class="two">
+<table>
+<tr><th colspan="2">Bezeichnung (Beispiel 6205-2RS)</th></tr>
+<tr><td>6</td><td>Lagerart: Rillenkugellager</td></tr>
+<tr><td>2</td><td>Maßreihe (Breite / Durchmesser)</td></tr>
+<tr><td>05</td><td>Bohrungskennzahl: d = 05 · 5 = 25 mm</td></tr>
+<tr><td>2RS</td><td>beidseitig Dichtscheiben (Z = Deckscheibe)</td></tr>
+<tr><td colspan="2" class="small">Sonderfälle: 00 = 10 mm, 01 = 12 mm, 02 = 15 mm, 03 = 17 mm; ab 04: Kennzahl · 5</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Lagerarten (Kennziffer)</th></tr>
+<tr><td>1</td><td>Pendelkugellager</td></tr>
+<tr><td>2</td><td>Pendelrollenlager</td></tr>
+<tr><td>3</td><td>Kegelrollenlager</td></tr>
+<tr><td>5</td><td>Axial-Rillenkugellager</td></tr>
+<tr><td>6</td><td>Rillenkugellager</td></tr>
+<tr><td>7</td><td>Schrägkugellager</td></tr>
+<tr><td>N, NU, NJ</td><td>Zylinderrollenlager</td></tr>
+<tr><td>NA</td><td>Nadellager</td></tr>
+</table>
+</div>
+<table>
+<tr><td>Nominelle Lebensdauer (Umdrehungen)</td><td class="f">L<sub>10</sub> = (C / P)<sup>p</sup> · 10<sup>6</sup></td><td>p = 3 Kugellager, p = 10/3 Rollenlager</td></tr>
+<tr><td>Lebensdauer in Stunden</td><td class="f">L<sub>10h</sub> = (C / P)<sup>p</sup> · 10<sup>6</sup> / (60·n)</td><td>C = dyn. Tragzahl, P = äquivalente Belastung</td></tr>
+</table>
+<p class="small">Faustregel Passungen: Umlaufender Ring fest (Übergangs- oder Übermaßpassung, z. B. Welle k6/m6), stillstehender Ring mit leichtem Spiel (Gehäuse z. B. H7).</p>
+
+<h3>Zahnräder (Stirnräder, Geradverzahnung)</h3>
+<div class="two">
+<table>
+<tr><th>Größe</th><th>Formel</th></tr>
+<tr><td>Teilkreisdurchmesser</td><td class="f">d = m·z</td></tr>
+<tr><td>Kopfkreisdurchmesser</td><td class="f">d<sub>a</sub> = d + 2·m = m·(z + 2)</td></tr>
+<tr><td>Fußkreisdurchmesser</td><td class="f">d<sub>f</sub> = d − 2,5·m</td></tr>
+<tr><td>Teilung</td><td class="f">p = π·m</td></tr>
+<tr><td>Zahnhöhe</td><td class="f">h = 2,25·m</td></tr>
+<tr><td>Kopfhöhe / Fußhöhe</td><td class="f">h<sub>a</sub> = m;  h<sub>f</sub> = 1,25·m</td></tr>
+<tr><td>Kopfspiel</td><td class="f">c = 0,25·m</td></tr>
+<tr><td>Achsabstand</td><td class="f">a = (d₁ + d₂)/2 = m·(z₁ + z₂)/2</td></tr>
+</table>
+<table>
+<tr><th>Übersetzung</th><th>Formel</th></tr>
+<tr><td>Zahnradtrieb</td><td class="f">i = n₁/n₂ = z₂/z₁</td></tr>
+<tr><td>Riementrieb</td><td class="f">i = n₁/n₂ = d₂/d₁</td></tr>
+<tr><td>Mehrfachübersetzung</td><td class="f">i<sub>ges</sub> = i₁·i₂·i₃ …</td></tr>
+<tr><td>Drehmoment</td><td class="f">M₂ = M₁·i·η</td></tr>
+<tr><td>Schneckentrieb</td><td class="f">i = z<sub>Rad</sub> / Gangzahl Schnecke</td></tr>
+<tr><td colspan="2" class="small">i &gt; 1 = Übersetzung ins Langsame (Drehzahl sinkt, Moment steigt)</td></tr>
+</table>
+</div>
+<p class="small">Normmodule (Reihe 1, Auswahl): 1 – 1,25 – 1,5 – 2 – 2,5 – 3 – 4 – 5 – 6 – 8 – 10 mm. Eingriffswinkel: 20°.</p>
+
+<h3>Federn</h3>
+<table>
+<tr><td>Federrate</td><td class="f">R = F / s</td><td>s = Federweg</td></tr>
+<tr><td>Reihenschaltung</td><td class="f">1/R<sub>ges</sub> = 1/R₁ + 1/R₂ + …</td><td>weichere Gesamtfeder</td></tr>
+<tr><td>Parallelschaltung</td><td class="f">R<sub>ges</sub> = R₁ + R₂ + …</td><td>härtere Gesamtfeder</td></tr>
+<tr><td>Federarbeit</td><td class="f">W = F·s / 2</td><td>bei linearer Kennlinie</td></tr>
+</table>
+
+<!-- 14 -->
+<h2 class="pb">Fluidtechnik: Pneumatik und Hydraulik</h2>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Kolbenkraft (ausfahren)</td><td class="f">F = p·A·η;  A = π·D²/4</td><td>p in N/cm² (1 bar = 10 N/cm²), A in cm²</td></tr>
+<tr><td>Kolbenkraft (einfahren)</td><td class="f">F = p·π/4·(D² − d²)·η</td><td>d = Kolbenstangendurchmesser</td></tr>
+<tr><td>Volumenstrom</td><td class="f">Q = A·v</td><td>Q = V / t</td></tr>
+<tr><td>Kontinuitätsgleichung</td><td class="f">A₁·v₁ = A₂·v₂</td><td>kleinerer Querschnitt → höhere Geschwindigkeit</td></tr>
+<tr><td>Hydraulische Presse</td><td class="f">F₁/A₁ = F₂/A₂</td><td>Kraftübersetzung</td></tr>
+<tr><td>Hydraulische Leistung</td><td class="f">P = p·Q</td><td>P [kW] = p [bar]·Q [l/min] / 600</td></tr>
+<tr><td>Gasgesetz (Boyle-Mariotte)</td><td class="f">p₁·V₁ = p₂·V₂</td><td>bei gleicher Temperatur, absolute Drücke</td></tr>
+<tr><td>Luftverbrauch Zylinder</td><td class="f">V = A·s·(p<sub>e</sub> + p<sub>amb</sub>)/p<sub>amb</sub></td><td>je Hub, p<sub>amb</sub> ≈ 1 bar</td></tr>
+</table>
+<p class="small">Absoluter Druck p<sub>abs</sub> = p<sub>e</sub> (Überdruck) + p<sub>amb</sub> (≈ 1 bar). Ventilbezeichnung z. B. 5/2-Wegeventil: 5 Anschlüsse, 2 Schaltstellungen. Anschlüsse: 1 = Druck, 2/4 = Arbeitsleitungen, 3/5 = Entlüftung, 12/14 = Steueranschlüsse.</p>
+
+<h3>Hydraulik: weitere Formeln</h3>
+<table>
+<tr><td>Förderstrom Pumpe</td><td class="f">Q = V<sub>g</sub>·n·η<sub>vol</sub></td><td>V<sub>g</sub> = Verdrängungsvolumen je Umdrehung</td></tr>
+<tr><td>Antriebsleistung Pumpe</td><td class="f">P = p·Q / η<sub>ges</sub></td><td></td></tr>
+<tr><td>Kolbengeschwindigkeit</td><td class="f">v = Q / A</td><td>Einfahren schneller (kleinere Ringfläche)</td></tr>
+<tr><td>Rohrinnendurchmesser</td><td class="f">d = √(4·Q / (π·v))</td><td>Richtwerte v: Saugleitung 0,5–1,5 m/s; Druckleitung 3–6 m/s; Rücklauf 2–4 m/s</td></tr>
+<tr><td>Druckübersetzer</td><td class="f">p₁·A₁ = p₂·A₂</td><td>kleine Fläche → hoher Druck</td></tr>
+</table>
+<h3>Schaltzeichen der Fluidtechnik (Auswahl, nach ISO 1219-1)</h3>
+<div class="figs">
+<figure><svg viewBox="0 0 80 60"><g class="s"><circle cx="40" cy="36" r="12"/><polygon points="40,30 45,40 35,40"/><line x1="40" y1="24" x2="40" y2="6"/></g></svg>Druckluftquelle</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><circle cx="40" cy="36" r="12"/><polygon class="fill" points="40,30 45,40 35,40"/><line x1="40" y1="24" x2="40" y2="6"/></g></svg>Hydraulikquelle</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><circle cx="40" cy="34" r="14"/><polygon points="40,20 45.5,28 34.5,28"/><line x1="40" y1="20" x2="40" y2="4"/><line x1="40" y1="48" x2="40" y2="58"/></g></svg>Kompressor</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><circle cx="40" cy="34" r="14"/><polygon class="fill" points="40,20 45.5,28 34.5,28"/><line x1="40" y1="20" x2="40" y2="4"/><line x1="40" y1="48" x2="40" y2="58"/></g></svg>Hydropumpe</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><circle cx="40" cy="34" r="14"/><polygon class="fill" points="40,28 45.5,20.5 34.5,20.5"/><line x1="40" y1="20" x2="40" y2="4"/><line x1="40" y1="48" x2="40" y2="58"/></g></svg>Hydromotor</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><line x1="40" y1="6" x2="40" y2="20"/><path d="M33,20 Q40,30 33,40"/><path d="M47,20 Q40,30 47,40"/><line x1="40" y1="40" x2="40" y2="54"/><line x1="28" y1="44" x2="49" y2="19.5"/><polygon class="ah" points="52,16 51,21.8 46.5,17.9"/></g></svg>Drossel, einstellbar</figure>
+<figure class="w2"><svg viewBox="0 0 160 60"><g class="s"><rect x="28" y="18" width="80" height="24"/><line class="b" x1="58" y1="18" x2="58" y2="42" style="stroke-width:3.5"/><line x1="58" y1="30" x2="150" y2="30" style="stroke-width:2.6"/><line x1="36" y1="42" x2="36" y2="54"/><line x1="100" y1="42" x2="100" y2="54"/></g></svg>Zylinder, doppeltwirkend</figure>
+<figure class="w2"><svg viewBox="0 0 160 60"><g class="s"><rect x="28" y="18" width="80" height="24"/><line x1="58" y1="18" x2="58" y2="42" style="stroke-width:3.5"/><line x1="58" y1="30" x2="150" y2="30" style="stroke-width:2.6"/><line x1="36" y1="42" x2="36" y2="54"/><polyline points="60,24 66,36 72,24 78,36 84,24 90,36 96,24 102,36 106,24"/></g></svg>Zylinder, einfachwirkend mit Federrückstellung</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><line x1="40" y1="56" x2="40" y2="34"/><polyline points="30,22 40,34 50,22"/><circle cx="40" cy="26" r="6"/><line x1="40" y1="20" x2="40" y2="4"/></g></svg>Rückschlagventil (Durchfluss nach oben)</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><polyline points="26,26 26,46 54,46 54,26"/><line x1="40" y1="4" x2="40" y2="40"/></g></svg>Behälter (Tank)</figure>
+<figure class="w2"><svg viewBox="0 0 160 60"><g class="s"><rect x="46" y="16" width="24" height="24"/><rect x="70" y="16" width="24" height="24"/><line x1="52" y1="40" x2="57.6" y2="21"/><polygon class="ah" points="58,16 59.7,21.6 53.9,20.2"/><line x1="64" y1="40" x2="64" y2="34"/><line x1="61" y1="34" x2="67" y2="34"/><line x1="82" y1="16" x2="87" y2="36"/><polygon class="ah" points="88,40 89.7,34.4 83.9,35.8"/><line x1="76" y1="40" x2="76" y2="34"/><line x1="73" y1="34" x2="79" y2="34"/><line x1="82" y1="16" x2="82" y2="6"/><line x1="76" y1="40" x2="76" y2="52"/><line x1="88" y1="40" x2="88" y2="52"/><line x1="46" y1="28" x2="38" y2="28"/><path d="M38,22 A6,6 0 0,0 38,34"/><polyline points="94,28 96,23 99,33 102,23 105,33 108,23 110,28"/><text x="80" y="5">2</text><text x="68" y="58">1</text><text x="90" y="58">3</text></g></svg>3/2-Wegeventil, Druckknopf / Feder, Ruhestellung gesperrt</figure>
+<figure class="w2"><svg viewBox="0 0 160 60"><g class="s"><rect x="40" y="16" width="30" height="24"/><rect x="70" y="16" width="30" height="24"/><line x1="55" y1="40" x2="49.6" y2="20.5"/><polygon class="ah" points="49,16 53.1,20.2 47.3,21.6"/><line x1="61" y1="16" x2="64.5" y2="36"/><polygon class="ah" points="65,40 67.3,35.6 61.4,36.6"/><line x1="45" y1="40" x2="45" y2="34"/><line x1="42" y1="34" x2="48" y2="34"/><line x1="85" y1="40" x2="90.4" y2="20.5"/><polygon class="ah" points="91,16 92.7,21.6 86.9,20.2"/><line x1="79" y1="16" x2="75.5" y2="36"/><polygon class="ah" points="75,40 78.6,36.6 72.7,35.6"/><line x1="95" y1="40" x2="95" y2="34"/><line x1="92" y1="34" x2="98" y2="34"/><line x1="79" y1="16" x2="79" y2="6"/><line x1="91" y1="16" x2="91" y2="6"/><line x1="75" y1="40" x2="75" y2="52"/><line x1="85" y1="40" x2="85" y2="52"/><line x1="95" y1="40" x2="95" y2="52"/><rect x="26" y="22" width="8" height="12"/><line x1="26" y1="34" x2="34" y2="22"/><line x1="34" y1="28" x2="40" y2="28"/><polyline points="100,28 102,23 105,33 108,23 111,33 114,23 116,28"/><text x="73" y="5">4</text><text x="89" y="5">2</text><text x="69" y="59">5</text><text x="83" y="59">1</text><text x="97" y="59">3</text></g></svg>5/2-Wegeventil, Magnet / Feder</figure>
+<figure class="w2"><svg viewBox="0 0 160 60"><g class="s"><rect x="60" y="15" width="30" height="30"/><line x1="75" y1="45" x2="75" y2="56"/><line x1="75" y1="15" x2="75" y2="4"/><line x1="81" y1="40" x2="81" y2="24"/><polygon class="ah" points="81,19 78.5,25 83.5,25"/><polyline points="90,30 92,25 95,35 98,25 101,35 104,25 106,30"/><line x1="89" y1="39" x2="105" y2="22"/><polygon class="ah" points="107,20 105.6,24.8 102.4,21.6"/><path class="d" d="M75,52 H50 V30 H60"/></g></svg>Druckbegrenzungsventil, einstellbar</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><circle cx="40" cy="28" r="12"/><line x1="32" y1="36" x2="46" y2="22"/><polygon class="ah" points="48,20 46.6,24.4 43.6,21.4"/><line x1="40" y1="40" x2="40" y2="56"/></g></svg>Manometer</figure>
+<figure><svg viewBox="0 0 80 60"><g class="s"><polygon points="40,14 54,30 40,46 26,30"/><line class="d" x1="26" y1="30" x2="54" y2="30"/><line x1="40" y1="14" x2="40" y2="4"/><line x1="40" y1="46" x2="40" y2="56"/></g></svg>Filter</figure>
+<figure class="w2"><svg viewBox="0 0 160 60"><g class="s"><line x1="10" y1="18" x2="90" y2="18"/><line class="d" x1="10" y1="40" x2="90" y2="40"/><line x1="120" y1="10" x2="120" y2="50"/><line x1="100" y1="30" x2="140" y2="30"/><circle class="fill" cx="120" cy="30" r="2.5"/><text x="10" y="13">Arbeitsleitung</text><text x="10" y="52">Steuerleitung</text><text x="104" y="58">Verbindung</text></g></svg>Leitungen</figure>
+</div>
+<h3>Schaltzeichen der Fluidtechnik – weitere Beschreibungen</h3>
+<div class="two">
+<table>
+<tr><th>Element</th><th>Darstellung</th></tr>
+<tr><td>Druckquelle</td><td>Kreis mit Dreieck; leer = Pneumatik, gefüllt = Hydraulik</td></tr>
+<tr><td>Pumpe / Kompressor</td><td>Kreis, Dreieck zeigt nach außen</td></tr>
+<tr><td>Motor</td><td>Kreis, Dreieck zeigt nach innen</td></tr>
+<tr><td>Wegeventil</td><td>je Schaltstellung ein Quadrat; Pfeile = Durchfluss, T-Strich = gesperrt; Leitungen an der Ruhestellung</td></tr>
+<tr><td>Zylinder</td><td>Rechteck mit Kolben und Kolbenstange; einfachwirkend mit Feder</td></tr>
+<tr><td>Rückschlagventil</td><td>Kugel (Kreis) auf Ventilsitz (Winkel)</td></tr>
+<tr><td>Drossel</td><td>Einschnürung (zwei Bögen); mit Pfeil = einstellbar</td></tr>
+<tr><td>Drosselrückschlagventil</td><td>Drossel und Rückschlagventil parallel</td></tr>
+<tr><td>Druckbegrenzungsventil</td><td>Quadrat mit Pfeil, Feder und gestrichelter Steuerleitung</td></tr>
+<tr><td>Filter / Wasserabscheider</td><td>Raute mit gestrichelter Linie</td></tr>
+<tr><td>Behälter (Tank)</td><td>oben offenes Rechteck</td></tr>
+<tr><td>Manometer</td><td>Kreis mit Pfeil</td></tr>
+<tr><td>Leitungen</td><td>Arbeitsleitung: Volllinie; Steuerleitung: Strichlinie</td></tr>
+</table>
+<table>
+<tr><th>Betätigung</th><th>Beispiele</th></tr>
+<tr><td>Muskelkraft</td><td>Druckknopf, Hebel, Pedal</td></tr>
+<tr><td>Mechanisch</td><td>Stößel, Rolle, Rolle mit Leerrücklauf, Feder</td></tr>
+<tr><td>Elektrisch</td><td>Magnetspule (Rechteck mit Schrägstrich)</td></tr>
+<tr><td>Pneumatisch / hydraulisch</td><td>Steuerleitung mit Dreieck</td></tr>
+<tr><th>Anschluss</th><th>Zahl (Buchstabe)</th></tr>
+<tr><td>Druckanschluss</td><td>1 (P)</td></tr>
+<tr><td>Arbeitsleitungen</td><td>2, 4 (A, B)</td></tr>
+<tr><td>Entlüftung / Rücklauf</td><td>3, 5 (R, S) – Hydraulik: T</td></tr>
+<tr><td>Steueranschlüsse</td><td>12, 14 (Z, Y): „14“ verbindet 1 mit 4</td></tr>
+<tr><td>Leckleitung</td><td>L</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Druckluftaufbereitung (Wartungseinheit)</th></tr>
+<tr><td>Filter mit Wasserabscheider</td><td>Schmutz und Kondensat entfernen</td></tr>
+<tr><td>Druckregelventil mit Manometer</td><td>konstanter Arbeitsdruck (oft 6 bar)</td></tr>
+<tr><td>Öler (heute selten)</td><td>Schmierung; meist ölfreie Druckluft</td></tr>
+</table>
+<table>
+<tr><th colspan="2">GRAFCET (EN 60848)</th></tr>
+<tr><td>Schritt</td><td>Quadrat mit Nummer; Anfangsschritt doppelt umrandet</td></tr>
+<tr><td>Transition</td><td>Querstrich auf der Wirkverbindung mit Weiterschaltbedingung</td></tr>
+<tr><td>Aktion</td><td>Rechteck rechts neben dem Schritt (z. B. „1A1+“)</td></tr>
+<tr><td>Verzweigung</td><td>Alternative: einfache Linie; parallel: Doppellinie</td></tr>
+</table>
+</div>
+
+<!-- 15 -->
+<h2 class="pb">Elektrische Grundlagen</h2>
+<div class="two">
+<table>
+<tr><th>Größe</th><th>Formel</th></tr>
+<tr><td>Ohmsches Gesetz</td><td class="f">U = R·I</td></tr>
+<tr><td>Elektrische Leistung</td><td class="f">P = U·I = I²·R = U²/R</td></tr>
+<tr><td>Elektrische Arbeit</td><td class="f">W = P·t</td></tr>
+<tr><td>Leiterwiderstand</td><td class="f">R = ρ·l / A</td></tr>
+<tr><td>Wechselstrom-Wirkleistung</td><td class="f">P = U·I·cos φ</td></tr>
+<tr><td>Drehstrom-Wirkleistung</td><td class="f">P = √3·U·I·cos φ</td></tr>
+</table>
+<table>
+<tr><th>Schaltung</th><th>Formeln</th></tr>
+<tr><td>Reihenschaltung</td><td class="f">R<sub>ges</sub> = R₁ + R₂;  I gleich;  U<sub>ges</sub> = U₁ + U₂</td></tr>
+<tr><td>Parallelschaltung</td><td class="f">1/R<sub>ges</sub> = 1/R₁ + 1/R₂;  U gleich;  I<sub>ges</sub> = I₁ + I₂</td></tr>
+<tr><td>Zwei Widerstände parallel</td><td class="f">R<sub>ges</sub> = R₁·R₂ / (R₁ + R₂)</td></tr>
+<tr><td colspan="2" class="small">Netz: 230 V (L–N), 400 V (L–L), 50 Hz. Schutzleiter grün-gelb, Neutralleiter blau.</td></tr>
+</table>
+</div>
+
+<h3>Weitere elektrische Grundlagen</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Elektrische Ladung</td><td class="f">Q = I·t</td><td>in As = C</td></tr>
+<tr><td>Stromdichte</td><td class="f">J = I / A</td><td>A/mm²</td></tr>
+<tr><td>Spannungsteiler (unbelastet)</td><td class="f">U₂ = U·R₂ / (R₁ + R₂)</td><td></td></tr>
+<tr><td>Temperaturabhängiger Widerstand</td><td class="f">R<sub>ϑ</sub> = R₂₀·(1 + α·Δϑ)</td><td>α Kupfer ≈ 0,0039 1/K</td></tr>
+<tr><td>Kondensator</td><td class="f">Q = C·U;  τ = R·C</td><td>nach ≈ 5·τ geladen; parallel: C<sub>ges</sub> = C₁ + C₂</td></tr>
+<tr><td>Wechselstrom</td><td class="f">f = 1/T;  U<sub>eff</sub> = Û / √2</td><td>Netz 50 Hz</td></tr>
+<tr><td>Blindwiderstände</td><td class="f">X<sub>L</sub> = 2·π·f·L;  X<sub>C</sub> = 1 / (2·π·f·C)</td><td></td></tr>
+<tr><td>Leistungen</td><td class="f">S = U·I;  P = S·cos φ;  Q = S·sin φ</td><td>Schein-, Wirk-, Blindleistung</td></tr>
+<tr><td>Sternschaltung</td><td class="f">U = √3·U<sub>Str</sub>;  I = I<sub>Str</sub></td><td>400 V Leiterspannung → 230 V je Strang</td></tr>
+<tr><td>Dreieckschaltung</td><td class="f">U = U<sub>Str</sub>;  I = √3·I<sub>Str</sub></td><td></td></tr>
+<tr><td>Motorleistung (Drehstrom)</td><td class="f">P<sub>ab</sub> = √3·U·I·cos φ·η</td><td>auf dem Typenschild steht P<sub>ab</sub></td></tr>
+<tr><td>Transformator</td><td class="f">U₁/U₂ = N₁/N₂ = I₂/I₁</td><td>N = Windungszahl</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>Leiterwerkstoff</th><th class="c">ρ in Ω·mm²/m</th><th class="c">γ in m/(Ω·mm²)</th></tr>
+<tr><td>Silber</td><td class="c">0,016</td><td class="c">62</td></tr>
+<tr><td>Kupfer</td><td class="c">0,0178</td><td class="c">56</td></tr>
+<tr><td>Aluminium</td><td class="c">0,028</td><td class="c">36</td></tr>
+<tr><td>Messing</td><td class="c">≈ 0,07</td><td class="c">≈ 14</td></tr>
+<tr><td>Stahl</td><td class="c">≈ 0,10 – 0,15</td><td class="c">≈ 7 – 10</td></tr>
+<tr><td>Konstantan</td><td class="c">0,49</td><td class="c">2</td></tr>
+</table>
+<table>
+<tr><th colspan="2">IP-Schutzart (EN 60529), z. B. IP54</th></tr>
+<tr><td>1. Ziffer (0–6)</td><td>Schutz gegen Fremdkörper / Berührung: 4 = Draht &gt; 1 mm, 5 = staubgeschützt, 6 = staubdicht</td></tr>
+<tr><td>2. Ziffer (0–9)</td><td>Schutz gegen Wasser: 4 = Spritzwasser, 5 = Strahlwasser, 7 = zeitweiliges Untertauchen, 8 = dauerndes Untertauchen</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Schutzklassen</th></tr>
+<tr><td>I</td><td>Schutzleiteranschluss (PE) am Gehäuse</td></tr>
+<tr><td>II</td><td>Schutzisolierung (Symbol: doppeltes Quadrat), kein PE</td></tr>
+<tr><td>III</td><td>Schutzkleinspannung (SELV/PELV): bis 50 V AC bzw. 120 V DC</td></tr>
+<tr><td>RCD (FI)</td><td>Fehlerstromschutzschalter, Personenschutz mit 30 mA</td></tr>
+<tr><td>Aderfarben</td><td>L: braun, schwarz, grau; N: blau; PE: grün-gelb</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Fünf Sicherheitsregeln (vor Arbeiten an Anlagen)</th></tr>
+<tr><td>1</td><td>Freischalten</td></tr>
+<tr><td>2</td><td>Gegen Wiedereinschalten sichern</td></tr>
+<tr><td>3</td><td>Spannungsfreiheit feststellen</td></tr>
+<tr><td>4</td><td>Erden und kurzschließen</td></tr>
+<tr><td>5</td><td>Benachbarte, unter Spannung stehende Teile abdecken oder abschranken</td></tr>
+<tr><td colspan="2" class="small">Arbeiten an elektrischen Anlagen nur durch Elektrofachkräfte bzw. elektrotechnisch unterwiesene Personen.</td></tr>
+</table>
+</div>
+
+<!-- Bauelemente -->
+<h2 class="pb">Elektrische und elektronische Bauelemente</h2>
+<h3>Widerstände</h3>
+<div class="two">
+<table>
+<tr><th>Farbe</th><th class="c">Ziffer</th><th class="c">Multiplikator</th><th class="c">Toleranz</th></tr>
+<tr><td>schwarz</td><td class="c">0</td><td class="c">× 1</td><td class="c">–</td></tr>
+<tr><td>braun</td><td class="c">1</td><td class="c">× 10</td><td class="c">±1 %</td></tr>
+<tr><td>rot</td><td class="c">2</td><td class="c">× 100</td><td class="c">±2 %</td></tr>
+<tr><td>orange</td><td class="c">3</td><td class="c">× 1 k</td><td class="c">–</td></tr>
+<tr><td>gelb</td><td class="c">4</td><td class="c">× 10 k</td><td class="c">–</td></tr>
+<tr><td>grün</td><td class="c">5</td><td class="c">× 100 k</td><td class="c">±0,5 %</td></tr>
+<tr><td>blau</td><td class="c">6</td><td class="c">× 1 M</td><td class="c">±0,25 %</td></tr>
+<tr><td>violett</td><td class="c">7</td><td class="c">× 10 M</td><td class="c">±0,1 %</td></tr>
+<tr><td>grau</td><td class="c">8</td><td class="c">–</td><td class="c">±0,05 %</td></tr>
+<tr><td>weiß</td><td class="c">9</td><td class="c">–</td><td class="c">–</td></tr>
+<tr><td>gold</td><td class="c">–</td><td class="c">× 0,1</td><td class="c">±5 %</td></tr>
+<tr><td>silber</td><td class="c">–</td><td class="c">× 0,01</td><td class="c">±10 %</td></tr>
+</table>
+<div>
+<table>
+<tr><th colspan="2">Lesen (4 Ringe)</th></tr>
+<tr><td colspan="2">Ring 1 und 2 = Ziffern, Ring 3 = Multiplikator, Ring 4 = Toleranz (Ring mit größerem Abstand).<br>Beispiel: gelb – violett – rot – gold = 47 × 100 Ω = <b>4,7 kΩ ±5 %</b></td></tr>
+</table>
+<table>
+<tr><th>E-Reihe</th><th>Werte je Dekade</th></tr>
+<tr><td>E6 (±20 %)</td><td>1,0 – 1,5 – 2,2 – 3,3 – 4,7 – 6,8</td></tr>
+<tr><td>E12 (±10 %)</td><td>1,0 – 1,2 – 1,5 – 1,8 – 2,2 – 2,7 – 3,3 – 3,9 – 4,7 – 5,6 – 6,8 – 8,2</td></tr>
+<tr><td>E24 (±5 %)</td><td>E12 + Zwischenwerte (1,1 – 1,3 – 1,6 – 2,0 – 2,4 …)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Besondere Widerstände</th></tr>
+<tr><td>NTC (Heißleiter)</td><td>Widerstand sinkt bei Erwärmung</td></tr>
+<tr><td>PTC (Kaltleiter)</td><td>Widerstand steigt bei Erwärmung (Motorschutz)</td></tr>
+<tr><td>LDR</td><td>Fotowiderstand: sinkt bei Licht</td></tr>
+<tr><td>VDR (Varistor)</td><td>spannungsabhängig, Überspannungsschutz</td></tr>
+<tr><td>Potentiometer</td><td>einstellbarer Spannungsteiler (Schleifer)</td></tr>
+</table>
+</div>
+</div>
+<h3>Schaltzeichen der Elektrotechnik (Auswahl, nach IEC 60617)</h3>
+<div class="figs">
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="22" y2="25"/><rect x="22" y="19" width="36" height="12"/><line x1="58" y1="25" x2="76" y2="25"/></g></svg>Widerstand</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="22" x2="22" y2="22"/><rect x="22" y="16" width="36" height="12"/><line x1="58" y1="22" x2="76" y2="22"/><line x1="40" y1="46" x2="40" y2="34"/><polygon class="ah" points="40,29 37,35 43,35"/></g></svg>Potentiometer</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="36" y2="25"/><line x1="36" y1="12" x2="36" y2="38" style="stroke-width:2.6"/><line x1="44" y1="12" x2="44" y2="38" style="stroke-width:2.6"/><line x1="44" y1="25" x2="76" y2="25"/></g></svg>Kondensator</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="36" y2="25"/><line x1="36" y1="12" x2="36" y2="38" style="stroke-width:2.6"/><rect class="fill" x="42" y="12" width="5" height="26"/><line x1="47" y1="25" x2="76" y2="25"/><text x="26" y="14" style="font-size:9px">+</text></g></svg>Elektrolytkondensator</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="18" y2="25"/><path d="M18,25 a5.5,5.5 0 0,1 11,0 a5.5,5.5 0 0,1 11,0 a5.5,5.5 0 0,1 11,0 a5.5,5.5 0 0,1 11,0"/><line x1="62" y1="25" x2="76" y2="25"/></g></svg>Spule (Induktivität)</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="30" y2="25"/><polygon points="30,14 30,36 48,25"/><line x1="48" y1="14" x2="48" y2="36"/><line x1="48" y1="25" x2="76" y2="25"/><text x="24" y="46">A</text><text x="50" y="46">K</text></g></svg>Diode</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="30" y2="25"/><polygon points="30,14 30,36 48,25"/><polyline points="52,12 48,14 48,36 44,38"/><line x1="48" y1="25" x2="76" y2="25"/></g></svg>Z-Diode</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="30" x2="30" y2="30"/><polygon points="30,19 30,41 48,30"/><line x1="48" y1="19" x2="48" y2="41"/><line x1="48" y1="30" x2="76" y2="30"/><line x1="38" y1="16" x2="45" y2="9"/><polygon class="ah" points="48,6 46.8,11.2 42.8,7.2"/><line x1="46" y1="18" x2="53" y2="11"/><polygon class="ah" points="56,8 54.8,13.2 50.8,9.2"/></g></svg>Leuchtdiode (LED)</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><circle cx="44" cy="25" r="16"/><line x1="8" y1="25" x2="36" y2="25"/><line x1="36" y1="15" x2="36" y2="35" style="stroke-width:2.6"/><line x1="36" y1="19" x2="52" y2="11"/><line x1="52" y1="11" x2="52" y2="2"/><line x1="36" y1="31" x2="52" y2="39"/><line x1="52" y1="39" x2="52" y2="48"/><polygon class="ah" points="50.5,38.2 45.3,38.4 47.5,34"/><text x="6" y="21">B</text><text x="56" y="8">C</text><text x="56" y="47">E</text></g></svg>NPN-Transistor</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="32" x2="26" y2="32"/><line x1="26" y1="32" x2="52" y2="18"/><line x1="54" y1="32" x2="76" y2="32"/></g></svg>Schließer</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="32" x2="26" y2="32"/><line x1="26" y1="32" x2="58" y2="22"/><line x1="52" y1="32" x2="52" y2="22"/><line x1="52" y1="32" x2="76" y2="32"/></g></svg>Öffner</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="38" x2="26" y2="38"/><line x1="26" y1="38" x2="52" y2="24"/><line x1="54" y1="38" x2="76" y2="38"/><line class="d" x1="39" y1="31" x2="39" y2="10"/><polyline points="33,4 33,10 45,10 45,4"/></g></svg>Taster (Schließer)</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="30" y2="25"/><circle cx="40" cy="25" r="10"/><line x1="33" y1="18" x2="47" y2="32"/><line x1="47" y1="18" x2="33" y2="32"/><line x1="50" y1="25" x2="76" y2="25"/></g></svg>Leuchte / Meldeleuchte</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="40" y1="2" x2="40" y2="11"/><circle cx="40" cy="25" r="14"/><text x="35" y="27" style="font-size:11px">M</text><text x="35" y="36">3~</text><line x1="40" y1="39" x2="40" y2="48"/></g></svg>Drehstrommotor</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="40" y1="2" x2="40" y2="15"/><rect x="28" y="15" width="24" height="20"/><line x1="40" y1="35" x2="40" y2="48"/><text x="44" y="11">A1</text><text x="44" y="46">A2</text></g></svg>Relais- / Schützspule</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="76" y2="25"/><rect x="24" y="19" width="32" height="12"/></g></svg>Sicherung</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="4" y1="25" x2="36" y2="25"/><line x1="36" y1="10" x2="36" y2="40"/><line x1="44" y1="17" x2="44" y2="33" style="stroke-width:3.5"/><line x1="44" y1="25" x2="76" y2="25"/><text x="28" y="9">+</text><text x="47" y="15">−</text></g></svg>Spannungsquelle (Batterie)</figure>
+<figure><svg viewBox="0 0 80 50"><g class="s"><line x1="40" y1="4" x2="40" y2="24"/><line x1="26" y1="24" x2="54" y2="24"/><line x1="31" y1="31" x2="49" y2="31"/><line x1="36" y1="38" x2="44" y2="38"/></g></svg>Erde</figure>
+</div>
+<h3>Halbleiter und weitere Bauelemente</h3>
+<table>
+<tr><th>Bauelement</th><th>Schaltzeichen (beschrieben)</th><th>Funktion / Kennwerte</th></tr>
+<tr><td>Kondensator</td><td>zwei parallele Platten; Elko mit „+“</td><td>speichert Ladung; Elko auf Polung achten</td></tr>
+<tr><td>Spule</td><td>gefülltes Rechteck oder Bögen</td><td>Induktivität, Magnetfeld</td></tr>
+<tr><td>Diode</td><td>Dreieck mit Querstrich (Kathode)</td><td>leitet nur von Anode nach Kathode; Durchlassspannung Si ≈ 0,7 V</td></tr>
+<tr><td>Z-Diode</td><td>Diode mit abgeknicktem Querstrich</td><td>in Sperrrichtung betrieben, Spannungsstabilisierung</td></tr>
+<tr><td>Leuchtdiode (LED)</td><td>Diode mit zwei Pfeilen nach außen</td><td>U<sub>F</sub> ≈ 1,8–3,3 V, I<sub>F</sub> ≈ 10–20 mA; Vorwiderstand <span class="f">R<sub>V</sub> = (U − U<sub>F</sub>) / I<sub>F</sub></span></td></tr>
+<tr><td>Fotodiode / Fototransistor</td><td>Pfeile nach innen</td><td>Lichtempfänger (Lichtschranken)</td></tr>
+<tr><td>Bipolartransistor (NPN / PNP)</td><td>Kreis mit Basis, Kollektor, Emitter (Pfeil am Emitter)</td><td>Schalter oder Verstärker; <span class="f">I<sub>C</sub> = B·I<sub>B</sub></span></td></tr>
+<tr><td>MOSFET</td><td>Gate, Drain, Source</td><td>spannungsgesteuert, fast leistungslos ansteuerbar</td></tr>
+<tr><td>Thyristor / Triac</td><td>Diode mit Steueranschluss</td><td>Leistungssteuerung (Dimmer, Sanftanlauf)</td></tr>
+<tr><td>Relais / Schütz</td><td>Spule (Rechteck, A1–A2) und Kontakte</td><td>Schütz für große Leistungen: Hauptkontakte 1-2, 3-4, 5-6</td></tr>
+<tr><td>Sicherung</td><td>Rechteck mit Längslinie</td><td>Leitungsschutzschalter B (Leitungen) oder C (Motoren)</td></tr>
+<tr><td>Motor / Generator</td><td>Kreis mit M / G</td><td>M3~ = Drehstrommotor</td></tr>
+<tr><td>Leuchte</td><td>Kreis mit Kreuz</td><td>Meldeleuchte</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="2">Kontaktbezeichnung</th></tr>
+<tr><td>Schließer</td><td>Funktionsziffern 3–4 (z. B. 13–14)</td></tr>
+<tr><td>Öffner</td><td>Funktionsziffern 1–2 (z. B. 21–22)</td></tr>
+<tr><td>Wechsler</td><td>1 – 2 (Öffner) / 1 – 4 (Schließer)</td></tr>
+<tr><td>Erste Ziffer</td><td>Ordnungsziffer (Nummer des Kontakts)</td></tr>
+<tr><td>Not-Halt / Stopp</td><td>immer als Öffner (drahtbruchsicher)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Sensoren</th></tr>
+<tr><td>Induktiv</td><td>erkennt Metall berührungslos; Schaltabstand je nach Metall verschieden</td></tr>
+<tr><td>Kapazitiv</td><td>erkennt fast alle Stoffe, auch Flüssigkeiten und Granulate</td></tr>
+<tr><td>Optisch</td><td>Einweglichtschranke, Reflexionslichtschranke, Reflexionslichttaster</td></tr>
+<tr><td>Magnetisch (Reed)</td><td>Endlagenabfrage an Zylindern mit Magnetkolben</td></tr>
+<tr><td>Ultraschall</td><td>Abstandsmessung, auch bei transparenten Objekten</td></tr>
+<tr><td>Temperatur</td><td>Pt100 (100 Ω bei 0 °C), Thermoelement</td></tr>
+<tr><td>Drehgeber</td><td>inkremental (Impulse) oder absolut (Codewort)</td></tr>
+<tr><td>Anschluss (3-Leiter)</td><td>braun = +24 V, blau = 0 V, schwarz = Signal; PNP = plusschaltend</td></tr>
+</table>
+</div>
+<h3>Speicherprogrammierbare Steuerung (SPS, IEC 61131-3)</h3>
+<table>
+<tr><td><b>Operanden</b></td><td>Eingänge I (E), Ausgänge Q (A), Merker M, Zeiten (TON Einschaltverzögerung, TOF Ausschaltverzögerung, TP Impuls), Zähler (CTU vorwärts, CTD rückwärts)</td></tr>
+<tr><td><b>Sprachen</b></td><td>KOP (Kontaktplan, LD), FUP (Funktionsplan, FBD), ST (Strukturierter Text), AS (Ablaufsprache, SFC), AWL (veraltet)</td></tr>
+<tr><td><b>Speicher</b></td><td>SR-Glied: Setzen dominant; RS-Glied: Rücksetzen dominant (für sicherheitsrelevante Abschaltung)</td></tr>
+<tr><td><b>Flanken</b></td><td>positive Flanke (0 → 1), negative Flanke (1 → 0)</td></tr>
+</table>
+
+<!-- 16 -->
+<h2 class="pb">CNC-Technik (DIN 66025 / ISO 6983)</h2>
+<div class="two">
+<table>
+<tr><th>G-Befehl</th><th>Bedeutung</th></tr>
+<tr><td>G00</td><td>Eilgang (Positionieren)</td></tr>
+<tr><td>G01</td><td>Geradeninterpolation (Vorschub)</td></tr>
+<tr><td>G02</td><td>Kreis im Uhrzeigersinn</td></tr>
+<tr><td>G03</td><td>Kreis gegen den Uhrzeigersinn</td></tr>
+<tr><td>G04</td><td>Verweilzeit</td></tr>
+<tr><td>G17 / G18 / G19</td><td>Ebene XY / XZ / YZ</td></tr>
+<tr><td>G40</td><td>Werkzeugradiuskorrektur aus</td></tr>
+<tr><td>G41</td><td>Radiuskorrektur links von der Kontur</td></tr>
+<tr><td>G42</td><td>Radiuskorrektur rechts von der Kontur</td></tr>
+<tr><td>G53</td><td>Nullpunktverschiebung aufheben</td></tr>
+<tr><td>G54 – G59</td><td>einstellbare Nullpunktverschiebungen</td></tr>
+<tr><td>G90</td><td>Absolutmaß</td></tr>
+<tr><td>G91</td><td>Kettenmaß (inkremental)</td></tr>
+<tr><td>G94</td><td>Vorschub in mm/min</td></tr>
+<tr><td>G95</td><td>Vorschub in mm/U</td></tr>
+<tr><td>G96</td><td>konstante Schnittgeschwindigkeit</td></tr>
+<tr><td>G97</td><td>konstante Drehzahl</td></tr>
+</table>
+<table>
+<tr><th>M-Befehl</th><th>Bedeutung</th></tr>
+<tr><td>M00</td><td>programmierter Halt</td></tr>
+<tr><td>M01</td><td>wahlweiser Halt</td></tr>
+<tr><td>M02</td><td>Programmende</td></tr>
+<tr><td>M03</td><td>Spindel ein, Rechtslauf (im Uhrzeigersinn)</td></tr>
+<tr><td>M04</td><td>Spindel ein, Linkslauf</td></tr>
+<tr><td>M05</td><td>Spindel aus</td></tr>
+<tr><td>M06</td><td>Werkzeugwechsel</td></tr>
+<tr><td>M08</td><td>Kühlschmierstoff ein</td></tr>
+<tr><td>M09</td><td>Kühlschmierstoff aus</td></tr>
+<tr><td>M30</td><td>Programmende mit Rücksprung zum Anfang</td></tr>
+</table>
+<table>
+<tr><th>Adresse</th><th>Bedeutung</th></tr>
+<tr><td>N</td><td>Satznummer</td></tr>
+<tr><td>X, Y, Z</td><td>Koordinaten (Drehen: X meist als Durchmesser)</td></tr>
+<tr><td>I, J, K</td><td>Kreismittelpunkt (relativ zum Startpunkt) in X, Y, Z</td></tr>
+<tr><td>R</td><td>Radius (alternativ zu I, J, K)</td></tr>
+<tr><td>F</td><td>Vorschub</td></tr>
+<tr><td>S</td><td>Spindeldrehzahl oder v<sub>c</sub></td></tr>
+<tr><td>T</td><td>Werkzeug</td></tr>
+<tr><td>D</td><td>Korrekturspeicher</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Bezugspunkte</th><th>Bedeutung</th></tr>
+<tr><td>M</td><td>Maschinennullpunkt (vom Hersteller festgelegt)</td></tr>
+<tr><td>R</td><td>Referenzpunkt (zum Abgleich des Wegmesssystems)</td></tr>
+<tr><td>W</td><td>Werkstücknullpunkt (vom Programmierer festgelegt)</td></tr>
+<tr><td>F / E</td><td>Werkzeugträgerbezugspunkt / Werkzeugeinstellpunkt</td></tr>
+</table>
+<p><b>Koordinatensystem:</b> Rechte-Hand-Regel: Daumen = X, Zeigefinger = Y, Mittelfinger = Z. Die Z-Achse liegt immer in Richtung der Arbeitsspindel. Positive Richtung = Werkzeug entfernt sich vom Werkstück.</p>
+<p class="small">Die Befehle können je nach Steuerung (Siemens, Heidenhain, Fanuc …) etwas abweichen. Das Handbuch der Maschine hat Vorrang.</p>
+
+<!-- Arbeitsschutz -->
+<h2 class="pb">Arbeits- und Umweltschutz</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Rechtsgrundlagen (Auswahl)</th></tr>
+<tr><td>ArbSchG</td><td>Arbeitsschutzgesetz: Pflichten von Arbeitgeber und Beschäftigten, Gefährdungsbeurteilung</td></tr>
+<tr><td>BetrSichV</td><td>Betriebssicherheitsverordnung: sichere Bereitstellung und Prüfung von Arbeitsmitteln</td></tr>
+<tr><td>GefStoffV</td><td>Gefahrstoffverordnung</td></tr>
+<tr><td>ArbStättV</td><td>Arbeitsstättenverordnung (Räume, Licht, Fluchtwege)</td></tr>
+<tr><td>JArbSchG</td><td>Jugendarbeitsschutzgesetz (unter 18 Jahren)</td></tr>
+<tr><td>DGUV</td><td>Vorschriften und Regeln der Berufsgenossenschaften</td></tr>
+<tr><td>Maschinen</td><td>EU-Maschinenverordnung 2023/1230 (gilt ab 20.01.2027, löst die Maschinenrichtlinie 2006/42/EG ab); CE-Kennzeichnung</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Rangfolge der Schutzmaßnahmen (STOP)</th></tr>
+<tr><td>S – Substitution</td><td>Gefahr beseitigen, weniger gefährliches Verfahren oder Stoff</td></tr>
+<tr><td>T – Technisch</td><td>Schutzhauben, Absaugung, Lichtgitter, Zweihandschaltung</td></tr>
+<tr><td>O – Organisatorisch</td><td>Unterweisung, Betriebsanweisung, Zugangsregelung, Pausen</td></tr>
+<tr><td>P – Persönlich</td><td>persönliche Schutzausrüstung (PSA) – letztes Mittel</td></tr>
+<tr><th colspan="2">Gefährdungsbeurteilung – Ablauf</th></tr>
+<tr><td colspan="2">Arbeitsbereiche festlegen → Gefährdungen ermitteln → beurteilen → Maßnahmen festlegen → umsetzen → Wirksamkeit prüfen → dokumentieren und fortschreiben</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Persönliche Schutzausrüstung</th></tr>
+<tr><td>Gehörschutz</td><td>ab 80 dB(A) bereitstellen, ab 85 dB(A) tragen (Pflicht); unter dem Gehörschutz höchstens 85 dB(A) (LärmVibrationsArbSchV; die EU-Richtlinie nennt 87 dB(A))</td></tr>
+<tr><td>Sicherheitsschuhe</td><td>Zehenschutzkappe; S1 antistatisch, S2 + wasserabweisend, S3 + durchtrittsicher</td></tr>
+<tr><td>Schutzbrille / Gesichtsschutz</td><td>Spanen, Schleifen, Chemikalien; beim Schweißen Schutzfilter mit passender Schutzstufe</td></tr>
+<tr><td>Atemschutz</td><td>FFP1, FFP2, FFP3 (steigende Schutzwirkung), Schweißrauchabsaugung bevorzugen</td></tr>
+<tr><td>Handschuhe</td><td><b>Nicht</b> an Maschinen mit drehenden Teilen (Bohren, Drehen, Fräsen) – Einzugsgefahr</td></tr>
+<tr><td>Kleidung</td><td>eng anliegend, keine Ringe, Ketten, Uhren; lange Haare zusammenbinden</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Gefahrstoff-Piktogramme (GHS / CLP)</th></tr>
+<tr><td>GHS01</td><td>explodierende Bombe – explosiv</td></tr>
+<tr><td>GHS02</td><td>Flamme – entzündbar</td></tr>
+<tr><td>GHS03</td><td>Flamme über Kreis – oxidierend (brandfördernd)</td></tr>
+<tr><td>GHS04</td><td>Gasflasche – Gas unter Druck</td></tr>
+<tr><td>GHS05</td><td>Ätzwirkung – ätzend</td></tr>
+<tr><td>GHS06</td><td>Totenkopf – akut giftig</td></tr>
+<tr><td>GHS07</td><td>Ausrufezeichen – reizend, gesundheitsschädlich</td></tr>
+<tr><td>GHS08</td><td>Gesundheitsgefahr – krebserzeugend, Organschäden</td></tr>
+<tr><td>GHS09</td><td>Umwelt – gewässergefährdend</td></tr>
+<tr><td colspan="2" class="small">Signalwörter „Gefahr“ (stärker) und „Achtung“; H-Sätze = Gefahrenhinweise, P-Sätze = Sicherheitshinweise; Sicherheitsdatenblatt mit 16 Abschnitten</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th>Brandklasse</th><th>Brennstoff</th><th>Löschmittel (Beispiele)</th></tr>
+<tr><td>A</td><td>feste Stoffe (Holz, Papier, Textil)</td><td>Wasser, Schaum, ABC-Pulver</td></tr>
+<tr><td>B</td><td>flüssige Stoffe (Benzin, Öl, Lacke)</td><td>Schaum, CO₂, Pulver</td></tr>
+<tr><td>C</td><td>Gase (Acetylen, Propan)</td><td>Pulver; Gaszufuhr absperren</td></tr>
+<tr><td>D</td><td>Metalle (Magnesium-, Aluminiumspäne)</td><td>Metallbrandpulver, trockener Sand – <b>kein Wasser</b></td></tr>
+<tr><td>F</td><td>Speiseöle und -fette</td><td>Fettbrandlöscher</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Lasten anschlagen</th></tr>
+<tr><td>Kraft je Strang</td><td class="f">F<sub>S</sub> = F<sub>G</sub> / (n·cos β)</td></tr>
+<tr><td colspan="2" class="small">β = Neigungswinkel zur Senkrechten, n = tragende Stränge (bei 3 oder 4 Strängen nur 2 tragend ansetzen); β möglichst ≤ 45°, höchstens 60°</td></tr>
+<tr><th colspan="2">Notfall</th></tr>
+<tr><td>Notruf</td><td>112 – Wo? Was ist passiert? Wie viele Verletzte? Welche Verletzungen? Warten auf Rückfragen!</td></tr>
+<tr><td>Hautschutz</td><td>Hautschutzplan: schützen, reinigen, pflegen (Kühlschmierstoffe)</td></tr>
+<tr><td>Umweltschutz</td><td>Späne, Altöl, Emulsion, Lösemittel getrennt sammeln und fachgerecht entsorgen</td></tr>
+</table>
+</div>
+
+<!-- Instandhaltung -->
+<h2 class="pb">Instandhaltung</h2>
+<div class="two">
+<table>
+<tr><th colspan="2">Grundmaßnahmen (DIN 31051)</th></tr>
+<tr><td>Wartung</td><td>Abbau des Abnutzungsvorrats verzögern: reinigen, schmieren, nachstellen, Betriebsstoffe ergänzen</td></tr>
+<tr><td>Inspektion</td><td>Istzustand feststellen und beurteilen: prüfen, messen, Ursachen erkennen</td></tr>
+<tr><td>Instandsetzung</td><td>Funktionsfähigkeit wiederherstellen: reparieren, Teile austauschen</td></tr>
+<tr><td>Verbesserung</td><td>Zuverlässigkeit, Instandhaltbarkeit oder Sicherheit steigern</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Strategien</th></tr>
+<tr><td>Ausfallbedingt (reaktiv)</td><td>erst nach dem Ausfall reparieren</td></tr>
+<tr><td>Vorbeugend (periodisch)</td><td>nach festen Zeit- oder Betriebsstundenintervallen</td></tr>
+<tr><td>Zustandsorientiert</td><td>nach gemessenem Zustand (Schwingung, Temperatur, Ölanalyse, Thermografie)</td></tr>
+<tr><td>Vorausschauend (predictive)</td><td>Ausfallzeitpunkt aus Daten vorhersagen</td></tr>
+<tr><td>TPM</td><td>Total Productive Maintenance: Bediener übernehmen einfache Wartung</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Kennzahlen</th></tr>
+<tr><td>Mittlere Betriebszeit zwischen Ausfällen</td><td class="f">MTBF = Betriebszeit / Anzahl Ausfälle</td></tr>
+<tr><td>Mittlere Reparaturzeit</td><td class="f">MTTR = Reparaturzeit / Anzahl Ausfälle</td></tr>
+<tr><td>Verfügbarkeit</td><td class="f">V = MTBF / (MTBF + MTTR)</td></tr>
+<tr><td>Gesamtanlageneffektivität</td><td class="f">OEE = Verfügbarkeit · Leistungsgrad · Qualitätsrate</td></tr>
+<tr><td>Badewannenkurve</td><td>Frühausfälle → Zufallsausfälle (konstant) → Verschleißausfälle</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Schmierstoffe</th></tr>
+<tr><td>Schmieröle</td><td>Viskositätsklassen ISO VG 10, 22, 32, 46, 68, 100, 150, 220 … (mm²/s bei 40 °C)</td></tr>
+<tr><td>Hydrauliköle</td><td>HL, HLP (mit Verschleißschutz), HVLP (temperaturunabhängiger)</td></tr>
+<tr><td>Schmierfette</td><td>Konsistenz NLGI 000 (fließend) bis 6 (sehr fest); Wälzlager meist NLGI 2</td></tr>
+<tr><td>Festschmierstoffe</td><td>Graphit, Molybdändisulfid (MoS₂), PTFE</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th colspan="2">Verschleiß</th></tr>
+<tr><td>Abrasion</td><td>Furchung durch harte Teilchen</td></tr>
+<tr><td>Adhäsion</td><td>Verschweißen und Abreißen (Fressen)</td></tr>
+<tr><td>Oberflächenzerrüttung</td><td>Ermüdung, Grübchen (Pittings) an Zahnrädern und Lagern</td></tr>
+<tr><td>Tribochemische Reaktion</td><td>Reaktionsschichten, Passungsrost</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Korrosion</th></tr>
+<tr><td>Arten</td><td>Flächenkorrosion, Lochfraß, Spaltkorrosion, Kontaktkorrosion, Spannungsrisskorrosion, interkristalline Korrosion</td></tr>
+<tr><td>Spannungsreihe</td><td>unedel → edel: Mg – Al – Zn – Fe – Ni – Sn – Pb – Cu – Ag – Au</td></tr>
+<tr><td>Kontaktkorrosion</td><td>bei Berührung zweier Metalle mit Feuchtigkeit löst sich das unedlere auf (z. B. Al an Edelstahl)</td></tr>
+<tr><td>Schutz</td><td>Beschichten, Verzinken, Opferanode, Werkstoffwahl, konstruktiv (keine Spalte, Wasser ablaufen lassen)</td></tr>
+</table>
+</div>
+
+<!-- Kosten -->
+<h2 class="pb">Kostenrechnung und Arbeitsplanung</h2>
+<h3>Zuschlagskalkulation</h3>
+<div class="two">
+<table>
+<tr><th>Schema</th><th class="c">Beispiel €</th></tr>
+<tr><td>Materialeinzelkosten (MEK)</td><td class="c">100,00</td></tr>
+<tr><td>+ Materialgemeinkosten (MGK, 10 % von MEK)</td><td class="c">10,00</td></tr>
+<tr><th>= Materialkosten (MK)</th><th class="c">110,00</th></tr>
+<tr><td>Fertigungslohnkosten (FLK)</td><td class="c">80,00</td></tr>
+<tr><td>+ Fertigungsgemeinkosten (FGK, 150 % von FLK)</td><td class="c">120,00</td></tr>
+<tr><th>= Fertigungskosten (FK)</th><th class="c">200,00</th></tr>
+<tr><th>Herstellkosten (HK = MK + FK)</th><th class="c">310,00</th></tr>
+<tr><td>+ Verwaltungs- und Vertriebsgemeinkosten (15 % von HK)</td><td class="c">46,50</td></tr>
+<tr><th>= Selbstkosten (SK)</th><th class="c">356,50</th></tr>
+<tr><td>+ Gewinn (10 % von SK)</td><td class="c">35,65</td></tr>
+<tr><th>= Nettoverkaufspreis (ohne Skonto / Rabatt)</th><th class="c">392,15</th></tr>
+<tr><td>+ Umsatzsteuer 19 %</td><td class="c">74,51</td></tr>
+<tr><th>= Bruttoverkaufspreis</th><th class="c">466,66</th></tr>
+</table>
+<div>
+<table>
+<tr><th colspan="2">Kostenbegriffe</th></tr>
+<tr><td>Einzelkosten</td><td>direkt einem Produkt zurechenbar (Material, Fertigungslohn)</td></tr>
+<tr><td>Gemeinkosten</td><td>nur über Zuschläge verteilbar (Miete, Verwaltung, Energie)</td></tr>
+<tr><td>Fixe Kosten</td><td>unabhängig von der Stückzahl</td></tr>
+<tr><td>Variable Kosten</td><td>steigen mit der Stückzahl</td></tr>
+<tr><td>Gesamtkosten</td><td class="f">K = K<sub>f</sub> + k<sub>v</sub>·x</td></tr>
+<tr><td>Deckungsbeitrag je Stück</td><td class="f">db = p − k<sub>v</sub></td></tr>
+<tr><td>Gewinnschwelle (Break-even)</td><td class="f">x = K<sub>f</sub> / (p − k<sub>v</sub>)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Maschinenstundensatz</th></tr>
+<tr><td>Formel</td><td class="f">MSS = Maschinenkosten pro Jahr / Laufzeit in h</td></tr>
+<tr><td>Kalk. Abschreibung</td><td class="f">A = (Anschaffungswert − Restwert) / Nutzungsdauer</td></tr>
+<tr><td>Kalk. Zinsen</td><td class="f">Z = Anschaffungswert / 2 · Zinssatz</td></tr>
+<tr><td>Raumkosten</td><td class="f">Fläche · Kosten je m²</td></tr>
+<tr><td>Energiekosten</td><td class="f">P · Auslastung · Laufzeit · Strompreis</td></tr>
+<tr><td>Instandhaltung</td><td>oft als % vom Anschaffungswert</td></tr>
+</table>
+</div>
+</div>
+<h3>Zeitermittlung (nach REFA)</h3>
+<table>
+<tr><td>Auftragszeit</td><td class="f">T = t<sub>r</sub> + m·t<sub>e</sub></td><td>t<sub>r</sub> = Rüstzeit, m = Stückzahl, t<sub>e</sub> = Zeit je Einheit</td></tr>
+<tr><td>Zeit je Einheit</td><td class="f">t<sub>e</sub> = t<sub>g</sub> + t<sub>v</sub> + t<sub>er</sub></td><td>Grundzeit + Verteilzeit + Erholungszeit</td></tr>
+<tr><td>Grundzeit</td><td class="f">t<sub>g</sub> = t<sub>t</sub> + t<sub>w</sub></td><td>Tätigkeitszeit + Wartezeit</td></tr>
+<tr><td>Maschine</td><td colspan="2">Hauptnutzungszeit t<sub>h</sub> (Maschine spant), Nebennutzungszeit t<sub>n</sub> (Spannen, Messen, Positionieren)</td></tr>
+<tr><td>Zinsrechnung</td><td class="f">Z = K·p·t / (100·360)</td><td>t in Tagen; Prozentwert W = G·p / 100</td></tr>
+</table>
+<h3>Arbeitsplan</h3>
+<p>Der Arbeitsplan enthält: Werkstück und Sachnummer, Werkstoff und Rohteilmaße, Arbeitsgänge in der richtigen Reihenfolge, Maschine bzw. Arbeitsplatz, Werkzeuge, Spannmittel, Prüfmittel, Schnittdaten sowie Vorgabezeiten (t<sub>r</sub>, t<sub>e</sub>).</p>
+
+<div class="note" style="margin-top:14px"><b>Hinweis:</b> Eigene Zusammenstellung ohne Gewähr, nur zum Lernen. Für Prüfungen ist nur das zugelassene Tabellenbuch erlaubt. Normen und Kennwerte vor dem Einsatz in der Praxis prüfen.</div>
+
+<script>
+(function(){var t=document.getElementById('toc');document.querySelectorAll('h2').forEach(function(h){var li=document.createElement('li');li.textContent=h.textContent.trim();t.appendChild(li);});})();
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<h2 class="pb">Stifte und Bolzen</h2>
+
+<h3>Stiftarten (Übersicht)</h3>
+<table>
+<tr><th>Stift</th><th>Norm</th><th>Merkmal</th><th>Bohrung</th></tr>
+<tr><td>Zylinderstift, ungehärtet</td><td>ISO 2338</td><td>Toleranz m6 oder h8; Lagesicherung, Fixieren</td><td>H7 gerieben</td></tr>
+<tr><td>Zylinderstift, gehärtet</td><td>ISO 8734</td><td>m6, gehärtet; Passstift im Vorrichtungsbau</td><td>H7</td></tr>
+<tr><td>Zylinderstift mit Innengewinde</td><td>ISO 8735 (gehärtet), ISO 8733</td><td>für Sacklöcher, mit Abziehschraube lösbar</td><td>H7</td></tr>
+<tr><td>Kegelstift</td><td>ISO 2339; mit Innengewinde ISO 8736</td><td>Kegel 1 : 50, Nenn-Ø am kleinen Ende; selbsthemmend, wiederholt genau</td><td>kegelig aufgerieben</td></tr>
+<tr><td>Spannstift (Spannhülse), schwer</td><td>ISO 8752</td><td>geschlitzt, federnd; keine Passbohrung nötig</td><td>H12 = Nenn-Ø</td></tr>
+<tr><td>Spannstift, leicht</td><td>ISO 13337</td><td>dünnwandig, geringere Scherkraft</td><td>H12</td></tr>
+<tr><td>Spiral-Spannstift</td><td>ISO 8750 (Regel), ISO 8748 (schwer)</td><td>gerollt, gleichmäßige Spannung, dämpfend</td><td>H12</td></tr>
+<tr><td>Kerbstifte</td><td>ISO 8739 … 8745</td><td>eingewalzte Kerben, halten durch Verformung</td><td>H11</td></tr>
+<tr><td>Bolzen ohne / mit Kopf</td><td>ISO 2340 / ISO 2341</td><td>Gelenkverbindung, mit Splintloch</td><td>Spielpassung (z. B. H11/h11)</td></tr>
+<tr><td>Splint</td><td>ISO 1234</td><td>sichert Bolzen und Kronenmuttern; Nenngröße = Splintloch-Ø</td><td>–</td></tr>
+</table>
+<p class="small">Zuordnung nach den genannten ISO-Normen (Fachwissen, vgl. Kapitel „Normteile: Maßtabellen“). Splint-Nenngrößen (mm): 0,6 – 0,8 – 1 – 1,2 – 1,6 – 2 – 2,5 – 3,2 – 4 – 5 – 6,3 – 8 – 10 – 13. Spannstift: Schlitz bei Querbelastung nicht in Kraftrichtung legen.</p>
+
+<h3>Spannstifte ISO 8752: Mindest-Abscherkraft (zweischnittig)</h3>
+<table>
+<tr><th>Nenn-Ø mm</th><th class="c">2</th><th class="c">2,5</th><th class="c">3</th><th class="c">4</th><th class="c">5</th><th class="c">6</th><th class="c">8</th><th class="c">10</th><th class="c">12</th></tr>
+<tr><td>F<sub>S</sub> min. kN</td><td class="c">2,8</td><td class="c">4,4</td><td class="c">6,3</td><td class="c">11,2</td><td class="c">17,5</td><td class="c">26,0</td><td class="c">42,8</td><td class="c">70,2</td><td class="c">104</td></tr>
+</table>
+<p class="small">Werte nach ISO 8752 (Federstahl, gehärtet), gerundet; Quelle: Hersteller-Vergleichstabelle (Spirol). Einschnittig etwa die Hälfte. Für Sicherheit gegen Abscheren einen Sicherheitsfaktor ansetzen.</p>
+
+<h3>Stiftverbindungen an Welle und Nabe</h3>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 360 150" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<rect x="40" y="25" width="120" height="100" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<rect x="60" y="45" width="80" height="60" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="95" y="15" width="10" height="120" fill="#ccc" stroke="#000"/>
+<text x="100" y="12" text-anchor="middle">d</text>
+<text x="66" y="80">D</text>
+<text x="44" y="142">D<tspan baseline-shift="sub" font-size="8">N</tspan> (Nabe außen)</text>
+<text x="20" y="80">Nabe</text>
+<circle cx="270" cy="75" r="45" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<circle cx="270" cy="75" r="28" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="270" cy="47" r="6" fill="#ccc" stroke="#000"/>
+<text x="282" y="44">Längsstift d, Länge l</text>
+<text x="255" y="80">Welle D</text>
+</svg>
+<figcaption>Links Querstift durch Welle und Nabe, rechts Längsstift in der Trennfuge</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Verbindung</th><th>Beanspruchung</th><th>Formel (M in N·mm)</th></tr>
+<tr><td rowspan="3">Querstift (zweischnittig)</td><td>Abscheren im Stift</td><td><span class="f">τ<sub>a</sub> = 4 · M / (π · d² · D)</span></td></tr>
+<tr><td>Pressung in der Welle (dreieckförmig verteilt)</td><td><span class="f">p<sub>W</sub> = 6 · M / (d · D²)</span></td></tr>
+<tr><td>Pressung in der Nabe (gleichmäßig angenommen)</td><td><span class="f">p<sub>N</sub> = 4 · M / (d · (D<sub>N</sub>² − D²))</span></td></tr>
+<tr><td rowspan="2">Längsstift</td><td>Abscheren in der Fuge</td><td><span class="f">τ<sub>a</sub> = 2 · M / (d · l · D)</span></td></tr>
+<tr><td>Pressung an Welle und Nabe</td><td><span class="f">p = 4 · M / (d · l · D)</span></td></tr>
+<tr><td>Kegelstift 1 : 50</td><td>Durchmesser am großen Ende</td><td><span class="f">d<sub>2</sub> = d<sub>1</sub> + l / 50</span></td></tr>
+</table>
+<p class="small">Herleitung aus dem Momentengleichgewicht (Kräftepaar am Wellenumfang); Lehrbuchformeln. Zulässige Spannungen aus Werkstoffkennwerten mit Sicherheit, bei wechselnder oder stoßartiger Last deutlich niedriger.</p>
+
+<h3>Bolzenverbindung (Gelenk mit Gabel und Stange)</h3>
+<table>
+<tr><th>Nachweis</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Flächenpressung Stange</td><td><span class="f">p = F / (d · t<sub>S</sub>)</span></td><td>t<sub>S</sub> = Stangenbreite</td></tr>
+<tr><td>Flächenpressung Gabel</td><td><span class="f">p = F / (2 · d · t<sub>G</sub>)</span></td><td>t<sub>G</sub> = Dicke einer Gabelwange</td></tr>
+<tr><td>Abscheren (zweischnittig)</td><td><span class="f">τ<sub>a</sub> = F / (2 · π · d² / 4)</span></td><td>Rechner „Abscherspannung“ mit n = 2</td></tr>
+<tr><td>Biegung, Bolzen mit Spiel in Gabel und Stange</td><td><span class="f">M<sub>b</sub> = F · (t<sub>S</sub> + 2 · t<sub>G</sub>) / 8</span>; <span class="f">σ<sub>b</sub> = M<sub>b</sub> / (π · d³ / 32)</span></td><td>ungünstigster Einbaufall; Bolzen in der Gabel eingespannt: M<sub>b</sub> = F · t<sub>S</sub> / 8</td></tr>
+</table>
+<p class="small">Annahme gleichmäßig verteilter Linienlasten (Lehrbuchmodell). Bei bewegten Gelenken die Flächenpressung wie bei Gleitlagern begrenzen (Kapitel „Welle-Nabe-Verbindungen, Gleitlager und Dichtungen“).</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>Querstift:</b> M = 50 N·m, Welle D = 25 mm, Stift d = 6 mm, Nabe D<sub>N</sub> = 45 mm.<br>
+<span class="f">τ<sub>a</sub> = 4 · 50 000/(π · 36 · 25) ≈ 70,7 N/mm²</span>; <span class="f">p<sub>W</sub> = 6 · 50 000/(6 · 625) = 80 N/mm²</span>; <span class="f">p<sub>N</sub> = 4 · 50 000/(6 · (2025 − 625)) ≈ 23,8 N/mm²</span>.<br>
+<b>Bolzen:</b> F = 10 kN, d = 16 mm, t<sub>S</sub> = 15 mm, t<sub>G</sub> = 10 mm.<br>
+Stange <span class="f">p = 10 000/(16 · 15) ≈ 41,7 N/mm²</span>; Gabel <span class="f">p = 10 000/(2 · 16 · 10) ≈ 31,3 N/mm²</span>; <span class="f">τ<sub>a</sub> = 10 000/(2 · 201,1) ≈ 24,9 N/mm²</span>; <span class="f">σ<sub>b</sub> = 4 · 10 000 · 35/(π · 4096) ≈ 109 N/mm²</span>.<br>
+<b>Kegelstift</b> 8 × 60: <span class="f">d<sub>2</sub> = 8 + 60/50 = 9,2 mm</span>.</p>

@@ -1,0 +1,52 @@
+<h2 class="pb">Schrauben: Festigkeitsklassen und Anziehmomente</h2>
+<p class="small">Gewindemaße, A<sub>s</sub>-Tabelle, Schlüsselweiten und die Faustformel M<sub>A</sub> ≈ 0,2·F<sub>V</sub>·d stehen im Kapitel „Maschinenelemente: Gewinde und Schrauben“. Hier: genauere Berechnung nach VDI 2230 (vereinfacht).</p>
+
+<h3>Festigkeitsklassen Stahlschrauben (ISO 898-1)</h3>
+<table>
+<tr><th>Klasse</th><th class="c">R<sub>m</sub> nominell N/mm²</th><th class="c">R<sub>m</sub> min. N/mm²</th><th class="c">R<sub>eL</sub> bzw. R<sub>p0,2</sub> min. N/mm²</th><th>Hinweis</th></tr>
+<tr><td>4.6</td><td class="c">400</td><td class="c">400</td><td class="c">240</td><td>unlegiert, untergeordnete Verbindungen</td></tr>
+<tr><td>5.6</td><td class="c">500</td><td class="c">500</td><td class="c">300</td><td></td></tr>
+<tr><td>8.8 (d ≤ 16 mm)</td><td class="c">800</td><td class="c">800</td><td class="c">640</td><td>vergütet, Standard im Maschinenbau</td></tr>
+<tr><td>8.8 (d &gt; 16 mm)</td><td class="c">800</td><td class="c">830</td><td class="c">660</td><td></td></tr>
+<tr><td>10.9</td><td class="c">1000</td><td class="c">1040</td><td class="c">940</td><td>vergütet, legiert</td></tr>
+<tr><td>12.9</td><td class="c">1200</td><td class="c">1220</td><td class="c">1100</td><td>höchste Klasse, empfindlich gegen Wasserstoffversprödung</td></tr>
+</table>
+<p class="small">Nach ISO 898-1, Werte aus Herstellerzusammenfassungen (Würth, Bossard). Kennzahl: erste Zahl · 100 = R<sub>m</sub> nominell, zweite Zahl · 10 = Streckgrenzenverhältnis in %. Für Berechnungen die Mindestwerte verwenden.</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erklärung</th></tr>
+<tr><td>Flankendurchmesser</td><td><span class="f">d<sub>2</sub> = d − 0,6495·P</span></td><td>metrisches ISO-Gewinde</td></tr>
+<tr><td>Kerndurchmesser Bolzen</td><td><span class="f">d<sub>3</sub> = d − 1,2269·P</span></td><td></td></tr>
+<tr><td>Spannungsquerschnitt</td><td><span class="f">A<sub>s</sub> = π/4·((d<sub>2</sub> + d<sub>3</sub>)/2)² = π/4·(d − 0,9382·P)²</span></td><td>M10: 58,0 mm²</td></tr>
+<tr><td>Montagevorspannkraft (zulässig)</td><td><span class="f">F<sub>M zul</sub> = A<sub>s</sub>·ν·R<sub>p0,2</sub> / √(1 + 3·[3/2·d<sub>2</sub>/d<sub>s</sub>·(P/(π·d<sub>2</sub>) + 1,155·µ<sub>G</sub>)]²)</span></td><td>d<sub>s</sub> = (d<sub>2</sub> + d<sub>3</sub>)/2; ν = Ausnutzung der Streckgrenze, üblich 0,9; berücksichtigt die Torsion beim Anziehen</td></tr>
+<tr><td>Anziehdrehmoment</td><td><span class="f">M<sub>A</sub> = F<sub>M</sub>·(0,16·P + 0,58·d<sub>2</sub>·µ<sub>G</sub> + µ<sub>K</sub>·D<sub>Km</sub>/2)</span></td><td>Steigungs-, Gewindereibungs- und Kopfreibungsanteil</td></tr>
+<tr><td>Reibungsdurchmesser Kopfauflage</td><td><span class="f">D<sub>Km</sub> = (d<sub>w</sub> + d<sub>h</sub>)/2</span></td><td>d<sub>w</sub> Auflagedurchmesser Kopf (≈ SW), d<sub>h</sub> Bohrung</td></tr>
+<tr><td>Losdrehmoment</td><td><span class="f">M<sub>L</sub> = F<sub>V</sub>·(−0,16·P + 0,58·d<sub>2</sub>·µ<sub>G</sub> + µ<sub>K</sub>·D<sub>Km</sub>/2)</span></td><td>kleiner als M<sub>A</sub>, weil die Steigung jetzt hilft</td></tr>
+<tr><td>Flächenpressung Kopfauflage</td><td><span class="f">p = F<sub>V</sub> / (π/4·(d<sub>w</sub>² − d<sub>h</sub>²))</span></td><td>muss unter der Grenzflächenpressung des Bauteilwerkstoffs bleiben, sonst Scheibe/Flanschkopf</td></tr>
+<tr><td>Wirksame Reibungszahl im Gewinde</td><td><span class="f">µ' = tan ρ' = µ / cos(β/2)</span></td><td>β = Flankenwinkel: metrisch 60° → µ' = 1,155·µ; Trapez 30° → µ' = 1,035·µ</td></tr>
+<tr><td>Gewindemoment (Bewegungsschraube)</td><td><span class="f">M<sub>G</sub> = F·d<sub>2</sub>/2·tan(φ + ρ')</span></td><td>tan φ = P<sub>h</sub>/(π·d<sub>2</sub>)</td></tr>
+<tr><td>Wirkungsgrad Heben</td><td><span class="f">η = tan φ / tan(φ + ρ')</span></td><td>selbsthemmend, wenn φ &lt; ρ'</td></tr>
+</table>
+
+<h3>Vorspannkräfte und Anziehdrehmomente (Schaftschrauben, µ<sub>G</sub> = µ<sub>K</sub> = 0,12, ν = 0,9)</h3>
+<table>
+<tr><th>Gewinde</th><th class="c">A<sub>s</sub> mm²</th><th class="c">D<sub>Km</sub> mm</th><th class="c">8.8: F<sub>M</sub> kN / M<sub>A</sub> N·m</th><th class="c">10.9: F<sub>M</sub> kN / M<sub>A</sub> N·m</th><th class="c">12.9: F<sub>M</sub> kN / M<sub>A</sub> N·m</th></tr>
+<tr><td>M6</td><td class="c">20,1</td><td class="c">8,3</td><td class="c">10,2 / 10</td><td class="c">15,0 / 15</td><td class="c">17,5 / 18</td></tr>
+<tr><td>M8</td><td class="c">36,6</td><td class="c">11,0</td><td class="c">18,6 / 25</td><td class="c">27,4 / 37</td><td class="c">32,0 / 44</td></tr>
+<tr><td>M10</td><td class="c">58,0</td><td class="c">13,5</td><td class="c">29,6 / 50</td><td class="c">43,5 / 73</td><td class="c">50,9 / 85</td></tr>
+<tr><td>M12</td><td class="c">84,3</td><td class="c">15,8</td><td class="c">43,1 / 85</td><td class="c">63,3 / 125</td><td class="c">74,1 / 147</td></tr>
+<tr><td>M16</td><td class="c">157</td><td class="c">20,8</td><td class="c">81,0 / 210</td><td class="c">119 / 308</td><td class="c">139 / 360</td></tr>
+<tr><td>M20</td><td class="c">245</td><td class="c">26,0</td><td class="c">131 / 423</td><td class="c">186 / 602</td><td class="c">218 / 704</td></tr>
+<tr><td>M24</td><td class="c">353</td><td class="c">31,0</td><td class="c">188 / 728</td><td class="c">268 / 1037</td><td class="c">313 / 1213</td></tr>
+</table>
+<p class="small">Eigene Berechnung mit den Formeln oben (R<sub>p0,2</sub>-Mindestwerte nach ISO 898-1; d<sub>w</sub> = Schlüsselweite ISO, d<sub>h</sub> = Durchgangsloch mittel). Richtwerte: Die Vorspannkräfte decken sich mit Herstellerangaben nach VDI 2230 (z. B. M12 8.8 bei µ = 0,08 / 0,14: 45,2 / 41,9 kN); die Anziehdrehmomente können wegen anderer Kopfauflage (D<sub>Km</sub>) einige Prozent abweichen. Reibungszahl hängt stark von Oberfläche und Schmierung ab (µ ≈ 0,08 … 0,16); bei kleinerem µ steigt die Vorspannkraft bei gleichem Moment stark an. Herstellerangaben haben Vorrang.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>1. Zylinderschraube M10 – 8.8, µ<sub>G</sub> = µ<sub>K</sub> = 0,12:</b> d<sub>2</sub> = 10 − 0,6495·1,5 = 9,026 mm; <span class="f">A<sub>s</sub> = π/4·(10 − 0,9382·1,5)² = 58,0 mm²</span>.<br>
+<span class="f">F<sub>M zul</sub> = 58,0·0,9·640 / √(1 + 3·[1,5·9,026/8,593·(0,0529 + 0,1386)]²) ≈ 29,6 kN</span>.<br>
+D<sub>Km</sub> = (16 + 11)/2 = 13,5 mm: <span class="f">M<sub>A</sub> = 29 600·(0,24 + 0,628 + 0,81) N·mm ≈ 49,7 N·m</span>; Losdrehmoment <span class="f">M<sub>L</sub> = 29 600·(−0,24 + 0,628 + 0,81) ≈ 35,5 N·m</span>.<br>
+Flächenpressung unter dem Kopf: <span class="f">p = 29 600 / (π/4·(16² − 11²)) ≈ 279 N/mm²</span>.</p>
+<p><b>2. Trapezgewindespindel Tr 24×5:</b> d<sub>2</sub> = 21,5 mm, µ = 0,1, F = 10 kN.<br>
+<span class="f">φ = arctan(5/(π·21,5)) = 4,23°</span>; <span class="f">ρ' = arctan(0,1/cos 15°) = 5,91°</span>; <span class="f">η = tan 4,23° / tan 10,14° ≈ 0,41</span> (selbsthemmend, da φ &lt; ρ').<br>
+<span class="f">M<sub>G</sub> = 10 000·21,5/2·tan 10,14° ≈ 19,2 N·m</span>.</p>

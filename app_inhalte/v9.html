@@ -1,0 +1,72 @@
+<h2 class="pb">Materialwirtschaft und Logistik</h2>
+<p>Ziel der Materialwirtschaft: das richtige Material in der richtigen Menge und Qualität zur richtigen Zeit am richtigen Ort – bei möglichst geringer Kapitalbindung. Die optimale Bestellmenge (Andler) steht im Kapitel „Arbeitsplanung und Zeitwirtschaft“; sie gilt für Bestell- und Fertigungslose gleichermaßen.</p>
+
+<h3>ABC-Analyse (Wertanalyse des Verbrauchs)</h3>
+<p>Vorgehen: Jahresverbrauchswert je Artikel = Menge · Preis; absteigend sortieren; Anteile und kumulierte Anteile bilden; Klassen bilden. Typisch ist: wenige Artikel machen den Großteil des Wertes aus.</p>
+<table>
+<tr><th class="c">Rang</th><th>Artikel</th><th class="c">Menge/Jahr</th><th class="c">Preis €</th><th class="c">Wert €</th><th class="c">Anteil</th><th class="c">kumuliert</th><th class="c">Klasse</th></tr>
+<tr><td class="c">1</td><td>Antriebswellen</td><td class="c">1 100</td><td class="c">120,00</td><td class="c">132 000</td><td class="c">40,7 %</td><td class="c">40,7 %</td><td class="c">A</td></tr>
+<tr><td class="c">2</td><td>Lagergehäuse</td><td class="c">370</td><td class="c">300,00</td><td class="c">111 000</td><td class="c">34,2 %</td><td class="c">74,9 %</td><td class="c">A</td></tr>
+<tr><td class="c">3</td><td>Bleche</td><td class="c">2 500</td><td class="c">12,00</td><td class="c">30 000</td><td class="c">9,2 %</td><td class="c">84,1 %</td><td class="c">B</td></tr>
+<tr><td class="c">4</td><td>Getriebemotoren</td><td class="c">40</td><td class="c">450,00</td><td class="c">18 000</td><td class="c">5,5 %</td><td class="c">89,7 %</td><td class="c">B</td></tr>
+<tr><td class="c">5</td><td>Zahnräder</td><td class="c">600</td><td class="c">18,00</td><td class="c">10 800</td><td class="c">3,3 %</td><td class="c">93,0 %</td><td class="c">B</td></tr>
+<tr><td class="c">6</td><td>Dichtungen</td><td class="c">8 000</td><td class="c">0,90</td><td class="c">7 200</td><td class="c">2,2 %</td><td class="c">95,2 %</td><td class="c">C</td></tr>
+<tr><td class="c">7</td><td>Kabel</td><td class="c">2 000</td><td class="c">3,20</td><td class="c">6 400</td><td class="c">2,0 %</td><td class="c">97,2 %</td><td class="c">C</td></tr>
+<tr><td class="c">8</td><td>Schrauben M8</td><td class="c">50 000</td><td class="c">0,08</td><td class="c">4 000</td><td class="c">1,2 %</td><td class="c">98,4 %</td><td class="c">C</td></tr>
+<tr><td class="c">9</td><td>Federn</td><td class="c">6 000</td><td class="c">0,60</td><td class="c">3 600</td><td class="c">1,1 %</td><td class="c">99,5 %</td><td class="c">C</td></tr>
+<tr><td class="c">10</td><td>Scheiben</td><td class="c">30 000</td><td class="c">0,05</td><td class="c">1 500</td><td class="c">0,5 %</td><td class="c">100 %</td><td class="c">C</td></tr>
+<tr><th colspan="4">Summe</th><th class="c">324 500</th><th class="c">100 %</th><th colspan="2"></th></tr>
+</table>
+<p class="small">Ergebnis: A = 20 % der Artikel mit 75 % des Wertes, B = 30 % mit 18 %, C = 50 % mit 7 %. Die Klassengrenzen legt jeder Betrieb selbst fest (häufig genannt A ≈ 70 – 80 % des Wertes). A-Teile: genaue Bedarfsermittlung, häufige kleine Bestellungen, Preisverhandlung, enge Bestandsüberwachung. C-Teile: vereinfachte Verfahren, große Mengen, Rahmenverträge, Kanban, Lieferanten-Konsignationslager.</p>
+
+<h3>XYZ-Analyse (Verbrauchsschwankung)</h3>
+<table>
+<tr><th>Klasse</th><th>Verbrauch</th><th>Variationskoeffizient V = s / x̄ (Beispielgrenzen)</th><th>Folgerung</th></tr>
+<tr><td>X</td><td>gleichmäßig, gut vorhersagbar</td><td class="c">bis ca. 25 %</td><td>Just-in-time, fertigungssynchrone Beschaffung</td></tr>
+<tr><td>Y</td><td>schwankend, Trend oder Saison</td><td class="c">ca. 25 – 50 %</td><td>Vorratshaltung mit Prognose</td></tr>
+<tr><td>Z</td><td>unregelmäßig, sporadisch</td><td class="c">über ca. 50 %</td><td>Einzelbeschaffung im Bedarfsfall</td></tr>
+</table>
+<p class="small">Für die XYZ-Grenzen gibt es keine Norm; die Werte sind Beispiele. Kombiniert mit ABC entsteht eine 9-Felder-Matrix: AX-Teile eignen sich besonders für Just-in-time, CZ-Teile für einfache Verfahren mit großzügigem Sicherheitsbestand.</p>
+
+<h3>Bestandsarten und Bestellverfahren</h3>
+<div class="two">
+<table>
+<tr><th>Größe</th><th>Formel</th></tr>
+<tr><td>Sicherheitsbestand (Zeitpuffer)</td><td class="f">SB = d · t<sub>Sicherheit</sub></td></tr>
+<tr><td>Sicherheitsbestand (Höchstverbrauch)</td><td class="f">SB = (d<sub>max</sub> − d) · WBZ</td></tr>
+<tr><td>Sicherheitsbestand (statistisch)</td><td class="f">SB = z · σ<sub>d</sub> · √WBZ</td></tr>
+<tr><td>Meldebestand</td><td class="f">MB = d · WBZ + SB</td></tr>
+<tr><td>Höchstbestand</td><td class="f">HB = SB + Q</td></tr>
+<tr><td>Ø Lagerbestand</td><td class="f">Ø B = SB + Q / 2 &nbsp;bzw.&nbsp; (AB + 12 Monatsendbestände) / 13</td></tr>
+<tr><td>Bestellmenge Rhythmusverfahren</td><td class="f">Q = HB − B<sub>Prüftermin</sub> + d · WBZ</td></tr>
+<tr><td>Reichweite</td><td class="f">RW = Bestand / d</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Sicherheitsfaktor z (Normalverteilung, einseitig)</th></tr>
+<tr><th>Servicegrad α</th><th class="c">z</th></tr>
+<tr><td>90 %</td><td class="c">1,28</td></tr>
+<tr><td>95 %</td><td class="c">1,645</td></tr>
+<tr><td>97,5 %</td><td class="c">1,96</td></tr>
+<tr><td>99 %</td><td class="c">2,33</td></tr>
+<tr><td>99,9 %</td><td class="c">3,09</td></tr>
+<tr><td colspan="2" class="small">z-Werte aus der Standardnormalverteilung (vgl. Kapitel „Statistische Prozesslenkung“).</td></tr>
+</table>
+</div>
+<p class="small">d Verbrauch je Tag, WBZ Wiederbeschaffungszeit (Bestellung bis Verfügbarkeit, inkl. Prüfung und Einlagerung), Q Bestellmenge. <b>Bestellpunktverfahren:</b> Bestellung, sobald der Meldebestand erreicht ist (feste Menge, variabler Zeitpunkt). <b>Bestellrhythmusverfahren:</b> Bestellung in festen Abständen, Menge füllt auf den Höchstbestand auf (fester Zeitpunkt, variable Menge).</p>
+<p><b>Beispiel:</b> d = 40 Stück/Tag, WBZ = 10 Tage, d<sub>max</sub> = 60 Stück/Tag, Q = 1 000 Stück.<br>
+SB = (60 − 40) · 10 = <b>200 Stück</b>; MB = 40 · 10 + 200 = <b>600 Stück</b>; HB = 200 + 1 000 = <b>1 200 Stück</b>; Ø B = 200 + 500 = <b>700 Stück</b>.<br>
+Statistisch mit σ<sub>d</sub> = 8 Stück/Tag und α = 95 %: SB = 1,645 · 8 · √10 ≈ <b>42 Stück</b> – deutlich weniger, wenn der Verbrauch nur zufällig schwankt.<br>
+Rhythmusverfahren: Am Prüftermin sind 750 Stück am Lager → Q = 1 200 − 750 + 40 · 10 = <b>850 Stück</b>.</p>
+
+<h3>Lagerkennzahlen</h3>
+<table>
+<tr><th>Kennzahl</th><th>Formel</th><th>Deutung</th></tr>
+<tr><td>Lagerumschlagshäufigkeit</td><td class="f">LU = Jahresverbrauch / Ø Lagerbestand</td><td>beide in Stück oder beide in € (zu Einstandspreisen)</td></tr>
+<tr><td>Ø Lagerdauer</td><td class="f">LD = 360 / LU</td><td>Tage, die ein Teil im Mittel lagert</td></tr>
+<tr><td>Lagerzinssatz</td><td class="f">LZ = Jahreszins · LD / 360</td><td>Zinsanteil, bezogen auf den Verbrauchswert</td></tr>
+<tr><td>Lagerhaltungskostensatz</td><td class="f">Lagerkosten / Ø Lagerwert · 100 %</td><td>Kosten für Raum, Personal, Schwund, Versicherung und Zinsen; oft 20 – 30 % (Richtwert)</td></tr>
+<tr><td>Servicegrad α</td><td class="f">sofort erfüllte Bedarfsfälle / alle Bedarfsfälle · 100 %</td><td>ereignisbezogen; β-Servicegrad mengenbezogen</td></tr>
+</table>
+<p><b>Beispiel:</b> Jahresverbrauch 14 400 Stück (40 Stück an 360 Tagen), Ø Bestand 700 Stück → LU = <b>20,6</b>; LD = 360 / 20,57 = <b>17,5 Tage</b>. Bei 9 % Marktzins: LZ = 9 · 17,5 / 360 = <b>0,44 %</b>. Mit 20 €/Stück: 0,44 % von 288 000 € Verbrauchswert = 1 260 € Zinskosten – genauso viel wie 9 % auf den Ø Lagerwert von 14 000 €.<br>
+Servicegrad: 480 von 500 Anforderungen sofort bedient → <b>96 %</b>.</p>
+<p class="small">Eigene Zusammenstellung nach Lehrbuchstandard; Lagerzinssatz und Lagerdauer mit 360 Tagen (kaufmännisch) wie in gängigen Kursunterlagen. Alle Zahlen frei gewählt und mit Python nachgerechnet (scripts/b9_calc.py).</p>

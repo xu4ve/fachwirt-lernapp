@@ -1,0 +1,30 @@
+<h2 class="pb">Fördertechnik, Instandhaltungsstrategien und Regelkreis</h2>
+<h3>Stetig- und Unstetigförderer</h3>
+<table>
+<tr><th>Art</th><th>Beispiele</th><th>Vorteil</th><th>Nachteil</th></tr>
+<tr><td>Stetigförderer</td><td>Band-, Rollen-, Kettenförderer</td><td>hoher, gleichmäßiger Durchsatz, gut automatisierbar</td><td>fester Weg, versperrt Fläche</td></tr>
+<tr><td>Unstetigförderer</td><td>Stapler, Kran, fahrerloses Transportsystem (FTS)</td><td>flexibel in Weg und Fördergut</td><td>Leerfahrten, Fahrpersonal oder Steuerung nötig</td></tr>
+</table>
+<h3>Instandhaltung (DIN 31051)</h3>
+<p>Grundmaßnahmen: <b>Wartung</b> (Abnutzung verzögern), <b>Inspektion</b> (Zustand feststellen), <b>Instandsetzung</b> (Funktion wiederherstellen), <b>Verbesserung</b>. Der <b>Abnutzungsvorrat</b> ist die Reserve, die bis zur Abnutzungsgrenze verbraucht werden kann.</p>
+<table>
+<tr><th>Strategie</th><th>Wann wird gehandelt?</th><th>geeignet für</th></tr>
+<tr><td>ausfallorientiert (reaktiv)</td><td>nach dem Ausfall</td><td>unkritische, redundante Teile</td></tr>
+<tr><td>zeit- oder leistungsabhängig (präventiv)</td><td>nach festem Intervall</td><td>sicherheitsrelevante Teile mit bekanntem Verschleiß</td></tr>
+<tr><td>zustandsorientiert</td><td>wenn die Inspektion den Bedarf zeigt</td><td>teure Teile mit messbarem Verschleiß</td></tr>
+<tr><td>vorausschauend (prädiktiv)</td><td>Prognose aus laufend erfassten Daten</td><td>vernetzte Schlüsselanlagen</td></tr>
+</table>
+<h3>Selbsthaltung</h3>
+<p><span class="f">Q = (S1 ∨ Q) ∧ S0</span> – S1 Ein-Taster (Schließer), S0 Aus-Taster (Öffner, liefert unbetätigt 1). Q hält sich selbst, „Aus“ hat Vorrang. Der Öffner schaltet auch bei Drahtbruch ab.</p>
+<h3>Regelkreis</h3>
+<table>
+<tr><th>Größe</th><th>Zeichen</th><th>Bedeutung</th></tr>
+<tr><td>Führungsgröße</td><td>w</td><td>Sollwert</td></tr>
+<tr><td>Regelgröße</td><td>x</td><td>Istwert</td></tr>
+<tr><td>Regeldifferenz</td><td>e = w − x</td><td>Abweichung, Eingang des Reglers</td></tr>
+<tr><td>Stellgröße</td><td>y</td><td>wirkt auf das Stellglied</td></tr>
+<tr><td>Störgröße</td><td>z</td><td>äußere Einwirkung</td></tr>
+</table>
+<p>Die <b>Regelstrecke</b> ist der Teil der Anlage, in dem die Regelgröße beeinflusst wird. Roboterprogrammierung: Teach-in speichert angefahrene Punkte, Playback zeichnet die von Hand geführte Bahn auf, Offline-Programmierung entsteht am Rechner.</p>
+<h3>Drosselung eines Zylinders</h3>
+<p>Ein Drosselrückschlagventil drosselt nur in einer Richtung. <b>Primärdrosselung</b> (Zulauf) drosselt die zuströmende, <b>Sekundärdrosselung</b> (Ablauf, in der Pneumatik Abluftdrosselung) die abströmende Seite. Die Sekundärdrosselung spannt den Kolben ein: gleichmäßige Bewegung auch bei wechselnder oder ziehender Last.</p>

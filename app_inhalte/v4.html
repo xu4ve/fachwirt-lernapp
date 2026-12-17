@@ -1,0 +1,75 @@
+<h2 class="pb">Kalkulation und Investitionsrechnung</h2>
+<p>Vertiefung für Techniker, Meister und Fachwirte. Das Grundschema der Zuschlagskalkulation bis zum Bruttoverkaufspreis, Kostenbegriffe und die Gewinnschwelle stehen im Kapitel „Kostenrechnung und Arbeitsplanung“.</p>
+
+<h3>Maschinenstundensatz</h3>
+<table>
+<tr><th>Kostenart (je Jahr)</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Kalkulatorische Abschreibung</td><td class="f">A = (W − R) / n</td><td>W Wiederbeschaffungswert (kalkulatorisch, nicht Anschaffungswert der Bilanz), R Restwert, n Nutzungsdauer</td></tr>
+<tr><td>Kalkulatorische Zinsen</td><td class="f">Z = W / 2 · p / 100 %</td><td>im Mittel ist der halbe Wert gebunden; mit Restwert auch (W + R) / 2</td></tr>
+<tr><td>Raumkosten</td><td class="f">K<sub>R</sub> = A<sub>Fläche</sub> · k · 12</td><td>k in €/(m² · Monat), Fläche inkl. Bedien- und Lagerfläche</td></tr>
+<tr><td>Energiekosten</td><td class="f">K<sub>E</sub> = P · Auslastung · T<sub>L</sub> · k<sub>E</sub></td><td>P Anschlussleistung, Auslastung als Dezimalzahl, T<sub>L</sub> Laufzeit h/Jahr</td></tr>
+<tr><td>Instandhaltung</td><td class="f">K<sub>I</sub> = W · p<sub>I</sub> / 100 %</td><td>p<sub>I</sub> oft wenige Prozent vom Wiederbeschaffungswert (Erfahrungswert)</td></tr>
+<tr><th>Maschinenstundensatz</th><th class="f">MSS = (A + Z + K<sub>R</sub> + K<sub>E</sub> + K<sub>I</sub>) / T<sub>L</sub></th><th>€/h; T<sub>L</sub> = geplante Laufzeit (nicht Anwesenheitszeit)</th></tr>
+</table>
+<p><b>Beispiel:</b> CNC-Drehmaschine W = 250 000 €, R = 10 000 €, n = 8 Jahre, Zinssatz 6 %, 20 m² zu 8 €/(m² · Monat), 15 kW bei 60 % Auslastung und 0,25 €/kWh, Instandhaltung 2 % von W, T<sub>L</sub> = 1600 h.<br>
+A = 240 000 / 8 = 30 000 €; Z = 125 000 · 0,06 = 7 500 €; K<sub>R</sub> = 1 920 €; K<sub>E</sub> = 15 · 0,6 · 1600 · 0,25 = 3 600 €; K<sub>I</sub> = 5 000 € → Summe 48 020 € → <b>MSS ≈ 30,01 €/h</b>.</p>
+
+<h3>Zuschlagskalkulation mit Maschinenstundensatz bis zum Listenpreis</h3>
+<div class="two">
+<table>
+<tr><th>Schritt</th><th>Rechnung</th></tr>
+<tr><td>Materialkosten</td><td class="f">MK = MEK · (1 + MGK% / 100)</td></tr>
+<tr><td>Fertigungskosten</td><td class="f">FK = FLK · (1 + RFGK% / 100) + MSS · t<sub>Masch</sub></td></tr>
+<tr><td>Herstellkosten</td><td class="f">HK = MK + FK (+ Sondereinzelkosten Fertigung)</td></tr>
+<tr><td>Selbstkosten</td><td class="f">SK = HK · (1 + VwVtGK% / 100) (+ SEK Vertrieb)</td></tr>
+<tr><td>Barverkaufspreis</td><td class="f">BVP = SK · (1 + Gewinn% / 100)</td></tr>
+<tr><td>Zielverkaufspreis</td><td class="f">ZVP = BVP / (1 − Skonto% / 100)</td></tr>
+<tr><td>Listenverkaufspreis netto</td><td class="f">LVP = ZVP / (1 − Rabatt% / 100)</td></tr>
+<tr><td>Zuschlagssatz</td><td class="f">Zuschlag % = Gemeinkosten / Zuschlagsbasis · 100 %</td></tr>
+<tr><td colspan="2" class="small">RFGK = Rest-Fertigungsgemeinkosten (ohne die Maschinenkosten, die über den MSS verrechnet werden). Skonto und Rabatt werden „im Hundert“ gerechnet, weil sie vom höheren Preis abgezogen werden.</td></tr>
+</table>
+<table>
+<tr><th>Beispiel</th><th class="c">€</th></tr>
+<tr><td>MEK 100 € + 10 % MGK</td><td class="c">110,00</td></tr>
+<tr><td>FLK 80 € + 150 % FGK</td><td class="c">200,00</td></tr>
+<tr><th>Herstellkosten</th><th class="c">310,00</th></tr>
+<tr><td>+ 15 % VwVtGK</td><td class="c">46,50</td></tr>
+<tr><th>Selbstkosten</th><th class="c">356,50</th></tr>
+<tr><td>+ 10 % Gewinn</td><td class="c">35,65</td></tr>
+<tr><th>Barverkaufspreis</th><th class="c">392,15</th></tr>
+<tr><td>+ 2 % Skonto (im Hundert)</td><td class="c">8,00</td></tr>
+<tr><th>Zielverkaufspreis</th><th class="c">400,15</th></tr>
+<tr><td>+ 10 % Rabatt (im Hundert)</td><td class="c">44,46</td></tr>
+<tr><th>Listenverkaufspreis netto</th><th class="c">444,61</th></tr>
+</table>
+</div>
+
+<h3>Deckungsbeitragsrechnung und Kostenvergleich</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Deckungsbeitrag je Stück</td><td class="f">db = p − k<sub>v</sub></td><td>Beitrag zur Deckung der Fixkosten</td></tr>
+<tr><td>Betriebsergebnis</td><td class="f">G = (p − k<sub>v</sub>) · x − K<sub>f</sub></td><td>G = 0 ergibt die Gewinnschwelle</td></tr>
+<tr><td>Relativer Deckungsbeitrag</td><td class="f">db<sub>rel</sub> = (p − k<sub>v</sub>) · 60 / t<sub>Engpass</sub></td><td>€ je Stunde Engpasszeit (t in min/Stück); bei Engpass Produkte nach db<sub>rel</sub> reihen</td></tr>
+<tr><td>Kritische Menge</td><td class="f">x<sub>krit</sub> = (K<sub>f2</sub> − K<sub>f1</sub>) / (k<sub>v1</sub> − k<sub>v2</sub>)</td><td>ab dieser Menge ist das Verfahren mit höheren Fixkosten und niedrigeren variablen Kosten günstiger</td></tr>
+<tr><td>Preisuntergrenze kurzfristig</td><td class="f">p<sub>min</sub> = k<sub>v</sub></td><td>langfristig: p<sub>min</sub> = Selbstkosten je Stück</td></tr>
+</table>
+<p><b>Beispiel:</b> p = 25 €, k<sub>v</sub> = 15 €, K<sub>f</sub> = 50 000 €, x = 6000 Stück → G = 10 · 6000 − 50 000 = <b>10 000 €</b> (Gewinnschwelle 5000 Stück).<br>
+<b>Engpass:</b> Produkt A db = 10 € bei 15 min → 40 €/h; Produkt B db = 18 € bei 30 min → 36 €/h → A zuerst einplanen, obwohl sein db kleiner ist.<br>
+<b>Verfahrensvergleich:</b> konventionell K<sub>f1</sub> = 2 000 €, k<sub>v1</sub> = 12 €/Stück; CNC K<sub>f2</sub> = 8 000 €, k<sub>v2</sub> = 6 €/Stück → x<sub>krit</sub> = 6 000 / 6 = <b>1000 Stück</b>; darüber ist CNC günstiger.</p>
+
+<h3>Investitionsrechnung</h3>
+<table>
+<tr><th>Verfahren</th><th>Formel</th><th>Entscheidung</th></tr>
+<tr><td>Amortisationszeit (statisch)</td><td class="f">t<sub>A</sub> = I / (G + A)</td><td>Rückfluss = Gewinn (bzw. Kostenersparnis) + Abschreibung; t<sub>A</sub> kleiner als Nutzungsdauer und Firmenvorgabe</td></tr>
+<tr><td>Rentabilität (statisch)</td><td class="f">R = G / ((I + L) / 2) · 100 %</td><td>größer als der geforderte Mindestzins; Varianten mit Gewinn vor Zinsen üblich</td></tr>
+<tr><td>Barwert</td><td class="f">K<sub>0</sub> = K<sub>n</sub> / (1 + i)<sup>n</sup></td><td>Wert einer späteren Zahlung heute</td></tr>
+<tr><td>Rentenbarwertfaktor</td><td class="f">RBF = ((1 + i)<sup>n</sup> − 1) / (i · (1 + i)<sup>n</sup>)</td><td>für gleich hohe jährliche Rückflüsse</td></tr>
+<tr><td>Kapitalwert</td><td class="f">C<sub>0</sub> = R · RBF − I (+ L / (1 + i)<sup>n</sup>)</td><td>C<sub>0</sub> &gt; 0: Investition verzinst sich besser als mit i</td></tr>
+<tr><td>Annuität</td><td class="f">A<sub>n</sub> = K<sub>0</sub> / RBF = K<sub>0</sub> · i · (1 + i)<sup>n</sup> / ((1 + i)<sup>n</sup> − 1)</td><td>gleich hohe Jahreszahlung für Zins und Tilgung</td></tr>
+<tr><td>Interner Zinsfuß</td><td class="f">i, bei dem C<sub>0</sub> = 0</td><td>nur numerisch bzw. durch Probieren bestimmbar</td></tr>
+</table>
+<p class="small">i als Dezimalzahl (6 % = 0,06). Die statischen Verfahren berücksichtigen den Zeitpunkt der Zahlungen nicht und eignen sich für den schnellen Vergleich; die dynamischen Verfahren (Barwert, Kapitalwert, Annuität) zinsen alle Zahlungen auf einen Zeitpunkt.</p>
+<p><b>Beispiele:</b> Investition 250 000 €, Gewinn 20 000 €/Jahr, Abschreibung 30 000 €/Jahr → t<sub>A</sub> = 250 000 / 50 000 = <b>5 Jahre</b>; Rentabilität mit Restwert 10 000 €: 20 000 / 130 000 ≈ <b>15,4 %</b>.<br>
+10 000 € in 5 Jahren bei 5 % sind heute K<sub>0</sub> = 10 000 / 1,05<sup>5</sup> ≈ <b>7 835 €</b> wert.<br>
+I = 100 000 €, Rückfluss 25 000 €/Jahr über 5 Jahre, i = 6 %: RBF = 4,2124 → C<sub>0</sub> = 105 309 − 100 000 ≈ <b>+5 309 €</b> → lohnend. Ein Kredit über 100 000 € zu 6 % auf 5 Jahre kostet eine Annuität von ≈ <b>23 740 €/Jahr</b>.</p>
+<p class="small">Formeln nach allgemeiner Kosten- und Investitionsrechnung (Lehrbuchstandard), alle Beispiele nachgerechnet; Prozentsätze in den Beispielen frei gewählt.</p>

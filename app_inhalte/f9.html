@@ -1,0 +1,80 @@
+<h2 class="pb">Funkenerosion (EDM): Senk- und Drahterodieren</h2>
+
+<h3>Prinzip</h3>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 380 140" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<rect x="10" y="10" width="170" height="120" fill="#e8f4ff" stroke="#000"/>
+<text x="16" y="24">Dielektrikum (Öl)</text>
+<rect x="70" y="30" width="50" height="45" fill="#ccc" stroke="#000"/><text x="74" y="56">Elektrode −</text>
+<rect x="30" y="90" width="130" height="35" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/><text x="60" y="113">Werkstück +</text>
+<path d="M66 75 L66 90 L124 90 L124 75" fill="none" stroke="#e33" stroke-dasharray="2,2"/>
+<text x="128" y="86" font-size="9">Funkenspalt s<tspan baseline-shift="sub" font-size="7">F</tspan></text>
+<rect x="200" y="10" width="170" height="120" fill="#e8f4ff" stroke="#000"/>
+<text x="206" y="24">deionisiertes Wasser</text>
+<line x1="285" y1="28" x2="285" y2="128" stroke="#a60" stroke-width="3"/>
+<rect x="215" y="55" width="140" height="45" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<rect x="282" y="55" width="6" height="45" fill="#fff" stroke="none"/>
+<text x="292" y="45">Draht (abwickelnd)</text>
+<text x="222" y="118">Schnittspalt b = d + 2·s<tspan baseline-shift="sub" font-size="7">F</tspan></text>
+</svg>
+<figcaption>Links Senkerodieren (formgebende Elektrode), rechts Drahterodieren (Draht schneidet wie eine Bandsäge)</figcaption>
+</figure>
+</div>
+<p>Zwischen Werkzeugelektrode und Werkstück liegt eine gepulste Gleichspannung, beide stehen in einem nicht leitenden Dielektrikum. Im engen Funkenspalt bricht die Isolation durch, ein Entladekanal entsteht, und die Temperatur schmilzt und verdampft an beiden Seiten winzige Mengen Werkstoff. In der Pause wird der Kanal entionisiert und das Dielektrikum spült die Partikel aus. Viele tausend Entladungen je Sekunde tragen so ab, ohne dass das Werkzeug das Werkstück berührt. Bearbeitbar ist jeder <b>elektrisch leitende</b> Werkstoff, unabhängig von der Härte (gehärteter Stahl, Hartmetall).</p>
+
+<h3>Verfahren im Vergleich</h3>
+<table>
+<tr><th>Merkmal</th><th>Senkerodieren</th><th>Drahterodieren</th></tr>
+<tr><td>Werkzeug</td><td>formgebende Elektrode (Negativ der Form), verschleißt</td><td>abwickelnder Draht, nur einmal benutzt</td></tr>
+<tr><td>Dielektrikum</td><td>Kohlenwasserstofföl (Erodieröl)</td><td>deionisiertes Wasser</td></tr>
+<tr><td>Werkzeugwerkstoff</td><td>Graphit (Schruppen, große Elektroden), Elektrolytkupfer (feine Oberflächen), Kupfer-Wolfram (Hartmetall, feine Konturen)</td><td>Messing CuZn35 – 37 (Standard), zinkbeschichtete Drähte (schneller), Molybdän/Wolfram für sehr dünne Drähte</td></tr>
+<tr><td>Draht-Ø</td><td>–</td><td>ca. 0,02 – 0,33 mm, Standard 0,25 mm</td></tr>
+<tr><td>Typische Teile</td><td>Gesenke, Spritzgießformen, Rippen, Sacklöcher, Gravuren</td><td>Schneidstempel und -platten, Profile, Durchbrüche (Startloch nötig), Zahnräder klein</td></tr>
+<tr><td>Abtrag / Leistung</td><td>Schruppen ca. 50 – 200 mm³/min, Schlichten ca. 1 – 20 mm³/min (Stahl)</td><td>Schnittleistung je nach Maschine und Draht bis ca. 250 mm²/min und mehr</td></tr>
+<tr><td>Oberfläche</td><td>bis R<sub>a</sub> &lt; 0,1 µm (Kupfer); mit Graphit meist nicht unter ca. 0,8 µm</td><td>nach mehreren Nachschnitten R<sub>a</sub> ≈ 0,2 – 0,4 µm</td></tr>
+<tr><td>Genauigkeit</td><td>einige µm bis 0,01 mm</td><td>bis ca. ± 2 – 5 µm, Spitzenmaschinen nahe ± 1 µm</td></tr>
+<tr><td>Werkstückhöhe</td><td>–</td><td>üblich bis ca. 300 mm</td></tr>
+</table>
+<p class="small">Werte nach Fraunhofer IPT (Studie Senkerodieren: Abtragsraten, R<sub>a</sub>), Springer-Studie 2026 (Graphit/Kupfer), GF Machining Solutions (Drahtvergleich, R<sub>a</sub> ≤ 0,25 µm), Fachpresse (250 mm²/min), Wikipedia EN (Drahtdurchmesser, Werkstückhöhe, Schnittspalt 0,335 mm bei 0,25-mm-Draht). Richtwerte, Maschinentechnologie beachten.</p>
+
+<h3>Einflussgrößen</h3>
+<table>
+<tr><th>Größe</th><th>Wirkung bei Vergrößerung</th></tr>
+<tr><td>Entladestrom i<sub>e</sub></td><td>mehr Abtrag, rauere Oberfläche, größerer Funkenspalt</td></tr>
+<tr><td>Impulsdauer t<sub>i</sub></td><td>größere Krater (rauer), beim Senken mit langen Impulsen geringerer relativer Verschleiß</td></tr>
+<tr><td>Pausendauer t<sub>0</sub></td><td>stabilerer Prozess, aber weniger Abtrag; zu kurz → Lichtbögen und Kurzschlüsse</td></tr>
+<tr><td>Leerlaufspannung</td><td>größerer Funkenspalt, bessere Spülung</td></tr>
+<tr><td>Spülung</td><td>entscheidend für Prozesssicherheit; Druck-, Saug- oder Bewegungsspülung</td></tr>
+<tr><td>Polarität</td><td>beeinflusst den Elektrodenverschleiß stark; Wahl nach Elektrodenwerkstoff und Impulsdauer aus der Herstellertechnologie</td></tr>
+</table>
+<p class="small">Qualitative Zusammenhänge (Fachwissen). Werkstoffbeeinflussung: unter der Oberfläche liegt eine dünne wieder erstarrte, harte und rissanfällige Schicht („weiße Schicht“); bei hoch beanspruchten Schneidkanten durch Nachschnitte oder Polieren entfernen.</p>
+
+<h3>Erodieroberfläche nach VDI 3400</h3>
+<table>
+<tr><th>VDI-Klasse Ch</th><th class="c">0</th><th class="c">12</th><th class="c">18</th><th class="c">21</th><th class="c">24</th><th class="c">27</th><th class="c">30</th><th class="c">33</th><th class="c">36</th><th class="c">39</th><th class="c">42</th><th class="c">45</th></tr>
+<tr><td>R<sub>a</sub> µm</td><td class="c">0,10</td><td class="c">0,40</td><td class="c">0,80</td><td class="c">1,12</td><td class="c">1,6</td><td class="c">2,2</td><td class="c">3,2</td><td class="c">4,5</td><td class="c">6,3</td><td class="c">8,9</td><td class="c">12,6</td><td class="c">18</td></tr>
+</table>
+<p class="small">Berechnet mit Ch = 20 · lg(R<sub>a</sub>/0,1 µm), gerundet; bestätigt an Herstellerangaben (Meusburger: VDI 22 ≙ 1,26 µm, VDI 24 ≙ 1,6 µm, VDI 27 ≙ 2,2 µm). Je 6 Klassen verdoppelt sich R<sub>a</sub>. Die Klassen werden auch für Texturen an Kunststoffformteilen verwendet.</p>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Einheiten / Hinweis</th></tr>
+<tr><td>Bearbeitungszeit Senken</td><td><span class="f">t = V / V<sub>W</sub></span></td><td>V in mm³, V<sub>W</sub> in mm³/min</td></tr>
+<tr><td>Relativer Elektrodenverschleiß</td><td><span class="f">ϑ = 100 % · V<sub>E</sub> / V<sub>W</sub></span></td><td>Graphit beim Schruppen meist unter ca. 1 %, beim Schlichten deutlich mehr (Richtwert)</td></tr>
+<tr><td>Untermaß Senkelektrode</td><td><span class="f">d<sub>E</sub> = d<sub>W</sub> − 2 · s<sub>F</sub></span></td><td>s<sub>F</sub> Schruppen ca. 0,1 – 0,5 mm, Schlichten ca. 0,01 – 0,05 mm (Richtwert); meist getrennte Schrupp- und Schlichtelektroden</td></tr>
+<tr><td>Schnittleistung Draht</td><td><span class="f">Q<sub>A</sub> = v<sub>f</sub> · H</span></td><td>Q<sub>A</sub> in mm²/min, v<sub>f</sub> in mm/min, H in mm</td></tr>
+<tr><td>Schneidzeit mit Nachschnitten</td><td><span class="f">t = L · (H / Q<sub>A</sub> + n<sub>N</sub> / v<sub>N</sub>)</span></td><td>L = Konturlänge, n<sub>N</sub> Nachschnitte mit mittlerem Vorschub v<sub>N</sub></td></tr>
+<tr><td>Schnittspalt</td><td><span class="f">b = d + 2 · s<sub>F</sub></span></td><td>Bahnkorrektur der Drahtmitte = b/2 (plus Aufmaß für Nachschnitte)</td></tr>
+<tr><td>Volumenabtrag Draht</td><td><span class="f">V<sub>W</sub> = Q<sub>A</sub> · b</span></td><td>mm³/min</td></tr>
+<tr><td>Energie einer Entladung</td><td><span class="f">W<sub>e</sub> = u<sub>e</sub> · i<sub>e</sub> · t<sub>e</sub> / 1000</span></td><td>W<sub>e</sub> in mJ, t<sub>e</sub> in µs</td></tr>
+<tr><td>Tastgrad</td><td><span class="f">τ = 100 % · t<sub>i</sub> / (t<sub>i</sub> + t<sub>0</sub>)</span></td><td>Anteil der Impulszeit an der Periode</td></tr>
+<tr><td>Impulsfrequenz</td><td><span class="f">f<sub>p</sub> = 1000 / (t<sub>i</sub> + t<sub>0</sub>)</span></td><td>f<sub>p</sub> in kHz, Zeiten in µs</td></tr>
+<tr><td>Oberflächenklasse</td><td><span class="f">Ch = 20 · lg(R<sub>a</sub> / 0,1 µm)</span></td><td>VDI 3400</td></tr>
+</table>
+<p class="small">Definitionsgleichungen und eigene Herleitungen. Die Drahtlänge einer Spule berechnet der Rechner „Drahtlänge einer Spule“ (Kapitel Schweißparameter) mit ρ ≈ 8,4 – 8,5 g/cm³ für Messing: 8 kg Ø 0,25 mm ≈ 19 km (deckt sich mit Literaturangabe).</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>Senken:</b> Tasche mit V = 12 000 mm³, Schruppen mit V<sub>W</sub> = 100 mm³/min: <span class="f">t = 120 min</span>. Elektrodenverschleiß 300 mm³: <span class="f">ϑ = 2,5 %</span>. Bohrung Ø 20 mit s<sub>F</sub> = 0,15 mm: Elektrode <span class="f">d<sub>E</sub> = 19,7 mm</span>.<br>
+<b>Draht:</b> Stempel 120 mm Umfang, H = 50 mm, Q<sub>A</sub> = 200 mm²/min → <span class="f">v<sub>f</sub> = 4 mm/min</span>; mit 3 Nachschnitten bei 10 mm/min: <span class="f">t = 120 · (0,25 + 0,3) = 66 min</span>. Draht 0,25 mm, s<sub>F</sub> = 0,04 mm: <span class="f">b = 0,33 mm</span>, Volumenabtrag <span class="f">V<sub>W</sub> = 200 · 0,33 = 66 mm³/min</span>.<br>
+<b>Generator:</b> u<sub>e</sub> = 25 V, i<sub>e</sub> = 20 A, t<sub>e</sub> = 50 µs: <span class="f">W<sub>e</sub> = 25 mJ</span>; mit t<sub>0</sub> = 25 µs: <span class="f">τ ≈ 66,7 %</span>, <span class="f">f<sub>p</sub> ≈ 13,3 kHz</span>.</p>

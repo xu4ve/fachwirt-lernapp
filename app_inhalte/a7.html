@@ -1,0 +1,63 @@
+<h2 class="pb">Hydraulik vertieft: Pumpen, Motoren, Zylinder</h2>
+<p>Grundformeln (Kolbenkraft, Volumenstrom, hydraulische Leistung, Rohrdurchmesser) und Schaltzeichen stehen im Kapitel „Fluidtechnik: Pneumatik und Hydraulik“. Hier folgen die Formeln für die Auslegung von Pumpe, Motor, Zylinder und Leitung.</p>
+
+<h3>Formelübersicht (Zahlenwertgleichungen)</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Einheiten</th></tr>
+<tr><td>Förderstrom Pumpe</td><td class="f">Q = V<sub>g</sub> · n · η<sub>vol</sub> / 1000</td><td>Q l/min, V<sub>g</sub> cm³ je Umdrehung, n 1/min</td></tr>
+<tr><td>Antriebsleistung Pumpe</td><td class="f">P<sub>an</sub> = p · Q / (600 · η<sub>ges</sub>)</td><td>P kW, p bar, Q l/min; η<sub>ges</sub> = η<sub>vol</sub> · η<sub>hm</sub></td></tr>
+<tr><td>Drehmoment Hydromotor</td><td class="f">M = V<sub>g</sub> · Δp · η<sub>hm</sub> / (20 · π)</td><td>M N·m, V<sub>g</sub> cm³, Δp bar</td></tr>
+<tr><td>Drehzahl Hydromotor</td><td class="f">n = 1000 · Q · η<sub>vol</sub> / V<sub>g</sub></td><td>n 1/min, Q l/min, V<sub>g</sub> cm³</td></tr>
+<tr><td>Flächenverhältnis</td><td class="f">φ = A<sub>K</sub> / A<sub>R</sub> = D² / (D² − d²)</td><td>A<sub>K</sub> Kolbenfläche, A<sub>R</sub> Ringfläche</td></tr>
+<tr><td>Geschwindigkeiten</td><td class="f">v<sub>ein</sub> = φ · v<sub>aus</sub></td><td>bei gleichem Pumpenstrom</td></tr>
+<tr><td>Rücklaufstrom beim Einfahren</td><td class="f">Q<sub>K</sub> = φ · Q<sub>P</sub></td><td>Rücklaufleitung und Filter danach auslegen</td></tr>
+<tr><td>Differentialschaltung (Eilgang)</td><td class="f">v = Q<sub>P</sub> / A<sub>St</sub>;  F = p · A<sub>St</sub></td><td>Ringseite auf Kolbenseite zurückgeführt; schnell, aber nur Stangenfläche wirkt</td></tr>
+<tr><td>Hubzeit</td><td class="f">t = 60 · π · D² · H / (4 · 10<sup>6</sup> · Q)</td><td>t s, D und H mm, Q l/min</td></tr>
+<tr><td>Reynoldszahl</td><td class="f">Re = 1000 · v · d / ν</td><td>v m/s, d mm, ν mm²/s; laminar unter Re ≈ 2300</td></tr>
+<tr><td>Rohrreibungszahl</td><td class="f">λ = 64 / Re (laminar)</td><td>turbulent höher, aus Diagramm</td></tr>
+<tr><td>Druckverlust gerades Rohr</td><td class="f">Δp = λ · l · ρ · v² / (200 · d)</td><td>Δp bar, l m, ρ kg/m³, v m/s, d mm</td></tr>
+<tr><td>Druckübersetzer</td><td class="f">p<sub>2</sub> = p<sub>1</sub> · (D<sub>1</sub> / D<sub>2</sub>)²</td><td>Reibung vernachlässigt</td></tr>
+<tr><td>Blasenspeicher, Nutzvolumen</td><td class="f">ΔV = V<sub>0</sub> · p<sub>0</sub> · (1/p<sub>1</sub> − 1/p<sub>2</sub>)</td><td>isotherm (langsam); Drücke absolut</td></tr>
+</table>
+<p class="small">Herleitung Motormoment: M = V<sub>g</sub> · Δp / (2π) mit V<sub>g</sub> in m³ und Δp in Pa; mit cm³ und bar ergibt sich der Faktor 1/(20 π). Druckverlustformel aus Darcy-Weisbach umgerechnet.</p>
+
+<h3>Beispiele</h3>
+<p><b>Pumpe und Antrieb:</b> Zahnradpumpe V<sub>g</sub> = 28 cm³, n = 1450 1/min, η<sub>vol</sub> = 0,93 → Q = 28 · 1450 · 0,93 / 1000 ≈ <b>37,8 l/min</b>. Bei p = 160 bar und η<sub>ges</sub> = 0,85: P<sub>an</sub> = 160 · 37,8 / (600 · 0,85) ≈ <b>11,8 kW</b> → nächster Normmotor 15 kW.<br>
+<b>Hydromotor:</b> V<sub>g</sub> = 50 cm³, Δp = 150 bar, η<sub>hm</sub> = 0,9 → M = 50 · 150 · 0,9 / (20 π) ≈ <b>107 N·m</b>; mit Q = 40 l/min und η<sub>vol</sub> = 0,95 → n = 1000 · 40 · 0,95 / 50 = <b>760 1/min</b>.<br>
+<b>Differentialzylinder 63/45, Hub 500 mm, Q<sub>P</sub> = 30 l/min:</b> A<sub>K</sub> = 31,2 cm², A<sub>St</sub> = 15,9 cm², A<sub>R</sub> = 15,3 cm², φ ≈ 2,04. v<sub>aus</sub> ≈ 0,16 m/s, v<sub>ein</sub> ≈ 0,33 m/s, Eilgang in Differentialschaltung ≈ 0,31 m/s. Beim Einfahren strömen ≈ <b>61 l/min</b> aus der Kolbenseite zurück. Hubzeit aus mit 20 l/min: t ≈ <b>4,7 s</b>.<br>
+<b>Leitung:</b> v = 4 m/s, d = 16 mm, HLP 46 bei 40 °C (ν = 46 mm²/s) → Re ≈ 1390 (laminar), λ = 64 / 1390 ≈ 0,046; je 5 m Rohr Δp = 0,046 · 5 · 870 · 16 / (200 · 16) ≈ <b>1,0 bar</b>. Kaltes Öl hat eine vielfach höhere Viskosität – der Druckverlust beim Kaltstart ist entsprechend größer.<br>
+<b>Druckübersetzer:</b> p<sub>1</sub> = 100 bar, D<sub>1</sub> = 80 mm, D<sub>2</sub> = 40 mm → p<sub>2</sub> = 100 · 4 = <b>400 bar</b>.<br>
+<b>Speicher:</b> V<sub>0</sub> = 10 l, Vorfülldruck p<sub>0</sub> = 90 bar, Arbeitsbereich 100 … 200 bar → ΔV = 10 · 90 · (1/100 − 1/200) = <b>4,5 l</b>.</p>
+<p class="small">Speicher: Faustregel Vorfülldruck p<sub>0</sub> ≈ 0,9 · p<sub>1</sub> (Richtwert, Herstellerangabe beachten). Bei schnellen Vorgängen gilt die adiabate Zustandsänderung (p · V<sup>1,4</sup> = konst.), das Nutzvolumen ist dann kleiner. Bei Drücken über ca. 50 bar ist der Unterschied zwischen Überdruck und absolutem Druck für eine Überschlagsrechnung klein.</p>
+
+<h3>Pumpenbauarten (Richtwerte)</h3>
+<table>
+<tr><th>Bauart</th><th>Verdrängung</th><th class="c">Druck bis ca. bar</th><th>Merkmale</th></tr>
+<tr><td>Außenzahnradpumpe</td><td>konstant</td><td class="c">250 – 300</td><td>einfach, robust, preiswert; lauter</td></tr>
+<tr><td>Innenzahnradpumpe</td><td>konstant</td><td class="c">300</td><td>leise, geringe Pulsation</td></tr>
+<tr><td>Flügelzellenpumpe</td><td>konstant oder verstellbar</td><td class="c">160 – 210</td><td>leise; verstellbar mit Nullhubregelung</td></tr>
+<tr><td>Axialkolbenpumpe (Schrägscheibe / Schrägachse)</td><td>konstant oder verstellbar</td><td class="c">350 – 450</td><td>hoher Wirkungsgrad, Regelung (Druck, Leistung, Load Sensing)</td></tr>
+<tr><td>Radialkolbenpumpe</td><td>meist konstant</td><td class="c">700</td><td>sehr hohe Drücke (Spannhydraulik, Pressen)</td></tr>
+</table>
+<p class="small">Druckangaben als grobe Richtwerte für Dauerdruck üblicher Industriebaureihen; je Hersteller und Baugröße deutlich verschieden. Wirkungsgrade Richtwerte: η<sub>vol</sub> 0,90 – 0,98, η<sub>ges</sub> 0,80 – 0,92.</p>
+
+<h3>Ventilgruppen</h3>
+<table>
+<tr><th>Gruppe</th><th>Beispiele</th><th>Aufgabe</th></tr>
+<tr><td>Wegeventile</td><td>4/3-Wegeventil mit Mittelstellung geschlossen, Umlauf (P-T) oder Schwimmstellung (A-B-T)</td><td>Richtung von Bewegung, Start, Stopp</td></tr>
+<tr><td>Druckventile</td><td>Druckbegrenzungsventil, Druckminderventil, Zuschaltventil</td><td>Höchstdruck sichern, Teildruck einstellen, Folgesteuerung</td></tr>
+<tr><td>Stromventile</td><td>Drossel, Drosselrückschlagventil, 2-Wege-Stromregelventil</td><td>Geschwindigkeit; Stromregelventil hält Q auch bei schwankender Last</td></tr>
+<tr><td>Sperrventile</td><td>Rückschlagventil, entsperrbares Rückschlagventil</td><td>Last halten, Fluss nur in einer Richtung</td></tr>
+<tr><td>Proportional- und Servoventile</td><td>elektrisch stufenlos angesteuert</td><td>stetige Regelung von Weg, Kraft, Geschwindigkeit</td></tr>
+</table>
+
+<h3>Hydraulikflüssigkeiten</h3>
+<table>
+<tr><th>Kurzzeichen</th><th>Art</th><th>Einsatz</th></tr>
+<tr><td>HL</td><td>Mineralöl mit Korrosions- und Alterungsschutz</td><td>einfache Anlagen, geringe Drücke</td></tr>
+<tr><td>HLP</td><td>HL + Verschleißschutz (DIN 51524-2)</td><td>Standard in der Industriehydraulik</td></tr>
+<tr><td>HVLP</td><td>HLP mit verbessertem Viskositäts-Temperatur-Verhalten (DIN 51524-3)</td><td>stark wechselnde Temperaturen, Mobilhydraulik im Freien</td></tr>
+<tr><td>HFA, HFC, HFD</td><td>schwer entflammbar (Öl-in-Wasser, Wasser-Glykol, wasserfrei synthetisch)</td><td>Bergbau, Gießereien, Druckguss</td></tr>
+<tr><td>HEES, HETG</td><td>biologisch schnell abbaubar (Ester, pflanzliche Öle)</td><td>Land-, Forst-, Wasserbau</td></tr>
+</table>
+<p class="small">Viskositätsklasse nach ISO 3448: die Zahl ist die mittlere kinematische Viskosität bei 40 °C in mm²/s (±10 %), z. B. ISO VG 46 = 41,4 – 50,6 mm²/s. Häufig: VG 32, 46, 68. Eigene Zusammenstellung, Formeln hergeleitet und nachgerechnet.</p>

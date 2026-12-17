@@ -1,0 +1,193 @@
+<h2 class="pb">GRAFCET (IEC 60848)</h2>
+<p class="small">Die Kurztabelle zu GRAFCET steht im Kapitel „Fluidtechnik“. Dieses Kapitel ergänzt Schreibweisen, Aktionsarten, Verzweigungen, die Schaltregeln und ein vollständiges Beispiel. GRAFCET beschreibt das <b>Verhalten</b> einer Steuerung (was soll wann passieren), unabhängig davon, ob sie pneumatisch, elektrisch oder mit SPS umgesetzt wird. Die SPS-Sprache AS/SFC (IEC 61131-3) ist ähnlich aufgebaut, aber nicht identisch.</p>
+
+<h3>Grundelemente</h3>
+<div class="figs f3">
+<figure class="w3"><svg viewBox="0 0 300 92"><g class="s">
+<rect x="10" y="8" width="22" height="22"/><text x="18" y="23">1</text>
+<rect class="t" x="7" y="5" width="28" height="28"/>
+<text x="2" y="46">Anfangsschritt</text>
+<rect x="72" y="8" width="22" height="22"/><text x="80" y="23">3</text>
+<text x="66" y="46">Schritt X3</text>
+<line x1="83" y1="30" x2="83" y2="70"/><line class="b" x1="75" y1="56" x2="91" y2="56"/>
+<text x="95" y="59">B1 · ¬B2</text><text x="60" y="82">Transition mit Bedingung</text>
+<rect x="160" y="8" width="22" height="22"/><text x="168" y="23">4</text>
+<line x1="182" y1="19" x2="196" y2="19"/><rect x="196" y="11" width="36" height="16"/><text x="201" y="22">2M1</text>
+<text x="160" y="46">Schritt mit Aktion</text>
+<line x1="171" y1="54" x2="171" y2="76"/><line x1="160" y1="70" x2="182" y2="70"/>
+<line x1="250" y1="12" x2="250" y2="58"/><path class="t" d="M250 58 L247 50 M250 58 L253 50"/>
+<text x="256" y="30">Wirkrichtung</text><text x="256" y="40">oben → unten</text>
+<text x="186" y="74">(Pfeil nur bei</text><text x="186" y="83">Rückführung nach oben)</text>
+</g></svg>Darstellung der Grundelemente (eigene Skizze)</figure>
+</div>
+<table>
+<tr><th>Element</th><th>Darstellung</th><th>Bedeutung</th></tr>
+<tr><td>Schritt</td><td>Quadrat mit Nummer</td><td>Zustand der Steuerung; aktiv oder inaktiv. Schrittvariable X<i>n</i> (z. B. X3 = 1, solange Schritt 3 aktiv ist)</td></tr>
+<tr><td>Anfangsschritt</td><td>doppelt umrandetes Quadrat</td><td>beim Einschalten bzw. Initialisieren ohne Bedingung aktiv</td></tr>
+<tr><td>Leerschritt</td><td>Schritt ohne Aktionskasten</td><td>Warten, z. B. auf eine Bedingung oder Zeit</td></tr>
+<tr><td>Transition</td><td>Querstrich auf der Wirkverbindung</td><td>Übergang zwischen Schritten; rechts steht die Weiterschaltbedingung (Transitionsbedingung), links optional der Name in Klammern, z. B. (T2)</td></tr>
+<tr><td>Wirkverbindung</td><td>senkrechte Linie</td><td>verbindet Schritte und Transitionen; Schritte und Transitionen wechseln sich immer ab</td></tr>
+<tr><td>Aktion</td><td>Rechteck rechts neben dem Schritt</td><td>was im Schritt ausgegeben wird (Ausgang, Merker, Zähler); mehrere Aktionen neben- oder untereinander</td></tr>
+<tr><td>Makroschritt</td><td>Quadrat mit „M“ und Nummer, waagerechte Doppelstriche oben und unten</td><td>steht für eine eigene, ausgelagerte Schrittfolge (Gliederung großer Abläufe)</td></tr>
+<tr><td>Einschließender Schritt</td><td>Schritt mit Kennzeichnung des eingeschlossenen Teil-GRAFCETs</td><td>aktiviert beim Aktivwerden einen Teil-GRAFCET; wird er inaktiv, werden die eingeschlossenen Schritte zurückgesetzt (z. B. Betriebsart Automatik)</td></tr>
+<tr><td>Zwangssteuerung</td><td>Aktionskasten mit Doppelrahmen, z. B. G2{INIT} oder G2{*}</td><td>setzt einen Teil-GRAFCET in eine bestimmte Situation (Anfangssituation, Einfrieren); typisch für NOT-Halt und Betriebsarten</td></tr>
+</table>
+<p class="small">Zusammengefasst nach IEC 60848 / EN 60848 (Fachwissen, abgeglichen mit der deutschsprachigen Wikipedia-Seite „GRAFCET“). Die Norm unterscheidet Struktur (Schritte, Transitionen, Verbindungen) und Wirkungsteil (Bedingungen, Aktionen).</p>
+
+<h3>Schreibweise von Transitionsbedingungen</h3>
+<table>
+<tr><th>Schreibweise</th><th>Bedeutung</th><th>Beispiel</th></tr>
+<tr><td class="c">a · b &nbsp;oder&nbsp; a * b</td><td>UND</td><td>S1 · 1B1: Start gedrückt und Zylinder 1A eingefahren</td></tr>
+<tr><td class="c">a + b</td><td>ODER</td><td>S1 + S2</td></tr>
+<tr><td class="c">a mit Überstrich (hier ¬a)</td><td>NICHT</td><td>¬B3: kein Teil vorhanden</td></tr>
+<tr><td class="c">↑a &nbsp;/&nbsp; ↓a</td><td>steigende bzw. fallende Flanke</td><td>↑S1: nur der Moment des Drückens zählt</td></tr>
+<tr><td class="c">t<sub>1</sub>/a</td><td>Einschaltverzögerung: wahr, wenn a seit t<sub>1</sub> ununterbrochen 1 ist</td><td>3s/X4: Schritt 4 ist seit 3 s aktiv (Wartezeit)</td></tr>
+<tr><td class="c">a/t<sub>2</sub></td><td>Ausschaltverzögerung: bleibt t<sub>2</sub> nach dem Abfall von a wahr</td><td>B1/2s</td></tr>
+<tr><td class="c">t<sub>1</sub>/a/t<sub>2</sub></td><td>beides kombiniert</td><td>1s/B1/2s</td></tr>
+<tr><td class="c">X5</td><td>Schrittvariable als Bedingung</td><td>Verriegelung zwischen zwei Teil-GRAFCETs</td></tr>
+<tr><td class="c">C &gt; 9 &nbsp;bzw.&nbsp; [C = 10]</td><td>Vergleich (boolesches Ergebnis)</td><td>Zählerstand erreicht</td></tr>
+<tr><td class="c">1</td><td>immer wahr</td><td>Transition schaltet sofort, wenn der vorige Schritt aktiv ist</td></tr>
+</table>
+<p class="small">Rangfolge: NICHT vor UND vor ODER; Klammern verwenden, wenn anders gemeint. Eine Zeitbedingung auf eine Schrittvariable (t/X<i>n</i>) ersetzt im GRAFCET den eigenen Zeitbaustein.</p>
+
+<h3>Aktionsarten</h3>
+<div class="figs f3">
+<figure class="w3"><svg viewBox="0 0 300 120"><g class="s">
+<rect x="6" y="20" width="18" height="18"/><text x="12" y="33">2</text><line x1="24" y1="29" x2="34" y2="29"/><rect x="34" y="21" width="30" height="16"/><text x="40" y="32">1M1</text>
+<text x="4" y="58">kontinuierlich</text><text x="4" y="67">(solange X2 = 1)</text>
+<rect x="80" y="20" width="18" height="18"/><text x="86" y="33">3</text><line x1="98" y1="29" x2="108" y2="29"/><rect x="108" y="21" width="30" height="16"/><text x="114" y="32">2M1</text>
+<line x1="123" y1="21" x2="123" y2="10"/><text x="126" y="12">B5</text>
+<text x="78" y="58">bedingt (nur wenn</text><text x="78" y="67">zusätzlich B5 = 1)</text>
+<rect x="160" y="20" width="18" height="18"/><text x="166" y="33">4</text><line x1="178" y1="29" x2="188" y2="29"/><rect x="188" y="21" width="34" height="16"/><text x="192" y="32">P1</text>
+<line x1="205" y1="21" x2="205" y2="10"/><text x="208" y="12">2s/X4</text>
+<text x="158" y="58">verzögert (2 s nach</text><text x="158" y="67">Aktivieren von X4)</text>
+<rect x="240" y="20" width="18" height="18"/><text x="246" y="33">5</text><line x1="258" y1="29" x2="266" y2="29"/><rect x="266" y="21" width="30" height="16"/><text x="268" y="32">H1:=1</text>
+<line x1="262" y1="44" x2="262" y2="30"/><path class="t" d="M262 29 L259 35 M262 29 L265 35"/>
+<text x="238" y="58">gespeichert bei</text><text x="238" y="67">Aktivierung (↑)</text>
+<rect x="6" y="80" width="18" height="18"/><text x="12" y="93">6</text><line x1="24" y1="89" x2="34" y2="89"/><rect x="34" y="81" width="30" height="16"/><text x="36" y="92">H1:=0</text>
+<line x1="30" y1="81" x2="30" y2="95"/><path class="t" d="M30 96 L27 90 M30 96 L33 90"/>
+<text x="70" y="88">gespeichert bei Deaktivierung (↓)</text>
+<rect x="160" y="80" width="18" height="18"/><text x="166" y="93">7</text><line x1="178" y1="89" x2="188" y2="89"/><rect x="188" y="81" width="40" height="16"/><text x="191" y="92">C:=C+1</text>
+<line x1="208" y1="81" x2="208" y2="70"/><text x="211" y="74">↑B2</text>
+<text x="232" y="88">bei Ereignis</text><text x="232" y="97">(je Flanke B2)</text>
+</g></svg>Aktionsarten in GRAFCET (eigene Skizze, vereinfacht)</figure>
+</div>
+<table>
+<tr><th>Aktion</th><th>Wirkung</th><th>Ausgang nach Verlassen des Schritts</th><th>früher (DIN 40719-6)</th></tr>
+<tr><td>kontinuierlich wirkend</td><td>Variable = 1, solange der Schritt aktiv ist</td><td>wird 0</td><td class="c">N</td></tr>
+<tr><td>bedingt (Zuweisungsbedingung)</td><td>Variable = 1, solange Schritt aktiv <b>und</b> Bedingung wahr</td><td>wird 0</td><td class="c">C</td></tr>
+<tr><td>verzögert</td><td>Zuweisungsbedingung t/X<i>n</i>: Variable wird erst nach Ablauf der Zeit 1</td><td>wird 0</td><td class="c">D</td></tr>
+<tr><td>zeitbegrenzt</td><td>Zuweisungsbedingung mit negierter Zeit: Variable nur in den ersten t Sekunden 1</td><td>wird 0</td><td class="c">L</td></tr>
+<tr><td>gespeichert bei Aktivierung</td><td>Zuweisung (z. B. 1M1 := 1) einmal beim Aktivwerden; Pfeil nach oben</td><td>bleibt, bis eine andere Aktion sie ändert</td><td class="c">S</td></tr>
+<tr><td>gespeichert bei Deaktivierung</td><td>Zuweisung beim Verlassen des Schritts; Pfeil nach unten</td><td>bleibt gespeichert</td><td class="c">–</td></tr>
+<tr><td>gespeichert bei Ereignis</td><td>Zuweisung bei jeder Flanke des Ereignisses, solange der Schritt aktiv ist (z. B. Zähler C := C + 1 bei ↑B2)</td><td>bleibt gespeichert</td><td class="c">–</td></tr>
+</table>
+<p class="small">Gespeicherte Ausgänge müssen an anderer Stelle ausdrücklich zurückgesetzt werden (… := 0), sonst bleiben sie stehen – auch bei NOT-Halt. Für Ventile mit Federrückstellung (monostabil) passt meist die kontinuierliche Aktion, für Impulsventile (bistabil) je eine Aktion für beide Spulen.</p>
+
+<h3>Verzweigungen</h3>
+<div class="figs f3">
+<figure class="w2"><svg viewBox="0 0 200 130"><g class="s">
+<rect x="40" y="4" width="20" height="20"/><text x="47" y="18">2</text>
+<line x1="50" y1="24" x2="50" y2="34"/><line x1="20" y1="34" x2="80" y2="34"/>
+<line x1="20" y1="34" x2="20" y2="56"/><line x1="80" y1="34" x2="80" y2="56"/>
+<line class="b" x1="13" y1="45" x2="27" y2="45"/><text x="29" y="48">a</text>
+<line class="b" x1="73" y1="45" x2="87" y2="45"/><text x="89" y="48">¬a · b</text>
+<rect x="10" y="56" width="20" height="20"/><text x="17" y="70">3</text>
+<rect x="70" y="56" width="20" height="20"/><text x="77" y="70">5</text>
+<line x1="20" y1="76" x2="20" y2="104"/><line x1="80" y1="76" x2="80" y2="104"/>
+<line class="b" x1="13" y1="90" x2="27" y2="90"/><text x="29" y="93">c</text>
+<line class="b" x1="73" y1="90" x2="87" y2="90"/><text x="89" y="93">d</text>
+<line x1="20" y1="104" x2="80" y2="104"/><line x1="50" y1="104" x2="50" y2="112"/>
+<rect x="40" y="112" width="20" height="16"/><text x="47" y="124">6</text>
+<text x="120" y="40">Alternative</text><text x="120" y="50">(ODER):</text><text x="120" y="60">einfache Linie,</text><text x="120" y="70">Bedingungen</text><text x="120" y="80">unter dem Strich,</text><text x="120" y="90">gegenseitig</text><text x="120" y="100">ausschließen</text>
+</g></svg>Alternativverzweigung (eigene Skizze)</figure>
+<figure><svg viewBox="0 0 110 130"><g class="s">
+<rect x="45" y="4" width="20" height="20"/><text x="52" y="18">2</text>
+<line x1="55" y1="24" x2="55" y2="38"/><line class="b" x1="47" y1="32" x2="63" y2="32"/><text x="66" y="35">a</text>
+<line x1="20" y1="38" x2="90" y2="38"/><line x1="20" y1="41" x2="90" y2="41"/>
+<line x1="30" y1="41" x2="30" y2="52"/><line x1="80" y1="41" x2="80" y2="52"/>
+<rect x="20" y="52" width="20" height="20"/><text x="27" y="66">3</text>
+<rect x="70" y="52" width="20" height="20"/><text x="77" y="66">5</text>
+<line x1="30" y1="72" x2="30" y2="90"/><line x1="80" y1="72" x2="80" y2="90"/>
+<line x1="20" y1="90" x2="90" y2="90"/><line x1="20" y1="93" x2="90" y2="93"/>
+<line x1="55" y1="93" x2="55" y2="112"/><line class="b" x1="47" y1="102" x2="63" y2="102"/><text x="66" y="105">b</text>
+<rect x="45" y="112" width="20" height="16"/><text x="52" y="124">7</text>
+</g></svg>Parallelverzweigung: Doppellinie</figure>
+</div>
+<table>
+<tr><th>Merkmal</th><th>Alternativverzweigung (ODER)</th><th>Parallelverzweigung (UND)</th></tr>
+<tr><td>Linie</td><td>einfache waagerechte Linie</td><td>waagerechte Doppellinie</td></tr>
+<tr><td>Lage der Transitionen</td><td>je Zweig eine Transition <b>unter</b> der Verzweigung und eine <b>über</b> der Zusammenführung</td><td>eine gemeinsame Transition <b>über</b> der Verzweigung und eine <b>unter</b> der Zusammenführung</td></tr>
+<tr><td>Ablauf</td><td>genau ein Zweig wird aktiv</td><td>alle Zweige werden gleichzeitig aktiv und laufen unabhängig</td></tr>
+<tr><td>Zusammenführung</td><td>der aktive Zweig führt weiter</td><td>Synchronisation: erst wenn alle letzten Schritte aktiv sind <b>und</b> die Bedingung wahr ist</td></tr>
+<tr><td>Hinweis</td><td>Bedingungen gegenseitig ausschließen (z. B. a und ¬a · b), sonst werden beide Zweige aktiv</td><td>letzte Schritte der Zweige sind oft Leerschritte (Warten auf den anderen Zweig)</td></tr>
+</table>
+<p class="small">Weitere Strukturen: Sprung (Überspringen von Schritten über eine Alternativverzweigung), Rückführung/Schleife (Pfeil nach oben, z. B. „wiederholen, bis Zähler = n“).</p>
+
+<h3>Schaltregeln (Entwicklungsregeln)</h3>
+<table>
+<tr><th class="c">Regel</th><th>Inhalt (sinngemäß)</th></tr>
+<tr><td class="c">1</td><td>Anfangssituation: Beim Start sind genau die Anfangsschritte aktiv.</td></tr>
+<tr><td class="c">2</td><td>Eine Transition ist <b>freigegeben</b>, wenn alle unmittelbar vorangehenden Schritte aktiv sind. Sie <b>schaltet</b>, wenn sie freigegeben und ihre Bedingung wahr ist.</td></tr>
+<tr><td class="c">3</td><td>Beim Schalten werden alle nachfolgenden Schritte aktiviert und alle vorangehenden deaktiviert (gleichzeitig).</td></tr>
+<tr><td class="c">4</td><td>Mehrere schaltfähige Transitionen schalten gleichzeitig.</td></tr>
+<tr><td class="c">5</td><td>Wird ein Schritt gleichzeitig aktiviert und deaktiviert, bleibt er aktiv.</td></tr>
+</table>
+<p class="small">Sinngemäß nach IEC 60848 (Fachwissen). Folgerung aus Regel 3: Ein Schritt ist mindestens einen Auswertezyklus lang aktiv; kontinuierliche Aktionen eines Schritts, der sofort weiterschaltet, wirken daher kaum.</p>
+
+<h3>Beispiel: Stempelvorrichtung</h3>
+<p>Ein Teil wird eingelegt, mit Zylinder 1A gespannt, mit Zylinder 2A gestempelt (Haltezeit 1 s), danach fahren beide zurück. Beide Zylinder doppeltwirkend; 1A über ein Impulsventil (Spulen 1M1 aus / 1M2 ein), 2A über ein federrückgestelltes Ventil (Spule 2M1).</p>
+<div class="two">
+<table>
+<tr><th>Kennung</th><th>Bedeutung</th></tr>
+<tr><td>S1</td><td>Starttaster</td></tr>
+<tr><td>B3</td><td>Teil vorhanden (Sensor)</td></tr>
+<tr><td>1B1 / 1B2</td><td>1A eingefahren / ausgefahren</td></tr>
+<tr><td>2B1 / 2B2</td><td>2A eingefahren / ausgefahren</td></tr>
+<tr><td>1M1 / 1M2</td><td>Spule: 1A ausfahren / einfahren</td></tr>
+<tr><td>2M1</td><td>Spule: 2A ausfahren (Feder: zurück)</td></tr>
+</table>
+<table>
+<tr><th class="c">Schritt</th><th>Aktion</th><th>Weiter, wenn</th></tr>
+<tr><td class="c">1</td><td>– (Grundstellung)</td><td>↑S1 · B3 · 1B1 · 2B1</td></tr>
+<tr><td class="c">2</td><td>1M1 (spannen)</td><td>1B2</td></tr>
+<tr><td class="c">3</td><td>2M1 (stempeln)</td><td>2B2</td></tr>
+<tr><td class="c">4</td><td>2M1 (halten)</td><td>1s/X4</td></tr>
+<tr><td class="c">5</td><td>– (2A fährt mit Feder zurück)</td><td>2B1</td></tr>
+<tr><td class="c">6</td><td>1M2 (lösen)</td><td>1B1 → Schritt 1</td></tr>
+</table>
+</div>
+<div class="figs f3">
+<figure class="w3"><svg viewBox="0 0 300 300"><g class="s">
+<rect x="40" y="6" width="20" height="20"/><rect class="t" x="37" y="3" width="26" height="26"/><text x="47" y="20">1</text>
+<line x1="50" y1="29" x2="50" y2="50"/><line class="b" x1="42" y1="40" x2="58" y2="40"/><text x="62" y="43">↑S1 · B3 · 1B1 · 2B1</text>
+<rect x="40" y="50" width="20" height="20"/><text x="47" y="64">2</text><line x1="60" y1="60" x2="80" y2="60"/><rect x="80" y="52" width="70" height="16"/><text x="84" y="63">1M1 (1A spannen)</text>
+<line x1="50" y1="70" x2="50" y2="94"/><line class="b" x1="42" y1="82" x2="58" y2="82"/><text x="62" y="85">1B2</text>
+<rect x="40" y="94" width="20" height="20"/><text x="47" y="108">3</text><line x1="60" y1="104" x2="80" y2="104"/><rect x="80" y="96" width="70" height="16"/><text x="84" y="107">2M1 (stempeln)</text>
+<line x1="50" y1="114" x2="50" y2="138"/><line class="b" x1="42" y1="126" x2="58" y2="126"/><text x="62" y="129">2B2</text>
+<rect x="40" y="138" width="20" height="20"/><text x="47" y="152">4</text><line x1="60" y1="148" x2="80" y2="148"/><rect x="80" y="140" width="70" height="16"/><text x="84" y="151">2M1 (halten)</text>
+<line x1="50" y1="158" x2="50" y2="182"/><line class="b" x1="42" y1="170" x2="58" y2="170"/><text x="62" y="173">1s/X4</text>
+<rect x="40" y="182" width="20" height="20"/><text x="47" y="196">5</text><text x="70" y="196">Leerschritt (2A fährt zurück)</text>
+<line x1="50" y1="202" x2="50" y2="226"/><line class="b" x1="42" y1="214" x2="58" y2="214"/><text x="62" y="217">2B1</text>
+<rect x="40" y="226" width="20" height="20"/><text x="47" y="240">6</text><line x1="60" y1="236" x2="80" y2="236"/><rect x="80" y="228" width="70" height="16"/><text x="84" y="239">1M2 (1A lösen)</text>
+<line x1="50" y1="246" x2="50" y2="282"/><line class="b" x1="42" y1="264" x2="58" y2="264"/><text x="62" y="267">1B1</text>
+<path d="M50 282 L18 282 L18 16 L37 16"/><path class="t" d="M18 150 L15 158 M18 150 L21 158"/>
+<text x="175" y="60">Schritt 2 und 6:</text><text x="175" y="70">Impulsventil 1A,</text><text x="175" y="80">kurz ansteuern genügt</text>
+<text x="175" y="104">Schritt 3 und 4:</text><text x="175" y="114">2M1 kontinuierlich,</text><text x="175" y="124">fällt in Schritt 5 ab</text>
+<text x="175" y="166">Haltezeit als</text><text x="175" y="176">Zeitbedingung 1s/X4</text>
+<text x="175" y="264">Rückführung zu</text><text x="175" y="274">Schritt 1 (Pfeil nach oben)</text>
+</g></svg>GRAFCET Stempelvorrichtung (eigene Skizze)</figure>
+</div>
+<p class="small">Varianten: Mit einem federrückgestellten Ventil auch für 1A würde man 1M1 in Schritt 2 gespeichert setzen (1M1 := 1, Pfeil ↑) und in Schritt 6 zurücksetzen (1M1 := 0). Ein NOT-Halt wird nicht in die Kette eingebaut, sondern über einen übergeordneten GRAFCET mit Zwangssteuerung (z. B. G1{INIT}) und zusätzlich sicherheitsgerichtet in Hardware gelöst.</p>
+
+<h3>Vom GRAFCET zum Programm (Schrittkette)</h3>
+<table>
+<tr><th>Baustein</th><th>Umsetzung in der SPS</th></tr>
+<tr><td>Schritt n</td><td>ein Speicher (RS-Glied oder Merker) je Schritt: setzen mit X<sub>n−1</sub> · Bedingung, rücksetzen mit X<sub>n+1</sub> (oder Grundstellung)</td></tr>
+<tr><td>Anfangsschritt</td><td>zusätzlich mit Erstzyklus-Merker bzw. Grundstellungsbefehl setzen</td></tr>
+<tr><td>Kontinuierliche Aktion</td><td>Ausgang = ODER aller Schritte, in denen er vorkommt (z. B. 2M1 = X3 + X4)</td></tr>
+<tr><td>Gespeicherte Aktion</td><td>eigener Speicher für den Ausgang (setzen in Schritt a, rücksetzen in Schritt b)</td></tr>
+<tr><td>Zeitbedingung t/X<i>n</i></td><td>Einschaltverzögerung TON mit Eingang X<i>n</i> und PT = t</td></tr>
+<tr><td>Alternativ / parallel</td><td>Setzbedingung mit getrennten bzw. gemeinsamen Transitionen; bei Parallelzusammenführung UND aller letzten Schritte</td></tr>
+</table>
+<p class="small">Eigene Zusammenstellung (Fachwissen). Alternative: Schrittzähler mit Ganzzahl-Variable (CASE-Anweisung in ST) oder direkt in der Sprache AS/SFC.</p>

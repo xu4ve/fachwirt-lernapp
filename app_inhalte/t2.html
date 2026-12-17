@@ -1,0 +1,103 @@
+<h2 class="pb">Ansichten und Projektion</h2>
+<p>Technische Zeichnungen zeigen ein Werkstück in rechtwinkliger Parallelprojektion: Die Sehstrahlen stehen senkrecht auf der Bildebene, Kanten parallel zur Bildebene erscheinen in wahrer Länge. Je nach Lage der Bildebenen ergeben sich bis zu sechs Hauptansichten. Die Grundbegriffe (Lage der Draufsicht, Projektionssymbol, Schnittarten) stehen im Kapitel „Technisches Zeichnen“; hier folgen Anordnung, Auswahl und Sonderansichten.</p>
+
+<h3>Hauptansichten und Kennbuchstaben (ISO 128-3)</h3>
+<table>
+<tr><th class="c">Kennbuchstabe</th><th>Blickrichtung</th><th>Benennung</th><th>Lage bei Methode 1</th><th>Lage bei Methode 3</th></tr>
+<tr><td class="c">A</td><td>von vorn</td><td>Vorderansicht (Hauptansicht)</td><td colspan="2">Mitte, Bezug für alle anderen</td></tr>
+<tr><td class="c">B</td><td>von oben</td><td>Draufsicht</td><td>unter A</td><td>über A</td></tr>
+<tr><td class="c">C</td><td>von links</td><td>Seitenansicht von links</td><td>rechts neben A</td><td>links neben A</td></tr>
+<tr><td class="c">D</td><td>von rechts</td><td>Seitenansicht von rechts</td><td>links neben A</td><td>rechts neben A</td></tr>
+<tr><td class="c">E</td><td>von unten</td><td>Untersicht</td><td>über A</td><td>unter A</td></tr>
+<tr><td class="c">F</td><td>von hinten</td><td>Rückansicht</td><td>rechts neben C (oder links neben D)</td><td>rechts neben D (oder links neben C)</td></tr>
+</table>
+<p class="small">Merkhilfe Methode 1: Jede Ansicht liegt auf der Seite, die der Blickrichtung <b>gegenüber</b> liegt („Werkstück wird auf die Bildebene gekippt“). Methode 3: Jede Ansicht liegt auf der Seite, von der aus geblickt wird („durch eine Glasscheibe schauen“). Ansichten in Normanordnung werden nicht beschriftet; die Projektionsmethode wird im Schriftfeld mit dem Symbol angegeben.</p>
+
+<div class="figs f3">
+<figure><svg class="s" viewBox="0 0 200 112">
+<rect class="t" x="75" y="44" width="30" height="22"/><text x="87" y="58">A</text>
+<rect class="t" x="75" y="78" width="30" height="22"/><text x="87" y="92">B</text>
+<rect class="t" x="75" y="10" width="30" height="22"/><text x="87" y="24">E</text>
+<rect class="t" x="115" y="44" width="30" height="22"/><text x="127" y="58">C</text>
+<rect class="t" x="35" y="44" width="30" height="22"/><text x="47" y="58">D</text>
+<rect class="t" x="155" y="44" width="30" height="22"/><text x="167" y="58">F</text>
+</svg>Projektionsmethode 1 (in Europa üblich)</figure>
+<figure><svg class="s" viewBox="0 0 200 112">
+<rect class="t" x="75" y="44" width="30" height="22"/><text x="87" y="58">A</text>
+<rect class="t" x="75" y="10" width="30" height="22"/><text x="87" y="24">B</text>
+<rect class="t" x="75" y="78" width="30" height="22"/><text x="87" y="92">E</text>
+<rect class="t" x="35" y="44" width="30" height="22"/><text x="47" y="58">C</text>
+<rect class="t" x="115" y="44" width="30" height="22"/><text x="127" y="58">D</text>
+<rect class="t" x="155" y="44" width="30" height="22"/><text x="167" y="58">F</text>
+</svg>Projektionsmethode 3 (in Nordamerika üblich)</figure>
+<figure><svg class="s" viewBox="0 0 200 112">
+<polygon class="b" points="20,40 50,30 50,62 20,52"/><line class="cl" x1="12" y1="46" x2="58" y2="46"/>
+<circle class="b" cx="76" cy="46" r="16"/><circle class="b" cx="76" cy="46" r="6"/>
+<text x="20" y="80">Methode 1: breite Seite</text><text x="20" y="89">zeigt zu den Kreisen</text>
+<polygon class="b" points="120,30 150,40 150,52 120,62"/><line class="cl" x1="112" y1="46" x2="158" y2="46"/>
+<circle class="b" cx="176" cy="46" r="16"/><circle class="b" cx="176" cy="46" r="6"/>
+<text x="118" y="80">Methode 3: schmale Seite</text><text x="118" y="89">zeigt zu den Kreisen</text>
+</svg>Projektionssymbole (Kegelstumpf, eigene Skizze)</figure>
+</div>
+
+<h3>Beispiel: Winkelklotz in drei Ansichten (Methode 1)</h3>
+<div class="figs">
+<figure class="b"><svg class="s" viewBox="0 0 300 150">
+<polygon class="b" points="30,20 60,20 60,40 90,40 90,60 30,60"/><text x="45" y="14">A Vorderansicht</text>
+<rect class="b" x="30" y="80" width="60" height="30"/><line class="b" x1="60" y1="80" x2="60" y2="110"/><text x="40" y="124">B Draufsicht (unter A)</text>
+<rect class="b" x="120" y="20" width="30" height="40"/><line class="t d" x1="120" y1="40" x2="150" y2="40"/><text x="110" y="74">C von links (rechts neben A)</text>
+<line class="t" x1="90" y1="60" x2="90" y2="80" style="stroke-dasharray:1 2"/><line class="t" x1="60" y1="60" x2="60" y2="80" style="stroke-dasharray:1 2"/>
+<line class="t" x1="90" y1="20" x2="120" y2="20" style="stroke-dasharray:1 2"/><line class="t" x1="90" y1="40" x2="120" y2="40" style="stroke-dasharray:1 2"/>
+<text x="175" y="30">Winkelklotz 60 × 30 × 40 mm,</text>
+<text x="175" y="40">rechts auf 20 mm Höhe abgesetzt.</text>
+<text x="175" y="55">Die Stufenkante liegt in C hinter</text>
+<text x="175" y="65">der linken Stirnfläche → verdeckt</text>
+<text x="175" y="75">(Strichlinie).</text>
+<text x="175" y="95">Gepunktet: gedachte Projektionslinien</text>
+<text x="175" y="105">(werden nicht gezeichnet). Breite gleich</text>
+<text x="175" y="115">in A und B, Höhe gleich in A und C.</text>
+</svg>Zuordnung der Ansichten: „Höhe auf Höhe, Breite unter Breite“ (eigene Skizze)</figure>
+</div>
+
+<h3>Ansichten auswählen</h3>
+<table>
+<tr><th>Regel</th><th>Erläuterung</th></tr>
+<tr><td>Vorderansicht zuerst festlegen</td><td>die Ansicht mit den meisten Formmerkmalen, möglichst in Gebrauchs-, Fertigungs- oder Einbaulage</td></tr>
+<tr><td>so wenige Ansichten wie nötig</td><td>Drehteile oft nur eine Ansicht (Durchmesser mit Ø-Zeichen), Flachteile eine Ansicht mit Dickenangabe („t = 3“ bzw. Hinweis)</td></tr>
+<tr><td>verdeckte Kanten vermeiden</td><td>lieber eine weitere Ansicht oder einen Schnitt als viele Strichlinien; verdeckte Kanten nur, wenn sie zum Verständnis nötig sind</td></tr>
+<tr><td>Längsachse waagerecht</td><td>Wellen und Drehteile liegen in der Zeichnung wie auf der Drehmaschine</td></tr>
+<tr><td>gleichartige Teile</td><td>symmetrische Teile dürfen halb oder viertel gezeichnet werden (Symmetriezeichen an der Mittellinie)</td></tr>
+</table>
+
+<h3>Besondere Ansichten</h3>
+<table>
+<tr><th>Ansicht</th><th>Kennzeichnung / Darstellung</th></tr>
+<tr><td>Ansicht nach Pfeilmethode</td><td>Blickrichtung mit Pfeil und Großbuchstaben, Ansicht darf frei auf dem Blatt liegen und trägt denselben Buchstaben (z. B. „X“); sinnvoll, wenn die Normanordnung nicht passt</td></tr>
+<tr><td>Teilansicht</td><td>nur der nötige Bereich, Begrenzung durch Freihand- oder Zickzacklinie</td></tr>
+<tr><td>Örtliche (lokale) Ansicht</td><td>kleines Formelement (z. B. Nut, Bohrung) in Methode-3-Anordnung neben der Hauptansicht, mit Mittellinie verbunden – auch in Methode-1-Zeichnungen zulässig</td></tr>
+<tr><td>Unterbrochene Ansicht</td><td>lange gleichförmige Teile verkürzt; Bruchlinien, Maß bleibt das wirkliche Maß</td></tr>
+<tr><td>Gedrehte Ansicht</td><td>schräge Teile in wahre Größe gedreht, Hinweis mit Drehpfeil</td></tr>
+<tr><td>Einzelheit</td><td>vergrößerter Ausschnitt mit Kreis, Buchstabe und Maßstab (siehe Kapitel „Technisches Zeichnen“)</td></tr>
+<tr><td>Angrenzende Teile</td><td>schmale Strich-Zweipunktlinie, nicht geschnitten, verdecken das Werkstück nicht</td></tr>
+</table>
+
+<h3>Schnitte – Kennzeichnung (Kurzfassung)</h3>
+<table>
+<tr><th>Element</th><th>Darstellung</th></tr>
+<tr><td>Schnittverlauf</td><td>schmale Strichpunktlinie, an Enden und Knickstellen breit</td></tr>
+<tr><td>Blickrichtung</td><td>Pfeile an den Enden des Schnittverlaufs, Großbuchstaben am Pfeil</td></tr>
+<tr><td>Bezeichnung</td><td>„A–A“ über oder unter der Schnittdarstellung</td></tr>
+<tr><td>ohne Kennzeichnung</td><td>wenn die Schnittebene eindeutig in der Symmetrieebene liegt</td></tr>
+<tr><td>Halbschnitt-Lage</td><td>Schnitthälfte bei waagerechter Mittellinie unterhalb, bei senkrechter Mittellinie rechts (übliche Regel)</td></tr>
+</table>
+<p class="small">Schnittarten, Schraffur und nicht zu schneidende Teile: Kapitel „Technisches Zeichnen“.</p>
+
+<h3>Bildliche Darstellungen (Axonometrie, ISO 5456-3)</h3>
+<table>
+<tr><th>Art</th><th>Achsenwinkel zur Waagerechten</th><th class="c">Verkürzung x : y : z</th><th>Kreise erscheinen als</th></tr>
+<tr><td>Isometrie</td><td>30° und 30°</td><td class="c">1 : 1 : 1</td><td>gleiche Ellipsen auf allen drei Flächen</td></tr>
+<tr><td>Dimetrie</td><td>ca. 7° und ca. 42°</td><td class="c">1 : 0,5 : 1</td><td>schmale Ellipsen auf der Seiten- und Deckfläche, fast Kreis vorn</td></tr>
+<tr><td>Kabinettprojektion (schief)</td><td>Tiefenachse 45°</td><td class="c">1 : 0,5 : 1</td><td>Vorderfläche unverzerrt (Kreis bleibt Kreis)</td></tr>
+<tr><td>Kavalierprojektion (schief)</td><td>Tiefenachse 45°</td><td class="c">1 : 1 : 1</td><td>Vorderfläche unverzerrt, Körper wirkt zu tief</td></tr>
+</table>
+<p class="small">Werte nach ISO 5456-3 (Fachwissen, gängige Lehrwerte). Isometrie mit ungekürzten Achsen (1 : 1 : 1) ist gegenüber der echten Projektion um den Faktor 1/0,816 ≈ 1,22 vergrößert. Ein Kreis mit Durchmesser d wird dann zur Ellipse mit großer Achse <span class="f">A = d · √(3/2) ≈ 1,22 · d</span> und kleiner Achse <span class="f">B = d / √2 ≈ 0,71 · d</span> (selbst hergeleitet). Die große Achse steht senkrecht zu der Achse, die nicht in der Kreisfläche liegt. Rechner: <i>isoellg</i>, <i>isoellk</i>.</p>

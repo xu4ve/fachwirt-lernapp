@@ -1,0 +1,76 @@
+<h2 class="pb">Regelungstechnik</h2>
+<p>Beim <b>Regeln</b> wird die Regelgröße fortlaufend gemessen, mit dem Sollwert verglichen und bei Abweichung über die Stellgröße nachgeführt – der Wirkungsablauf ist geschlossen (Regelkreis). Beim <b>Steuern</b> fehlt diese Rückführung (offene Wirkungskette): Störungen werden nicht ausgeglichen.</p>
+
+<h3>Begriffe im Regelkreis</h3>
+<div class="two">
+<table>
+<tr><th class="c">Zeichen</th><th>Begriff</th></tr>
+<tr><td class="c">w</td><td>Führungsgröße (Sollwert)</td></tr>
+<tr><td class="c">x</td><td>Regelgröße (Istwert)</td></tr>
+<tr><td class="c">e</td><td>Regelabweichung e = w − x</td></tr>
+<tr><td class="c">y</td><td>Stellgröße (Reglerausgang, z. B. Ventilstellung)</td></tr>
+<tr><td class="c">z</td><td>Störgröße</td></tr>
+<tr><td class="c">K<sub>S</sub></td><td>Übertragungsbeiwert der Strecke (Δx / Δy im Beharrungszustand)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Kennwerte der Sprungantwort</th></tr>
+<tr><td>T<sub>t</sub></td><td>Totzeit: Zeit, bis sich überhaupt etwas ändert (Transport, Förderband, Rohrleitung)</td></tr>
+<tr><td>T</td><td>Zeitkonstante PT1: nach t = T sind 63 % des Endwerts erreicht, nach 5 T rund 99 %</td></tr>
+<tr><td>T<sub>u</sub>, T<sub>g</sub></td><td>Verzugs- und Ausgleichszeit aus der Wendetangente (Strecken höherer Ordnung)</td></tr>
+<tr><td>Regelbarkeit</td><td>T<sub>u</sub>/T<sub>g</sub> &lt; 0,1 gut, 0,1 – 0,3 noch gut, &gt; 0,3 schwierig (Richtwerte)</td></tr>
+</table>
+</div>
+<div class="figs">
+<figure class="b"><svg viewBox="0 0 260 130"><g class="s"><line x1="20" y1="110" x2="250" y2="110"/><line x1="20" y1="110" x2="20" y2="10"/><path d="M20,110 C50,55 80,38 120,28 S200,21 245,20"/><line class="d" x1="20" y1="20" x2="245" y2="20"/><line class="d" x1="20" y1="110" x2="70" y2="20"/><line class="d" x1="70" y1="20" x2="70" y2="110"/><line class="d" x1="20" y1="53" x2="70" y2="53"/><text x="66" y="122">T</text><text x="0" y="56">63 %</text><text x="240" y="122">t</text><text x="24" y="16">x</text></g></svg>Sprungantwort PT1-Strecke mit Zeitkonstante T (schematisch)</figure>
+</div>
+
+<h3>Formeln</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Regelabweichung</td><td class="f">e = w − x</td><td></td></tr>
+<tr><td>P-Regler</td><td class="f">y = y<sub>0</sub> + K<sub>PR</sub> · e</td><td>y<sub>0</sub> = Arbeitspunkt bei e = 0</td></tr>
+<tr><td>Proportionalbereich</td><td class="f">X<sub>p</sub> = 100 % / K<sub>PR</sub></td><td>Bereich von e, der den vollen Stellbereich durchfährt</td></tr>
+<tr><td>Kreisverstärkung</td><td class="f">V<sub>0</sub> = K<sub>PR</sub> · K<sub>S</sub></td><td>(weitere P-Glieder im Kreis multiplizieren)</td></tr>
+<tr><td>Bleibende Regelabweichung (P-Regler, P-Strecke, Sollwertsprung)</td><td class="f">e<sub>bl</sub> = Δw / (1 + V<sub>0</sub>)</td><td>größeres V<sub>0</sub> → kleineres e<sub>bl</sub>, aber Schwingneigung</td></tr>
+<tr><td>I-Regler (e konstant)</td><td class="f">y = K<sub>IR</sub> · e · t</td><td>K<sub>IR</sub> = 1/T<sub>I</sub>; keine bleibende Abweichung, aber langsam</td></tr>
+<tr><td>PI-Regler (Sprung e)</td><td class="f">y = K<sub>PR</sub> · e · (1 + t / T<sub>n</sub>)</td><td>T<sub>n</sub> Nachstellzeit: nach T<sub>n</sub> hat der I-Anteil den P-Sprung verdoppelt</td></tr>
+<tr><td>PD-Anteil</td><td class="f">y<sub>D</sub> = K<sub>PR</sub> · T<sub>v</sub> · Δe / Δt</td><td>T<sub>v</sub> Vorhaltzeit; reagiert auf die Änderungsgeschwindigkeit</td></tr>
+<tr><td>PT1-Strecke</td><td class="f">x(t) = K<sub>S</sub> · Δu · (1 − e<sup>−t/T</sup>)</td><td>Δu = Eingangssprung</td></tr>
+<tr><td>PT1 mit Totzeit</td><td class="f">x(t) = K<sub>S</sub> · Δu · (1 − e<sup>−(t − T<sub>t</sub>)/T</sup>)</td><td>für t ≥ T<sub>t</sub>, davor x = 0</td></tr>
+</table>
+
+<h3>Reglertypen</h3>
+<table>
+<tr><th>Regler</th><th>Verhalten</th><th>Bleibende Abweichung</th><th>Einsatz (Beispiele)</th></tr>
+<tr><td>Zweipunktregler</td><td>Stellgröße nur EIN/AUS, Istwert pendelt um den Sollwert (Schaltdifferenz)</td><td>Pendeln</td><td>Heizung, Kühlschrank, Füllstand</td></tr>
+<tr><td>P</td><td>schnell, Stellgröße proportional zu e</td><td>ja</td><td>Füllstand, einfache Druckregelung</td></tr>
+<tr><td>I</td><td>langsam, integriert e</td><td>nein</td><td>selten allein</td></tr>
+<tr><td>PI</td><td>schnell und genau</td><td>nein</td><td>Drehzahl, Druck, Durchfluss, Temperatur</td></tr>
+<tr><td>PD</td><td>sehr schnell, dämpft</td><td>ja</td><td>Lageregelung</td></tr>
+<tr><td>PID</td><td>schnell, genau, gedämpft</td><td>nein</td><td>träge Strecken mit Verzug (Temperatur, Öfen)</td></tr>
+</table>
+
+<h3>Einstellregeln nach Ziegler-Nichols</h3>
+<div class="two">
+<table>
+<tr><th colspan="4">Aus der Sprungantwort (T<sub>u</sub>, T<sub>g</sub>, K<sub>S</sub>)</th></tr>
+<tr><th>Regler</th><th class="c">K<sub>PR</sub></th><th class="c">T<sub>n</sub></th><th class="c">T<sub>v</sub></th></tr>
+<tr><td>P</td><td class="c">1,0 · T<sub>g</sub> / (K<sub>S</sub> · T<sub>u</sub>)</td><td class="c">–</td><td class="c">–</td></tr>
+<tr><td>PI</td><td class="c">0,9 · T<sub>g</sub> / (K<sub>S</sub> · T<sub>u</sub>)</td><td class="c">3,33 · T<sub>u</sub></td><td class="c">–</td></tr>
+<tr><td>PID</td><td class="c">1,2 · T<sub>g</sub> / (K<sub>S</sub> · T<sub>u</sub>)</td><td class="c">2 · T<sub>u</sub></td><td class="c">0,5 · T<sub>u</sub></td></tr>
+</table>
+<table>
+<tr><th colspan="4">Schwingversuch (K<sub>krit</sub>, T<sub>krit</sub>)</th></tr>
+<tr><th>Regler</th><th class="c">K<sub>PR</sub></th><th class="c">T<sub>n</sub></th><th class="c">T<sub>v</sub></th></tr>
+<tr><td>P</td><td class="c">0,5 · K<sub>krit</sub></td><td class="c">–</td><td class="c">–</td></tr>
+<tr><td>PI</td><td class="c">0,45 · K<sub>krit</sub></td><td class="c">0,85 · T<sub>krit</sub></td><td class="c">–</td></tr>
+<tr><td>PID</td><td class="c">0,6 · K<sub>krit</sub></td><td class="c">0,5 · T<sub>krit</sub></td><td class="c">0,125 · T<sub>krit</sub></td></tr>
+</table>
+</div>
+<p class="small">Faustformeln für Strecken mit Ausgleich und Verzug (PT1 mit Totzeit genähert), nach der Darstellung in Wikipedia „Faustformelverfahren (Automatisierungstechnik)“ und Hochschulunterlagen; Ergebnis ist ein Startwert, der an der Anlage nachgestellt wird. K<sub>krit</sub>: P-Verstärkung, bei der der Kreis gerade dauernd schwingt; T<sub>krit</sub>: Periodendauer dieser Schwingung.</p>
+
+<h3>Beispiele</h3>
+<p><b>P-Regler:</b> K<sub>PR</sub> = 4, K<sub>S</sub> = 2,5 → V<sub>0</sub> = 10. Sollwertsprung Δw = 20 % → e<sub>bl</sub> = 20 / 11 ≈ <b>1,8 %</b>; der Istwert ändert sich nur um ca. 18,2 %.<br>
+<b>PT1-Strecke:</b> K<sub>S</sub> = 2, Sprung Δu = 5, T = 10 s → nach 10 s x = 10 · (1 − e<sup>−1</sup>) ≈ <b>6,32</b> (63 % von 10), nach 50 s ≈ 9,93. Mit Totzeit T<sub>t</sub> = 5 s wird derselbe Wert erst nach 15 s erreicht.<br>
+<b>PI-Regler:</b> K<sub>PR</sub> = 2, e = 5 %, T<sub>n</sub> = 20 s → Sprung auf 10 %, nach 10 s <b>15 %</b>, nach 20 s 20 %.<br>
+<b>Ziegler-Nichols:</b> T<sub>u</sub> = 2 s, T<sub>g</sub> = 20 s, K<sub>S</sub> = 2 → PID: K<sub>PR</sub> = 1,2 · 20 / (2 · 2) = <b>6</b>, T<sub>n</sub> = 4 s, T<sub>v</sub> = 1 s; PI: K<sub>PR</sub> = 4,5, T<sub>n</sub> ≈ 6,7 s. T<sub>u</sub>/T<sub>g</sub> = 0,1 → gut regelbar.</p>

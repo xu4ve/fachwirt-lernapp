@@ -1,0 +1,215 @@
+<h2 class="pb">Elektrische Schutzmaßnahmen</h2>
+<p>Schutzmaßnahmen sollen verhindern, dass ein Mensch Teil eines Stromkreises wird. Man unterscheidet den <b>Basisschutz</b> (Schutz gegen direktes Berühren aktiver Teile: Isolierung, Abdeckung, Gehäuse), den <b>Fehlerschutz</b> (Schutz bei indirektem Berühren, wenn ein Gehäuse durch einen Isolationsfehler Spannung annimmt: Schutzleiter + Abschalten, Schutzisolierung, Schutztrennung, Kleinspannung) und den <b>Zusatzschutz</b> (RCD mit I<sub>Δn</sub> ≤ 30 mA, zusätzlicher Schutzpotenzialausgleich). Kurzübersicht mit Aderfarben im Kapitel „Elektrische Grundlagen“; hier die Vertiefung mit Rechnungen.</p>
+
+<h3>Gefahren des elektrischen Stroms</h3>
+<p>Entscheidend ist der <b>Strom durch den Körper</b>, seine Dauer und sein Weg (über das Herz besonders gefährlich). Der Strom ergibt sich aus der Berührungsspannung und dem Widerstand im Stromweg: <span class="f">I<sub>K</sub> = U<sub>B</sub> / (R<sub>K</sub> + R<sub>Ü</sub>)</span>. Für Abschätzungen rechnet man mit einem Körperwiderstand von rund <b>1000 Ω</b> (je nach Hautzustand, Spannung und Stromweg etwa 500 Ω bis einige kΩ).</p>
+<div class="two">
+<table>
+<tr><th class="c">Wechselstrom 50 Hz</th><th>Typische Wirkung (Richtwerte, Erwachsene)</th></tr>
+<tr><td class="c">unter ca. 0,5 mA</td><td>meist nicht spürbar</td></tr>
+<tr><td class="c">ca. 0,5 – 5 mA</td><td>spürbar, Kribbeln; Wahrnehmungsschwelle individuell sehr verschieden</td></tr>
+<tr><td class="c">ca. 6 – 10 mA</td><td>Loslassschwelle: Muskeln verkrampfen, die Hand kann das Teil oft nicht mehr loslassen</td></tr>
+<tr><td class="c">ca. 25 – 50 mA</td><td>Atemnot, Herzrhythmusstörungen möglich, Blutdruckanstieg</td></tr>
+<tr><td class="c">ab ca. 40 – 50 mA (≥ 1 s)</td><td>Herzkammerflimmern wahrscheinlich – lebensgefährlich</td></tr>
+<tr><td class="c">ab ca. 100 mA bis A-Bereich</td><td>schwere Verbrennungen, Herzstillstand</td></tr>
+</table>
+<table>
+<tr><th class="c">Bereich</th><th>Wirkungsbereiche nach IEC 60479-1 (Zeit-Strom-Diagramm)</th></tr>
+<tr><td class="c">AC-1</td><td>Wahrnehmung möglich, keine Reaktion</td></tr>
+<tr><td class="c">AC-2</td><td>Wahrnehmung, unwillkürliche Muskelreaktion, meist keine schädlichen Folgen</td></tr>
+<tr><td class="c">AC-3</td><td>Muskelverkrampfung, Atembeschwerden, Herzrhythmusstörungen; meist ohne bleibende Schäden</td></tr>
+<tr><td class="c">AC-4</td><td>zusätzlich Herzkammerflimmern möglich bis wahrscheinlich, Herz-/Atemstillstand, Verbrennungen</td></tr>
+<tr><td colspan="2" class="small">Die Grenzen sind Kurven: je kürzer die Durchströmung, desto höher der ertragbare Strom (Flimmerschwelle z. B. ca. 500 mA bei 20 ms, ca. 40 mA bei 1 s).</td></tr>
+</table>
+</div>
+<div class="two">
+<table>
+<tr><th>Dauernd zulässige Berührungsspannung U<sub>L</sub></th><th class="c">AC</th><th class="c">DC</th></tr>
+<tr><td>allgemein</td><td class="c">50 V</td><td class="c">120 V</td></tr>
+<tr><td>erhöhte Gefährdung (Landwirtschaft/Tierhaltung, medizinisch genutzte Räume u. a.)</td><td class="c">25 V</td><td class="c">60 V</td></tr>
+</table>
+<table>
+<tr><th>Erste Hilfe bei Stromunfall (Kurzfassung)</th></tr>
+<tr><td>1. Strom abschalten (Not-Halt, Sicherung, Stecker) – Eigenschutz</td></tr>
+<tr><td>2. Notruf 112, Bewusstsein und Atmung prüfen, ggf. Herz-Lungen-Wiederbelebung, AED</td></tr>
+<tr><td>3. Auch ohne Beschwerden ärztlich untersuchen lassen (Herzrhythmusstörungen können verzögert auftreten)</td></tr>
+</table>
+</div>
+<p class="small">Stromwerte nach Wikipedia „Stromunfall“ (Zusammenfassung der IEC 60479-1) und Fachwissen; individuelle Schwellen streuen stark, daher nur Richtwerte. U<sub>L</sub> nach DIN VDE 0100-410 (aktuellen Stand prüfen).</p>
+
+<h3>Schutzklassen elektrischer Betriebsmittel</h3>
+<table>
+<tr><th class="c">Klasse</th><th>Prinzip des Fehlerschutzes</th><th>Kennzeichen / Anschluss</th><th>Beispiele</th></tr>
+<tr><td class="c">I</td><td>Leitfähiges Gehäuse wird mit dem Schutzleiter verbunden; bei Körperschluss fließt ein Fehlerstrom, die Schutzeinrichtung schaltet ab</td><td>Schutzleiteranschluss (Erdungszeichen), Schutzkontaktstecker, PE grün-gelb</td><td>Werkzeugmaschinen, Standbohrmaschine, Waschmaschine</td></tr>
+<tr><td class="c">II</td><td>Doppelte oder verstärkte Isolierung; ein einzelner Isolationsfehler macht das Gehäuse nicht spannungsführend</td><td>zwei ineinander liegende Quadrate; kein Schutzleiter, Flachstecker oder Konturenstecker</td><td>Handbohrmaschine, Winkelschleifer, Haushaltskleingeräte</td></tr>
+<tr><td class="c">III</td><td>Betrieb mit Schutzkleinspannung (SELV) bzw. PELV; Spannung so klein, dass Berühren ungefährlich ist</td><td>Raute mit „III“; Versorgung nur über Sicherheitstransformator oder gleichwertige Quelle</td><td>Handleuchten in Kesseln, Akkugeräte-Ladeteil (Ausgang), Steuerspannung 24 V</td></tr>
+<tr><td class="c">0</td><td>nur Basisisolierung, kein Fehlerschutz</td><td>in Deutschland nicht zulässig</td><td>–</td></tr>
+</table>
+<p class="small">Kleinspannung (ELV): bis 50 V AC bzw. 120 V DC (oberwellenfrei). SELV: ungeerdet, sicher getrennt; PELV: wie SELV, aber geerdet. In engen, leitfähigen Räumen (Kessel, Behälter) gelten strengere Regeln: Handleuchten mit SELV, Elektrowerkzeuge mit SELV oder Schutztrennung (DGUV-Regeln, aktuellen Stand prüfen).</p>
+
+<h3>IP-Schutzarten (Gehäuse, EN 60529)</h3>
+<p>Aufbau: <b>IP</b> + 1. Kennziffer (Fremdkörper/Berührung) + 2. Kennziffer (Wasser), optional ein Zusatzbuchstabe. Wird eine Ziffer nicht angegeben, steht „X“ (z. B. IPX4). Beispiel <b>IP54</b>: staubgeschützt und gegen Spritzwasser aus allen Richtungen geschützt.</p>
+<div class="two">
+<table>
+<tr><th class="c">1. Ziffer</th><th>Schutz gegen feste Fremdkörper</th><th>Berührungsschutz</th></tr>
+<tr><td class="c">0</td><td>kein Schutz</td><td>kein Schutz</td></tr>
+<tr><td class="c">1</td><td>Fremdkörper ≥ 50 mm</td><td>Handrücken</td></tr>
+<tr><td class="c">2</td><td>Fremdkörper ≥ 12,5 mm</td><td>Finger</td></tr>
+<tr><td class="c">3</td><td>Fremdkörper ≥ 2,5 mm</td><td>Werkzeug</td></tr>
+<tr><td class="c">4</td><td>Fremdkörper ≥ 1,0 mm</td><td>Draht</td></tr>
+<tr><td class="c">5</td><td>staubgeschützt (Staub in schädlicher Menge abgehalten)</td><td>Draht</td></tr>
+<tr><td class="c">6</td><td>staubdicht</td><td>Draht</td></tr>
+</table>
+<table>
+<tr><th class="c">2. Ziffer</th><th>Schutz gegen Wasser</th></tr>
+<tr><td class="c">0</td><td>kein Schutz</td></tr>
+<tr><td class="c">1</td><td>senkrecht fallende Tropfen</td></tr>
+<tr><td class="c">2</td><td>Tropfen bei bis 15° geneigtem Gehäuse</td></tr>
+<tr><td class="c">3</td><td>Sprühwasser bis 60° gegen die Senkrechte</td></tr>
+<tr><td class="c">4</td><td>Spritzwasser aus allen Richtungen</td></tr>
+<tr><td class="c">5</td><td>Strahlwasser (Düse)</td></tr>
+<tr><td class="c">6</td><td>starkes Strahlwasser</td></tr>
+<tr><td class="c">7</td><td>zeitweiliges Untertauchen (Prüfung ca. 1 m, 30 min)</td></tr>
+<tr><td class="c">8</td><td>dauerndes Untertauchen (Bedingungen nach Herstellerangabe)</td></tr>
+<tr><td class="c">9 / 9K</td><td>Hochdruck- und Dampfstrahlreinigung (9K nach ISO 20653, Fahrzeugtechnik)</td></tr>
+</table>
+</div>
+<p class="small">Nach EN 60529 / IEC 60529 in eigener Kurzfassung. Zusatzbuchstaben A – D geben einen besseren Berührungsschutz an, als die 1. Ziffer aussagt (A Handrücken … D Draht). Die Wasserstufen bauen nicht durchgehend aufeinander auf: ein Gerät IPX7 ist nicht automatisch strahlwassergeschützt (dann Doppelangabe, z. B. IPX5/IPX7). Werkstatt-Richtwerte: Schaltschrank in der Halle IP54, Bereich mit Kühlschmierstoff/Reinigung IP65 – IP67.</p>
+
+<h3>Netzformen (Systeme nach Art der Erdverbindung)</h3>
+<table>
+<tr><th class="c">Buchstabe</th><th>Bedeutung</th></tr>
+<tr><td class="c">1. Buchstabe T / I</td><td>Stromquelle (Sternpunkt des Transformators) direkt geerdet (T, terre) / gegen Erde isoliert oder über hohe Impedanz geerdet (I)</td></tr>
+<tr><td class="c">2. Buchstabe T / N</td><td>Körper der Betriebsmittel über eigenen Erder geerdet (T) / mit dem geerdeten Sternpunkt über Leiter verbunden (N)</td></tr>
+<tr><td class="c">weitere S / C</td><td>Neutralleiter- und Schutzleiterfunktion getrennt (S, separat: N + PE) / in einem Leiter kombiniert (C: PEN)</td></tr>
+</table>
+<table>
+<tr><th>System</th><th>Aufbau</th><th>Fehlerschutz typisch</th><th>Einsatz</th></tr>
+<tr><td>TN-C</td><td>PEN-Leiter (Schutz- und Neutralleiter in einem)</td><td>Überstromschutz; kein RCD möglich</td><td>nur feste Leitungen ≥ 10 mm² Cu; ältere Anlagen</td></tr>
+<tr><td>TN-S</td><td>N und PE ab Einspeisung getrennt (5 Leiter bei Drehstrom)</td><td>Überstromschutz, RCD</td><td>Industrie, EMV-günstig</td></tr>
+<tr><td>TN-C-S</td><td>zuerst PEN, ab Aufteilungspunkt getrennt N + PE (danach nie wieder verbinden)</td><td>wie TN-S</td><td>häufigste Form in Gebäuden in Deutschland</td></tr>
+<tr><td>TT</td><td>Sternpunkt geerdet, Körper über eigenen Anlagenerder</td><td>praktisch nur mit RCD (Fehlerstrom über Erde zu klein für Sicherungen)</td><td>ländliche Netze, Baustellen, einige Netzbetreiber</td></tr>
+<tr><td>IT</td><td>Quelle isoliert, Körper geerdet</td><td>1. Fehler: kein Abschalten nötig, Isolationsüberwachung meldet; 2. Fehler: Abschalten</td><td>OP-Säle, Bergbau, Prozesse, die nicht ausfallen dürfen</td></tr>
+</table>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 420 150" width="420" height="150" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<rect x="10" y="30" width="50" height="70" fill="none" stroke="#000"/>
+<text x="16" y="70">Trafo</text>
+<line x1="60" y1="40" x2="300" y2="40" stroke="#a52a2a" stroke-width="2"/><text x="66" y="35">L</text>
+<line x1="60" y1="65" x2="300" y2="65" stroke="#1f5fbf" stroke-width="2"/><text x="66" y="60">N</text>
+<line x1="60" y1="90" x2="300" y2="90" stroke="#3a3" stroke-width="2" stroke-dasharray="6 3"/><text x="66" y="86">PE</text>
+<line x1="35" y1="100" x2="35" y2="125" stroke="#000"/><line x1="22" y1="125" x2="48" y2="125" stroke="#000"/><line x1="27" y1="130" x2="43" y2="130" stroke="#000"/><line x1="32" y1="135" x2="38" y2="135" stroke="#000"/>
+<text x="52" y="132">Betriebserder</text>
+<rect x="150" y="30" width="30" height="18" fill="#fff" stroke="#000"/><text x="154" y="43">LS</text>
+<rect x="300" y="25" width="100" height="80" fill="none" stroke="#000"/>
+<text x="310" y="120">Gerät Klasse I</text>
+<line x1="300" y1="90" x2="330" y2="90" stroke="#3a3" stroke-width="2"/>
+<path d="M330 40 L345 60 L335 62 L350 88" fill="none" stroke="#d00" stroke-width="2"/>
+<text x="352" y="65" fill="#d00">Körperschluss</text>
+<text x="150" y="110" fill="#d00">Fehlerschleife: L → Fehler → PE → Trafo</text>
+</svg>
+<figcaption>Fehlerschleife im TN-S-System (vereinfacht)</figcaption>
+</figure>
+</div>
+
+<h3>Abschaltbedingungen</h3>
+<table>
+<tr><th>System</th><th>Bedingung</th><th>Bedeutung</th></tr>
+<tr><td>TN</td><td class="f">Z<sub>s</sub> · I<sub>a</sub> ≤ U<sub>0</sub></td><td>Z<sub>s</sub> Impedanz der Fehlerschleife, I<sub>a</sub> Strom, bei dem die Schutzeinrichtung in der geforderten Zeit sicher abschaltet, U<sub>0</sub> Spannung gegen Erde (230 V)</td></tr>
+<tr><td>TT (mit RCD)</td><td class="f">R<sub>A</sub> · I<sub>Δn</sub> ≤ 50 V</td><td>R<sub>A</sub> Summe aus Erderwiderstand und Schutzleiterwiderstand zu den Körpern</td></tr>
+<tr><td>IT (1. Fehler)</td><td class="f">R<sub>A</sub> · I<sub>d</sub> ≤ 50 V</td><td>I<sub>d</sub> Fehlerstrom beim ersten Fehler (sehr klein); Meldung durch Isolationsüberwachung</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th colspan="3">Größte Abschaltzeiten Endstromkreise, U<sub>0</sub> = 230 V AC</th></tr>
+<tr><th>Stromkreis</th><th class="c">TN</th><th class="c">TT</th></tr>
+<tr><td>Endstromkreise (Steckdosen bis 63 A, fest angeschlossen bis 32 A)</td><td class="c">0,4 s</td><td class="c">0,2 s</td></tr>
+<tr><td>Verteilerstromkreise und übrige Stromkreise</td><td class="c">5 s</td><td class="c">1 s</td></tr>
+<tr><td colspan="3" class="small">nach DIN VDE 0100-410:2018-10, Tabelle 41.1 (Auszug, Richtwerte – aktuellen Stand prüfen)</td></tr>
+</table>
+<table>
+<tr><th>LS-Schalter</th><th class="c">Kurzschlussauslöser spricht an bei</th><th class="c">für Rechnung I<sub>a</sub> =</th></tr>
+<tr><td>B</td><td class="c">3 – 5 · I<sub>n</sub></td><td class="c">5 · I<sub>n</sub></td></tr>
+<tr><td>C</td><td class="c">5 – 10 · I<sub>n</sub></td><td class="c">10 · I<sub>n</sub></td></tr>
+<tr><td>D</td><td class="c">10 – 20 · I<sub>n</sub></td><td class="c">20 · I<sub>n</sub></td></tr>
+<tr><td colspan="3" class="small">nach EN 60898-1; maßgebend ist der obere Wert (sichere Auslösung in &lt; 0,1 s). Bei Schmelzsicherungen I<sub>a</sub> aus der Zeit-Strom-Kennlinie ablesen.</td></tr>
+</table>
+</div>
+<table>
+<tr><th>Leitungsschutzschalter</th><th class="c">B6</th><th class="c">B10</th><th class="c">B13</th><th class="c">B16</th><th class="c">B20</th><th class="c">B25</th><th class="c">B32</th><th class="c">C10</th><th class="c">C16</th><th class="c">C20</th><th class="c">C32</th></tr>
+<tr><td>I<sub>a</sub> in A</td><td class="c">30</td><td class="c">50</td><td class="c">65</td><td class="c">80</td><td class="c">100</td><td class="c">125</td><td class="c">160</td><td class="c">100</td><td class="c">160</td><td class="c">200</td><td class="c">320</td></tr>
+<tr><td>Z<sub>s,max</sub> = U<sub>0</sub>/I<sub>a</sub> in Ω</td><td class="c">7,67</td><td class="c">4,60</td><td class="c">3,54</td><td class="c">2,88</td><td class="c">2,30</td><td class="c">1,84</td><td class="c">1,44</td><td class="c">2,30</td><td class="c">1,44</td><td class="c">1,15</td><td class="c">0,72</td></tr>
+<tr><td>Messwert ≤ ⅔ · Z<sub>s,max</sub> in Ω</td><td class="c">5,11</td><td class="c">3,07</td><td class="c">2,36</td><td class="c">1,92</td><td class="c">1,53</td><td class="c">1,23</td><td class="c">0,96</td><td class="c">1,53</td><td class="c">0,96</td><td class="c">0,77</td><td class="c">0,48</td></tr>
+</table>
+<p class="small">Selbst berechnet mit U<sub>0</sub> = 230 V. Die Zeile „⅔“ ist eine übliche Bewertungsregel für Messungen bei kalten Leitern: Im Fehlerfall erwärmen sich die Leiter, Spannung und Vorimpedanz schwanken (Hinweis aus DIN VDE 0100-600, Anhang; aktuellen Stand prüfen). Kupfer bei 70 °C hat rund 20 % mehr Widerstand als bei 20 °C (1 + 0,0039 · 50 ≈ 1,2).</p>
+
+<h3>Fehlerstrom-Schutzeinrichtung (RCD, „FI“)</h3>
+<p>Der RCD vergleicht die Ströme aller aktiven Leiter (L und N) in einem Summenstromwandler. Fließt ein Teil des Stroms über PE oder einen Menschen zur Erde ab, entsteht eine Differenz und der RCD schaltet ab. Er schützt <b>nicht</b> bei Berühren von L und N gleichzeitig (kein Differenzstrom) und ersetzt nicht den Überstromschutz.</p>
+<div class="two">
+<table>
+<tr><th class="c">I<sub>Δn</sub></th><th>Anwendung</th><th class="c">R<sub>A,max</sub> (TT, 50 V)</th></tr>
+<tr><td class="c">10 mA</td><td>besondere Bereiche (z. B. einzelne Geräte, Medizin)</td><td class="c">5000 Ω</td></tr>
+<tr><td class="c">30 mA</td><td>Zusatzschutz für Personen: Steckdosen bis 32 A, Außenbereich, Bad, Wohnungsbeleuchtung</td><td class="c">1667 Ω</td></tr>
+<tr><td class="c">100 mA</td><td>Fehlerschutz, Anlagenteile</td><td class="c">500 Ω</td></tr>
+<tr><td class="c">300 mA</td><td>Brandschutz (feuergefährdete Betriebsstätten)</td><td class="c">167 Ω</td></tr>
+<tr><td class="c">500 mA</td><td>Fehlerschutz größerer Anlagen</td><td class="c">100 Ω</td></tr>
+</table>
+<table>
+<tr><th>Fehlerstrom</th><th class="c">allgemein (unverzögert)</th><th class="c">selektiv S</th></tr>
+<tr><td>I<sub>Δn</sub></td><td class="c">≤ 300 ms</td><td class="c">130 – 500 ms</td></tr>
+<tr><td>2 · I<sub>Δn</sub></td><td class="c">≤ 150 ms</td><td class="c">60 – 200 ms</td></tr>
+<tr><td>5 · I<sub>Δn</sub></td><td class="c">≤ 40 ms</td><td class="c">50 – 150 ms</td></tr>
+<tr><td colspan="3" class="small">Auslösen muss zwischen 0,5 · I<sub>Δn</sub> und 1 · I<sub>Δn</sub> erfolgen. Bei S-Typen ist der kleinere Wert die Nichtauslösezeit (Selektivität zu nachgeschalteten RCD).</td></tr>
+</table>
+</div>
+<table>
+<tr><th class="c">Typ</th><th>erfasst Fehlerströme</th><th>Einsatz (Beispiele)</th></tr>
+<tr><td class="c">AC</td><td>nur sinusförmige Wechselfehlerströme</td><td>in Deutschland für Neuanlagen praktisch nicht mehr verwendet</td></tr>
+<tr><td class="c">A</td><td>zusätzlich pulsierende Gleichfehlerströme (glatter Gleichanteil bis ca. 6 mA)</td><td>Standard für Steckdosen- und Lichtstromkreise</td></tr>
+<tr><td class="c">F</td><td>wie A, zusätzlich Mischfrequenzen bis ca. 1 kHz (Gleichanteil bis ca. 10 mA)</td><td>einphasige Frequenzumrichter (Waschmaschine, Pumpe)</td></tr>
+<tr><td class="c">B / B+</td><td>allstromsensitiv: zusätzlich glatte Gleichfehlerströme (B+ bis 20 kHz)</td><td>Drehstrom-Frequenzumrichter, Ladestationen, PV</td></tr>
+</table>
+<p class="small">Nach Wikipedia „Fehlerstromschutzschalter“ (Zusammenfassung der EN 61008/61009) und DIN VDE 0100-410:2018-10; R<sub>A,max</sub> = 50 V / I<sub>Δn</sub> selbst berechnet. Pflichtumfang des Zusatzschutzes ändert sich mit Normausgaben – aktuellen Stand prüfen. RCD regelmäßig mit der Prüftaste testen (Herstellerangabe, oft halbjährlich).</p>
+
+<h3>Spannungsfall auf Leitungen</h3>
+<table>
+<tr><th>Größe</th><th>Wechselstrom (Hin- + Rückleiter)</th><th>Drehstrom (symmetrisch)</th></tr>
+<tr><td>Spannungsfall in V</td><td class="f">ΔU = 2 · l · I · cos φ / (γ · A)</td><td class="f">ΔU = √3 · l · I · cos φ / (γ · A)</td></tr>
+<tr><td>Spannungsfall in %</td><td class="f">Δu = ΔU / U · 100 %</td><td class="f">Δu = ΔU / U · 100 % (U = 400 V)</td></tr>
+<tr><td>Querschnitt</td><td class="f">A = 2 · l · I · cos φ / (γ · ΔU)</td><td class="f">A = √3 · l · I · cos φ / (γ · ΔU)</td></tr>
+<tr><td>Verlustleistung</td><td class="f">P<sub>V</sub> = 2 · l · I² / (γ · A)</td><td class="f">P<sub>V</sub> = 3 · l · I² / (γ · A)</td></tr>
+</table>
+<p class="small">l = einfache Leitungslänge, γ<sub>Cu</sub> = 56, γ<sub>Al</sub> = 36 m/(Ω·mm²) bei 20 °C. Formeln gelten für kleine Querschnitte (induktiver Anteil vernachlässigt). Richtwerte für den zulässigen Spannungsfall: Wohnbau 3 % zwischen Zähler und Verbraucher (DIN 18015-1), sonst Empfehlung 4 % ab Hausanschluss (DIN VDE 0100-520) – aktuellen Stand prüfen. Der Querschnitt muss außerdem die Strombelastbarkeit und die Abschaltbedingung erfüllen; der größte der drei Werte gilt.</p>
+
+<h3>Fünf Sicherheitsregeln und Wiedereinschalten</h3>
+<table>
+<tr><th class="c">Nr.</th><th>Regel</th><th>Worauf es ankommt</th></tr>
+<tr><td class="c">1</td><td>Freischalten</td><td>allpolig trennen, alle Einspeisungen (auch Rückspeisung, USV, PV) beachten</td></tr>
+<tr><td class="c">2</td><td>Gegen Wiedereinschalten sichern</td><td>Schloss am Hauptschalter, Sicherungen entnehmen, Verbotsschild „Nicht schalten“</td></tr>
+<tr><td class="c">3</td><td>Spannungsfreiheit feststellen</td><td>allpolig an der Arbeitsstelle, zweipoliger Spannungsprüfer; Prüfer vorher und nachher testen</td></tr>
+<tr><td class="c">4</td><td>Erden und kurzschließen</td><td>immer zuerst erden, dann kurzschließen; in Niederspannung bei sicherer Trennung teils entbehrlich</td></tr>
+<tr><td class="c">5</td><td>Benachbarte aktive Teile abdecken oder abschranken</td><td>isolierende Tücher, Abdeckungen, Absperrung</td></tr>
+</table>
+<p class="small">Reihenfolge nach DIN VDE 0105-100 bzw. DGUV Vorschrift 3, in eigenen Worten. Nach Abschluss der Arbeiten in umgekehrter Reihenfolge aufheben (5 → 1), erst wenn alle Personen informiert sind und den Gefahrenbereich verlassen haben. Arbeiten an elektrischen Anlagen nur durch Elektrofachkräfte oder elektrotechnisch unterwiesene Personen unter deren Leitung.</p>
+
+<h3>Formelübersicht (Rechner)</h3>
+<table>
+<tr><th>Rechner</th><th>Formel</th></tr>
+<tr><td>Körperstrom</td><td class="f">I<sub>K</sub> = U<sub>B</sub> / (R<sub>K</sub> + R<sub>Ü</sub>)</td></tr>
+<tr><td>Fehlerspannung am Erder (TT)</td><td class="f">U<sub>F</sub> = I<sub>F</sub> · R<sub>A</sub></td></tr>
+<tr><td>Erdungswiderstand TT mit RCD</td><td class="f">R<sub>A,max</sub> = U<sub>L</sub> / I<sub>Δn</sub></td></tr>
+<tr><td>Abschaltbedingung TN</td><td class="f">Z<sub>s,max</sub> = U<sub>0</sub> / I<sub>a</sub>;  mit LS: Z<sub>s,max</sub> = U<sub>0</sub> / (k · I<sub>n</sub>)</td></tr>
+<tr><td>Schleifenimpedanz aus Leitung</td><td class="f">Z<sub>s</sub> = Z<sub>v</sub> + 2 · l / (γ · A)</td></tr>
+<tr><td>Berührungsspannung TN (Körperschluss)</td><td class="f">U<sub>B</sub> = U<sub>0</sub> · R<sub>PE</sub> / (R<sub>L</sub> + R<sub>PE</sub>)</td></tr>
+<tr><td>Spannungsfall, Querschnitt, Verluste</td><td>siehe Tabelle oben (Drehstrom-Querschnitt im Kapitel „Elektromotoren und Antriebe“)</td></tr>
+</table>
+
+<h3>Beispiele</h3>
+<p><b>1. Körperstrom:</b> Berührungsspannung 50 V, Körperwiderstand 1000 Ω, Schuhe/Boden 250 Ω → I<sub>K</sub> = 50 V / 1250 Ω = <b>40 mA</b> – schon im gefährlichen Bereich, deshalb muss die Abschaltung schnell erfolgen. Bei 230 V und 1000 Ω ohne Übergangswiderstand wären es 230 mA.</p>
+<p><b>2. Berührungsspannung im TN-System:</b> Körperschluss in einem Gerät, Außenleiter und Schutzleiter gleich dick (R<sub>L</sub> = R<sub>PE</sub> = 0,5 Ω) → U<sub>B</sub> = 230 V · 0,5 / 1,0 = <b>115 V</b> &gt; 50 V. Die Spannung bleibt nur bis zur Abschaltung bestehen; darum die kurzen Abschaltzeiten (0,4 s).</p>
+<p><b>3. Größte Leitungslänge für B16:</b> Z<sub>s,max</sub> = 230 V / 80 A = 2,875 Ω; Vorimpedanz am Verteiler 0,3 Ω; NYM 3 × 1,5 mm² Cu → l = (2,875 − 0,3) · 56 · 1,5 / 2 ≈ <b>108 m</b>. Mit der ⅔-Regel (Z<sub>s</sub> ≤ 1,92 Ω) nur noch (1,92 − 0,3) · 42 ≈ 68 m – in der Praxis begrenzt meist der Spannungsfall noch früher.</p>
+<p><b>4. TT-Anlage:</b> RCD 30 mA → R<sub>A</sub> ≤ 50 V / 0,03 A ≈ <b>1667 Ω</b>. Ein üblicher Tiefenerder mit 30 – 100 Ω erfüllt das mit großer Reserve; ohne RCD wäre bei R<sub>A</sub> = 10 Ω und einer Sicherung B16 (I<sub>a</sub> = 80 A) eine Fehlerspannung von 800 V nötig – das zeigt, warum TT praktisch nur mit RCD funktioniert.</p>
+<p><b>5. Spannungsfall Wechselstrom:</b> l = 25 m, I = 16 A, cos φ = 1, 2,5 mm² Cu → Δu = 2 · 25 · 16 / (56 · 2,5 · 230) · 100 % ≈ <b>2,48 %</b> (5,7 V); bei 3 % zulässig (6,9 V) wäre der Mindestquerschnitt A = 800 / (56 · 6,9) ≈ 2,07 mm² → 2,5 mm². Verlustleistung P<sub>V</sub> = 2 · 25 · 16² / (56 · 2,5) ≈ 91 W.</p>
+<p><b>6. Spannungsfall Drehstrom:</b> l = 50 m, I = 16 A, cos φ = 0,85, 2,5 mm² Cu, 400 V → Δu = √3 · 50 · 16 · 0,85 / (56 · 2,5 · 400) · 100 % ≈ <b>2,10 %</b>.</p>
+<p class="small">Alle Beispielwerte selbst berechnet (Python). Die Rechnungen sind Lernhilfen; Planung und Prüfung elektrischer Anlagen nach den gültigen Normen nur durch Elektrofachkräfte.</p>

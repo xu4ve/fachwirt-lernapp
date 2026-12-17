@@ -1,0 +1,130 @@
+<h2 class="pb">Spannmittel und Vorrichtungen</h2>
+
+<h3>Aufgaben einer Spannvorrichtung</h3>
+<table>
+<tr><th>Funktion</th><th>Bedeutung</th></tr>
+<tr><td>Bestimmen (Positionieren)</td><td>Werkstück nimmt eine eindeutige, wiederholbare Lage zur Maschine bzw. zum Werkzeug ein</td></tr>
+<tr><td>Stützen</td><td>nimmt Gewichts- und Bearbeitungskräfte auf, verhindert Durchbiegen und Schwingen</td></tr>
+<tr><td>Spannen</td><td>hält das Werkstück in der bestimmten Lage gegen alle Kräfte fest, ohne es zu verformen oder zu beschädigen</td></tr>
+</table>
+<p class="small">Grundsatz: Erst bestimmen, dann spannen. Die Spannkraft soll das Werkstück gegen die festen Anlagen drücken, nicht von ihnen weg, und möglichst über einer Auflage angreifen (keine Biegung).</p>
+
+<h3>3-2-1-Regel (Bestimmen eines prismatischen Werkstücks)</h3>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<rect x="60" y="40" width="200" height="90" fill="#eef2ff" stroke="#1240e0" stroke-width="2"/>
+<text x="160" y="90" text-anchor="middle">Werkstück (Draufsicht)</text>
+<circle cx="90" cy="70" r="6" fill="none" stroke="#666" stroke-dasharray="3,2"/>
+<circle cx="230" cy="70" r="6" fill="none" stroke="#666" stroke-dasharray="3,2"/>
+<circle cx="160" cy="112" r="6" fill="none" stroke="#666" stroke-dasharray="3,2"/>
+<text x="160" y="155" text-anchor="middle">gestrichelt: 3 Auflagepunkte unten (1. Ebene)</text>
+<polygon points="100,140 92,152 108,152" fill="#c00"/>
+<polygon points="220,140 212,152 228,152" fill="#c00"/>
+<line x1="60" y1="134" x2="260" y2="134" stroke="#c00" stroke-dasharray="4,3"/>
+<text x="300" y="148" text-anchor="middle" fill="#c00">2 Anlagepunkte</text>
+<polygon points="56,85 44,77 44,93" fill="#080"/>
+<text x="30" y="110" text-anchor="middle" fill="#080">1 Anschlag</text>
+<path d="M 280 85 L 265 85" stroke="#000" stroke-width="2" marker-end="url(#f8a)"/>
+<path d="M 160 20 L 160 36" stroke="#000" stroke-width="2" marker-end="url(#f8a)"/>
+<text x="290" y="80">Spannkraft</text>
+<text x="168" y="22">Spannkraft</text>
+<defs><marker id="f8a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z"/></marker></defs>
+</svg>
+<figcaption>3 Punkte unten, 2 an der Längsseite, 1 an der Stirnseite; Spannkräfte drücken gegen die Anlagen</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Ebene</th><th class="c">Punkte</th><th>hebt auf</th><th>Hinweis</th></tr>
+<tr><td>1. Bestimmebene (größte Fläche)</td><td class="c">3</td><td>1 Verschiebung + 2 Drehungen</td><td>drei Punkte bilden eine Ebene, das Teil kann nicht wackeln; Punkte möglichst weit auseinander</td></tr>
+<tr><td>2. Bestimmebene (lange Seite)</td><td class="c">2</td><td>1 Verschiebung + 1 Drehung</td><td>zwei Punkte bilden eine Gerade; möglichst großer Abstand</td></tr>
+<tr><td>3. Bestimmebene (Stirnseite)</td><td class="c">1</td><td>1 Verschiebung</td><td>Anschlag legt die Lage entlang der Geraden fest</td></tr>
+<tr><td>Summe</td><td class="c">6</td><td>alle 6 Freiheitsgrade</td><td>3 Verschiebungen + 3 Drehungen im Raum</td></tr>
+</table>
+<p class="small">Mehr feste Bestimmpunkte als nötig machen die Lage <b>überbestimmt</b>: Das Werkstück liegt je nach Formfehler mal an diesem, mal an jenem Punkt an oder wird beim Spannen verspannt. Vier feste Auflagen wackeln daher bei unebenen Rohteilen. Zusätzliche Stützen gegen Durchbiegung werden deshalb <b>nachgiebig</b> (federnd oder nachstellbar) ausgeführt und erst nach dem Bestimmen fest angestellt. Bei zylindrischen Werkstücken übernehmen Prisma, Bohrung mit Bolzen oder Zentrierung mehrere Freiheitsgrade zugleich (z. B. Bolzen + Raute statt zweier Bolzen).</p>
+
+<h3>Spannmittel an der Drehmaschine</h3>
+<table>
+<tr><th>Spannmittel</th><th>Merkmale</th><th>Einsatz</th></tr>
+<tr><td>Dreibackenfutter</td><td>Backen bewegen sich gemeinsam (selbstzentrierend); Spiralring (Handfutter) oder Keilhaken (Kraftfutter)</td><td>runde und sechseckige Teile; Standardspannmittel</td></tr>
+<tr><td>Vierbackenfutter</td><td>Backen einzeln verstellbar (oder zentrisch)</td><td>vierkantige und unrunde Teile, außermittiges Drehen; Ausrichten mit Messuhr</td></tr>
+<tr><td>Planscheibe</td><td>Scheibe mit Nuten, Spanneisen und Winkeln</td><td>große, sperrige, unregelmäßige Teile; Auswuchten nötig</td></tr>
+<tr><td>Spannzangenfutter</td><td>Spannzange mit kleinem Spannbereich, rundum anliegend</td><td>Stangenarbeit, kleine Durchmesser, hohe Rundlaufgenauigkeit, hohe Drehzahlen</td></tr>
+<tr><td>Kraftspannfutter (hydraulisch/pneumatisch)</td><td>Spannkraft über Spannzylinder an der Spindel, einstellbar über den Druck</td><td>CNC-Drehmaschinen, Serienfertigung</td></tr>
+<tr><td>Spitzen, Mitnehmer, Lünette</td><td>Zentrierbohrung + Körnerspitze; Lünette stützt lange Teile</td><td>lange Wellen (Faustregel: ab ca. l &gt; 3·d mitlaufende Spitze, sehr schlanke Teile zusätzlich Lünette)</td></tr>
+<tr><td>Spanndorn</td><td>spannt in der Bohrung (fest, Spreiz- oder Hydrodehndorn)</td><td>Außenbearbeitung von Buchsen und Scheiben, konzentrisch zur Bohrung</td></tr>
+</table>
+<p class="small">Weiche Backen (ungehärtet) werden auf den Spanndurchmesser ausgedreht: großflächige Anlage, sehr guter Rundlauf, keine Abdrücke – gut für Fertigteile und dünnwandige Teile. Harte, gezahnte Backen übertragen größere Momente, hinterlassen aber Abdrücke.</p>
+
+<h3>Spannzangen</h3>
+<table>
+<tr><th>System</th><th>Prinzip</th><th>Einsatz</th></tr>
+<tr><td>Zugspannzange</td><td>wird in den Kegel gezogen; Werkstück wandert dabei axial etwas mit</td><td>Drehmaschinen (Stangenarbeit)</td></tr>
+<tr><td>Druckspannzange</td><td>wird in den Kegel gedrückt</td><td>Drehmaschinen, Spannzangenfutter</td></tr>
+<tr><td>stehende (Totlängen-)Spannzange</td><td>Zange steht axial still, Hülse wird bewegt → keine Axialverschiebung</td><td>Langdrehautomaten, genaue Längenmaße</td></tr>
+<tr><td>ER-Spannzange (DIN 6499 / ISO 15488)</td><td>schräg geschlitzt, mit Überwurfmutter in den Kegel gedrückt</td><td>Werkzeugspannung (Bohrer, Fräser, Gewindebohrer) und Werkstückspannung</td></tr>
+</table>
+<div class="two">
+<table>
+<tr><th>ER-Größe</th><th class="c">Spannbereich gesamt in mm (ca.)</th></tr>
+<tr><td>ER 11</td><td class="c">0,5 – 7</td></tr>
+<tr><td>ER 16</td><td class="c">0,5 – 10</td></tr>
+<tr><td>ER 20</td><td class="c">1 – 13</td></tr>
+<tr><td>ER 25</td><td class="c">1 – 16</td></tr>
+<tr><td>ER 32</td><td class="c">2 – 20</td></tr>
+<tr><td>ER 40</td><td class="c">3 – 26</td></tr>
+<tr><td colspan="2" class="small">Nach Herstellerangaben (Kataloge), Grenzen je Hersteller etwas verschieden. Die Zahl hinter „ER“ ist etwa der größte Außendurchmesser der Zange in mm.</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Hinweise zur Spannzange</th></tr>
+<tr><td>Spannbereich je Zange</td><td>klein: meist ca. 1 mm (bei kleinen Größen ca. 0,5 mm) → für jeden Schaft-Ø die passende Zange</td></tr>
+<tr><td>Einsetzen</td><td>Zange zuerst in die Überwurfmutter einrasten, dann aufschrauben</td></tr>
+<tr><td>Anziehen</td><td>mit Drehmoment nach Herstellerangabe (zu fest: Zange und Mutter überlastet, zu lose: Werkzeug rutscht)</td></tr>
+<tr><td>Spannlänge</td><td>Schaft möglichst über die ganze Zangenlänge einführen</td></tr>
+<tr><td>Pflege</td><td>Kegel, Zange und Mutter sauber halten; Späne verschlechtern den Rundlauf</td></tr>
+</table>
+</div>
+
+<h3>Spannmittel an Fräs- und Bohrmaschinen</h3>
+<table>
+<tr><th>Spannmittel</th><th>Einsatz und Hinweise</th></tr>
+<tr><td>Maschinenschraubstock</td><td>Standard für prismatische Teile; Werkstück auf Parallelunterlagen, mit Kunststoffhammer andrücken; feste Backe nimmt die Schnittkraft auf (Kraft gegen die feste Backe richten)</td></tr>
+<tr><td>Spanneisen, Spannpratzen, Stufenblöcke</td><td>große Teile direkt auf dem Tisch; Spannschraube nahe am Werkstück, Spanneisen leicht zum Werkstück geneigt (Unterlage etwas höher als die Spannstelle)</td></tr>
+<tr><td>Nullpunktspannsystem</td><td>Paletten oder Vorrichtungen werden mit Spannbolzen auf wiederholgenaue Aufnahmen gesetzt; Rüsten außerhalb der Maschine</td></tr>
+<tr><td>Magnetspannplatte</td><td>nur ferromagnetische Werkstoffe; ebene Auflage nötig; beim Schleifen Standard, beim Fräsen Schnittkraft und Auflagefläche beachten; Teile danach entmagnetisieren</td></tr>
+<tr><td>Vakuumspannplatte</td><td>dünne, flächige Teile aus NE-Metall oder Kunststoff; Haltekraft begrenzt (Luftdruck × Fläche)</td></tr>
+<tr><td>Teilapparat, Rundtisch</td><td>Teilungen, Bohrbilder, Bearbeitung von mehreren Seiten</td></tr>
+</table>
+
+<h3>Spannkraft beim Drehen (Grundlagen)</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Erläuterung</th></tr>
+<tr><td>erforderliche Spannkraft (Summe aller Backen)</td><td class="f">F<sub>sp</sub> = S · F<sub>c</sub> · d / (µ · d<sub>sp</sub>)</td><td>aus dem Momentengleichgewicht: Schnittmoment F<sub>c</sub>·d/2 muss durch Reibung µ·F<sub>sp</sub>·d<sub>sp</sub>/2 sicher übertragen werden; d = Drehdurchmesser, d<sub>sp</sub> = Spanndurchmesser</td></tr>
+<tr><td>Sicherheitsfaktor</td><td class="f">S ≥ 1,5</td><td>nach VDI 3106 (für Zerspankraft und Spannkraft)</td></tr>
+<tr><td>Reibwert Backe/Werkstück</td><td>µ ≈ 0,1 (glatte Backen) bis ca. 0,2 (gezahnte Backen)</td><td>Richtwert; Herstellerangabe verwenden</td></tr>
+<tr><td>Fliehkraft der Backen</td><td class="f">F<sub>f</sub> = z · m<sub>B</sub> · r<sub>s</sub> · (π·n / 30)²</td><td>z Backen, Masse m<sub>B</sub> in kg, Schwerpunktradius r<sub>s</sub> in m, n in 1/min → F<sub>f</sub> in N</td></tr>
+<tr><td>Spannkraft im Stillstand (Außenspannen)</td><td class="f">F<sub>sp0</sub> = S · (F<sub>sp</sub> + F<sub>f</sub>)</td><td>beim Innenspannen (Backen spannen nach außen) wirkt die Fliehkraft mit: F<sub>sp0</sub> = S · (F<sub>sp</sub> − F<sub>f</sub>)</td></tr>
+<tr><td>Grenze</td><td>F<sub>f</sub> ≤ 0,67 · F<sub>sp0</sub></td><td>Sicherheitsgrenze (EN 1550); max. Spannkraft und Drehzahl des Futters (Gravur, Anleitung) nie überschreiten</td></tr>
+</table>
+<p class="small">Formeln für Fliehkraft und Ausgangsspannkraft nach Futterhersteller-Anleitung (Berechnung gemäß VDI 3106); Formel für F<sub>sp</sub> aus dem Momentengleichgewicht hergeleitet (axiale Vorschubkraft und Hebelwirkung langer Teile zusätzlich berücksichtigen). Die Fliehkraft wächst mit dem <b>Quadrat der Drehzahl</b>: Doppelte Drehzahl → vierfache Fliehkraft. Bei Außenspannung sinkt dadurch die wirksame Spannkraft – das Werkstück kann sich lösen.</p>
+
+<h3>Rechenbeispiel Spannkraft</h3>
+<table>
+<tr><th>Aufgabe</th><th>Rechnung</th><th class="c">Ergebnis</th></tr>
+<tr><td>Schnittkraft F<sub>c</sub> = 2345 N an d = 60 mm, gespannt auf d<sub>sp</sub> = 50 mm, µ = 0,15, S = 1,5</td><td class="f">F<sub>sp</sub> = 1,5·2345·60 / (0,15·50)</td><td class="c">≈ 28 100 N</td></tr>
+<tr><td>Fliehkraft bei n = 2000 1/min, 3 Backen je 1,0 kg, r<sub>s</sub> = 0,06 m</td><td class="f">F<sub>f</sub> = 3·1,0·0,06·(π·2000/30)²</td><td class="c">≈ 7900 N</td></tr>
+<tr><td>erforderliche Spannkraft im Stillstand</td><td class="f">F<sub>sp0</sub> = 1,5·(28 140 + 7896)</td><td class="c">≈ 54 000 N</td></tr>
+<tr><td>Prüfung Grenze</td><td class="f">7896 / 54 054</td><td class="c">≈ 15 % &lt; 67 % → zulässig</td></tr>
+<tr><td>Fliehkraft derselben Backen bei 4000 1/min</td><td class="f">F<sub>f</sub> = 3·1,0·0,06·(π·4000/30)²</td><td class="c">≈ 31 600 N (4-fach)</td></tr>
+</table>
+<p class="small">Schnittkraft aus dem Beispiel C45 im Kapitel „Schnittdaten Drehen“. Werte nur zur Veranschaulichung – im Betrieb gelten die Tabellen und Diagramme des Futterherstellers.</p>
+
+<h3>Sicherheit beim Spannen</h3>
+<table>
+<tr><th>Regel</th><th>Grund</th></tr>
+<tr><td>Futterschlüssel nie stecken lassen</td><td>wird beim Anlaufen herausgeschleudert</td></tr>
+<tr><td>Backen nicht über den Futterrand hinaus ausfahren; Mindestspannlänge beachten</td><td>Backenbruch, Werkstück löst sich</td></tr>
+<tr><td>zulässige Drehzahl des Futters (Gravur) beachten, besonders mit Aufsatzbacken</td><td>Fliehkraft, Spannkraftverlust</td></tr>
+<tr><td>Kraftspannfutter regelmäßig schmieren und Spannkraft prüfen (Spannkraftmesser)</td><td>Schmutz und fehlende Schmierung senken die Spannkraft stark</td></tr>
+<tr><td>lange, dünne Teile abstützen (Reitstock, Lünette)</td><td>Durchbiegung, Herausschleudern</td></tr>
+</table>

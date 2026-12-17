@@ -1,0 +1,73 @@
+<h2 class="pb">Kleben: Klebstoffe, Fugen, Vorbehandlung, Berechnung</h2>
+<p class="small">Kurzüberblick (physikalisch abbindend / chemisch reagierend, τ = F/(l<sub>ü</sub> · b)) steht im Kapitel „Fügetechnik“. Hier: Auswahltabelle, klebgerechte Fugen, Oberflächenvorbehandlung und Rechner.</p>
+
+<h3>Klebstoffarten im Metallbau (Richtwerte)</h3>
+<table>
+<tr><th>Klebstoff</th><th>Härtung</th><th class="c">Zugscherfestigkeit N/mm²</th><th class="c">Spalt mm</th><th class="c">Einsatz °C</th><th>typischer Einsatz</th></tr>
+<tr><td>Epoxid 2K (EP)</td><td>Mischen, kalt oder warm</td><td class="c">10 – 30</td><td class="c">0,05 – 0,5 (gefüllt bis ca. 3)</td><td class="c">−40 … +80 bis 120</td><td>Strukturklebung Metall, Verbund, Reparatur</td></tr>
+<tr><td>Epoxid 1K warmhärtend</td><td>Wärme (ca. 120 – 180 °C)</td><td class="c">25 – 40</td><td class="c">0,05 – 0,3</td><td class="c">bis ca. 150</td><td>Karosserie-Rohbau, Serienbauteile</td></tr>
+<tr><td>Methacrylat 2K (MMA)</td><td>Mischen oder Aktivator</td><td class="c">15 – 30</td><td class="c">0,1 – 5</td><td class="c">−55 … +120</td><td>schnell, wenig Vorbehandlung, Metall und Kunststoff</td></tr>
+<tr><td>Cyanacrylat (CA)</td><td>Feuchtigkeit, Sekunden</td><td class="c">10 – 25</td><td class="c">bis ca. 0,1 – 0,2</td><td class="c">−40 … +80 (Sondertypen höher)</td><td>Kleinteile, Gummi, Kunststoff; spröde, nicht schälfest</td></tr>
+<tr><td>Anaerob (Fügen, Sichern)</td><td>Luftabschluss + Metallkontakt</td><td class="c">15 – 30 (Druckscherfestigkeit)</td><td class="c">bis ca. 0,25</td><td class="c">−55 … +150</td><td>Welle-Nabe, Schraubensicherung, Flächendichtung</td></tr>
+<tr><td>Polyurethan (PUR)</td><td>Luftfeuchte (1K) oder 2K</td><td class="c">3 – 15</td><td class="c">0,2 – 5</td><td class="c">−40 … +90</td><td>elastische Verbindungen, Scheiben, Fahrzeugbau</td></tr>
+<tr><td>Silikon / MS-Polymer</td><td>Luftfeuchte</td><td class="c">1 – 3</td><td class="c">1 – 10</td><td class="c">−50 … +150 (Silikon bis ca. 200)</td><td>Dichtkleben, Ausgleich von Wärmedehnung</td></tr>
+<tr><td>Schmelzklebstoff (Hotmelt)</td><td>Abkühlen</td><td class="c">1 – 5</td><td class="c">0,1 – 2</td><td class="c">bis ca. 60 – 80</td><td>Montage, Verpackung, schnelle Handfestigkeit</td></tr>
+</table>
+<p class="small">Richtwerte für Klebstoffklassen; Zugscherfestigkeit nach EN 1465 an Stahl oder Aluminium, Druckscherfestigkeit (anaerob) nach ISO 10123. Belegte Stichproben: MMA-Strukturklebstoff 22 – 30 N/mm² auf Stahl, Spaltfüllung bis 5 mm, −55 … +120 °C; Epoxid 10 – 32 N/mm² (Herstellertabelle R&amp;G); anaerober Fügeklebstoff ≥ 25 N/mm² Stahl, Aluminium ca. 17 N/mm², Spalt bis 0,25 mm (Henkel-Datenblatt). Übrige Werte aus Fachwissen (offen). Produktdatenblatt hat immer Vorrang.</p>
+
+<h3>Beanspruchung und Fugengestaltung</h3>
+<div class="figs">
+<figure class="b">
+<svg viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="11">
+<rect x="10" y="20" width="70" height="8" fill="#eef2ff" stroke="#000"/><rect x="50" y="28" width="70" height="8" fill="#eef2ff" stroke="#000"/><rect x="50" y="26" width="30" height="3" fill="#e33"/>
+<text x="20" y="60">einschnittig</text><text x="20" y="74">(Biegemoment)</text>
+<rect x="150" y="24" width="50" height="8" fill="#eef2ff" stroke="#000"/><rect x="204" y="24" width="50" height="8" fill="#eef2ff" stroke="#000"/>
+<rect x="175" y="16" width="55" height="6" fill="#ddd" stroke="#000"/><rect x="175" y="34" width="55" height="6" fill="#ddd" stroke="#000"/>
+<text x="160" y="60">zweischnittige</text><text x="160" y="74">Laschung</text>
+<polygon points="290,20 350,20 330,30 290,30" fill="#eef2ff" stroke="#000"/><polygon points="350,20 390,20 390,30 330,30" fill="#ddd" stroke="#000"/><line x1="350" y1="20" x2="330" y2="30" stroke="#e33" stroke-width="2"/>
+<text x="295" y="60">Schäftung</text><text x="295" y="74">(Winkel α)</text>
+<text x="10" y="110">günstig: Schub, Druck   ungünstig: Schälen, Spalten (Kraft an einer Kante), reiner Zug</text>
+</svg>
+<figcaption>Überlappungsformen; rot = Klebfuge</figcaption>
+</figure>
+</div>
+<table>
+<tr><th>Regel</th><th>Begründung</th></tr>
+<tr><td>Kraft möglichst als Schub in die Fuge leiten</td><td>Klebstoffe tragen auf Schub und Druck gut, auf Schälen nur einen Bruchteil</td></tr>
+<tr><td>Fläche groß, Überlappung nicht übermäßig lang</td><td>Schubspannung häuft sich an den Überlappungsenden; ab einer gewissen Länge steigt die Tragkraft kaum noch (bei dünnen Metallblechen meist bei ca. 10 – 25 mm, Richtwert)</td></tr>
+<tr><td>Breite erhöhen statt Länge</td><td>Tragkraft wächst etwa proportional mit der Breite b</td></tr>
+<tr><td>Schälen verhindern</td><td>Enden anschrägen, zusätzlich nieten, falzen, punktschweißen (Hybridfügen) oder Kanten umbördeln</td></tr>
+<tr><td>Klebschicht gleichmäßig dünn</td><td>für Strukturklebstoffe meist ca. 0,1 – 0,3 mm; Abstandshalter (Glaskugeln, Draht) im Klebstoff sichern die Dicke</td></tr>
+<tr><td>Schäftung bei gleich dicken Teilen</td><td>Schäftlänge <span class="f">l = s / tan α</span>; kleiner Winkel (ca. 5 – 15°) ergibt große Fläche und kaum Normalspannung</td></tr>
+</table>
+
+<h3>Oberflächenvorbehandlung</h3>
+<table>
+<tr><th>Stufe</th><th>Verfahren</th><th>Hinweis</th></tr>
+<tr><td>1 Reinigen, Entfetten</td><td>Lösemittel (Isopropanol, Aceton), wässrige Reiniger</td><td>Tuch nur in eine Richtung, mit sauberem Tuch nachwischen; immer erforderlich</td></tr>
+<tr><td>2 Mechanisch</td><td>Schleifen (z. B. Körnung 80 – 180), Strahlen (Korund)</td><td>entfernt Oxid und Walzhaut, vergrößert die Oberfläche; danach erneut entfetten</td></tr>
+<tr><td>3 Chemisch</td><td>Beizen, Anodisieren (Al), Phosphatieren, Silan-/Primerauftrag</td><td>höchste Alterungsbeständigkeit, besonders bei Aluminium unter Feuchte</td></tr>
+<tr><td>3 Physikalisch</td><td>Plasma, Corona, Beflammen</td><td>für unpolare Kunststoffe (PE, PP), die sonst kaum haften</td></tr>
+<tr><td>Prüfen</td><td>Wassertropfen- bzw. Benetzungstest, Testtinten</td><td>gleichmäßig benetzende Fläche = gute Klebvoraussetzung</td></tr>
+<tr><td>Zeitfenster</td><td>bald nach der Vorbehandlung kleben</td><td>frische Oxid- und Schmutzschichten mindern die Haftung</td></tr>
+</table>
+<p class="small">Fachwissen in eigener Zusammenfassung; vgl. Leitfaden „Kleben im Metallhandwerk“ (Industrieverband Klebstoffe) und Herstellerleitfäden (3M). Schutzmaßnahmen nach Sicherheitsdatenblatt: Hautkontakt mit Epoxid und Isocyanaten (PUR) vermeiden (Sensibilisierung), Cyanacrylat verklebt Haut in Sekunden, für Lüftung sorgen.</p>
+
+<h3>Berechnung</h3>
+<table>
+<tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr>
+<tr><td>Zulässige Kraft Überlappung</td><td><span class="f">F<sub>zul</sub> = τ<sub>B</sub> · b · l<sub>ü</sub> · f<sub>A</sub> / S</span></td><td>f<sub>A</sub> = Abminderung für Alterung, Temperatur, Dauerlast (Produkt mehrerer Faktoren, oft zusammen 0,3 – 0,6, Richtwert); S = Sicherheit</td></tr>
+<tr><td>Überlappung gleichfest zum Blech</td><td><span class="f">l<sub>ü</sub> = s · R<sub>m</sub> / τ<sub>B</sub></span></td><td>wie beim Löten (Rechner „Überlappungslänge Lötnaht“); wegen der Spannungsspitzen nur Überschlag</td></tr>
+<tr><td>Welle-Nabe, Drehmoment</td><td><span class="f">M<sub>t</sub> = τ<sub>zul</sub> · π · d² · l / 2000</span></td><td>M<sub>t</sub> in N·m, d und l in mm</td></tr>
+<tr><td>Welle-Nabe, Axialkraft</td><td><span class="f">F<sub>a</sub> = τ<sub>zul</sub> · π · d · l</span></td><td>Klebfläche = Mantelfläche</td></tr>
+<tr><td>Schäftung, Schub</td><td><span class="f">τ = F · sin α · cos α / (b · s)</span></td><td rowspan="2">α = Winkel zwischen Fuge und Kraftrichtung; Fläche b · s / sin α</td></tr>
+<tr><td>Schäftung, Normalspannung</td><td><span class="f">σ = F · sin² α / (b · s)</span></td></tr>
+<tr><td>Topfzeit bei anderer Temperatur</td><td><span class="f">t<sub>2</sub> ≈ t<sub>1</sub> · 2<sup>(T<sub>1</sub> − T<sub>2</sub>)/10 K</sup></span></td><td>Faustregel: je 10 K wärmer etwa halbe Topf- und Härtezeit (Reaktionsgeschwindigkeit)</td></tr>
+</table>
+<p class="small">Formeln aus Gleichgewicht und Geometrie hergeleitet; τ<sub>B</sub> aus Datenblatt (Prüfwert an der Normprobe, meist l<sub>ü</sub> = 12,5 mm, b = 25 mm, s = 1,6 mm nach EN 1465). Die 10-K-Regel ist eine Näherung (RGT-Regel), Herstellerangaben beachten.</p>
+
+<h3>Rechenbeispiele</h3>
+<p><b>Überlappung</b> 25 × 12,5 mm, Epoxid τ<sub>B</sub> = 20 N/mm², f<sub>A</sub> = 0,5, S = 2: <span class="f">F<sub>zul</sub> = 20 · 25 · 12,5 · 0,5/2 ≈ 1560 N</span> (Bruchlast der Probe ohne Abminderung 6250 N).<br>
+<b>Welle-Nabe</b> d = 20 mm, l = 20 mm, anaerob mit τ<sub>zul</sub> = 10 N/mm²: <span class="f">M<sub>t</sub> = 10 · π · 400 · 20/2000 ≈ 126 N·m</span>; <span class="f">F<sub>a</sub> = 10 · π · 20 · 20 ≈ 12,6 kN</span>.<br>
+<b>Schäftung</b> s = 2 mm, b = 25 mm, α = 10°, F = 5 kN: <span class="f">τ ≈ 17,1 N/mm²</span>, <span class="f">σ ≈ 3,0 N/mm²</span>, Schäftlänge <span class="f">l = 2/tan 10° ≈ 11,3 mm</span>.<br>
+<b>Topfzeit</b> 30 min bei 23 °C → bei 33 °C <span class="f">t ≈ 15 min</span>, bei 13 °C ≈ 60 min.</p>

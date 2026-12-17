@@ -1,0 +1,125 @@
+<h2 class="pb">Linien, Schrift, Maßstäbe, Formate</h2>
+<p>Dieses Kapitel ergänzt die Kurzübersicht im Kapitel „Technisches Zeichnen“ um Linienbreiten, Linienaufbau, Schriftmaße, die vollständige Maßstabsreihe und die Blattformate mit Rahmen. Wofür welche Linie verwendet wird, steht dort; hier geht es um das „Wie dick, wie lang, wie groß“.</p>
+
+<h3>Linienbreiten und Liniengruppen (ISO 128)</h3>
+<p>Die Linienbreiten bilden eine Reihe mit dem Stufensprung √2 ≈ 1,4. Damit bleiben Breitenverhältnisse erhalten, wenn eine Zeichnung von A3 auf A4 verkleinert (Faktor 1/√2) oder umgekehrt vergrößert wird.</p>
+<div class="two">
+<table>
+<tr><th colspan="9">Reihe der Linienbreiten d in mm</th></tr>
+<tr><td class="c">0,13</td><td class="c">0,18</td><td class="c">0,25</td><td class="c">0,35</td><td class="c">0,5</td><td class="c">0,7</td><td class="c">1</td><td class="c">1,4</td><td class="c">2</td></tr>
+<tr><td colspan="9" class="small">Breitenverhältnis sehr breit : breit : schmal = 4 : 2 : 1. Im Maschinenbau werden nur breite und schmale Linien verwendet.</td></tr>
+</table>
+<table>
+<tr><th>Liniengruppe</th><th class="c">breit</th><th class="c">schmal</th><th class="c">Schrift (d / h)</th></tr>
+<tr><td>0,25</td><td class="c">0,25</td><td class="c">0,13</td><td class="c">0,18 / 1,8</td></tr>
+<tr><td>0,35</td><td class="c">0,35</td><td class="c">0,18</td><td class="c">0,25 / 2,5</td></tr>
+<tr><td><b>0,5</b></td><td class="c">0,5</td><td class="c">0,25</td><td class="c">0,35 / 3,5</td></tr>
+<tr><td><b>0,7</b></td><td class="c">0,7</td><td class="c">0,35</td><td class="c">0,5 / 5</td></tr>
+<tr><td>1</td><td class="c">1</td><td class="c">0,5</td><td class="c">0,7 / 7</td></tr>
+</table>
+</div>
+<p class="small">Alle Werte in mm. Fett: im Maschinenbau bevorzugte Gruppen (0,5 für A4/A3, 0,7 für größere Formate). Die Zuordnung der Schriftgröße zur Liniengruppe ist eine übliche Praxis (Schrift-Linienbreite = h/10), keine starre Vorschrift. Quelle: Reihe nach ISO 128-20 (Normauszug, Suchergebnis), Gruppen eigene Zusammenstellung.</p>
+
+<h3>Aufbau unterbrochener Linien</h3>
+<p>Die Längen der Linienelemente werden als Vielfache der Linienbreite d angegeben. Dadurch wirken breite und schmale Strichlinien gleich proportioniert.</p>
+<table>
+<tr><th>Element</th><th class="c">Länge</th><th>Beispiel d = 0,25 mm</th><th>vorkommend in</th></tr>
+<tr><td>Punkt</td><td class="c">≤ 0,5 d</td><td>≤ 0,13 mm (praktisch: Punkt)</td><td>Strichpunkt-, Strich-Zweipunktlinie</td></tr>
+<tr><td>Lücke</td><td class="c">3 d</td><td>0,75 mm</td><td>alle unterbrochenen Linien</td></tr>
+<tr><td>Strich</td><td class="c">12 d</td><td>3 mm</td><td>Strichlinie (verdeckte Kanten)</td></tr>
+<tr><td>langer Strich</td><td class="c">24 d</td><td>6 mm</td><td>Strichpunkt- und Strich-Zweipunktlinie</td></tr>
+</table>
+<p class="small">Richtwerte nach ISO 128-20/-21 (12 d Strich, 3 d Lücke und Punkt ≤ 0,5 d an Normauszug geprüft; 24 d für den langen Strich nur Fachwissen). Regeln: Linien beginnen und enden mit einem Strich; Mittellinien schneiden sich im Strich und ragen ca. 2 – 3 mm über den Umriss; in sehr kleinen Kreisen (unter ca. 12 mm) genügt eine schmale Volllinie als Mittellinie.</p>
+<div class="figs">
+<figure class="b"><svg class="s" viewBox="0 0 300 92">
+<line class="b" x1="10" y1="10" x2="150" y2="10"/><text x="160" y="12">01.2 Volllinie breit</text>
+<line class="t" x1="10" y1="24" x2="150" y2="24"/><text x="160" y="26">01.1 Volllinie schmal</text>
+<line class="t" x1="10" y1="38" x2="150" y2="38" style="stroke-dasharray:9 2.2"/><text x="160" y="40">02.1 Strichlinie schmal</text>
+<line class="t" x1="10" y1="52" x2="150" y2="52" style="stroke-dasharray:17 2.2 0.4 2.2"/><text x="160" y="54">04.1 Strichpunktlinie schmal</text>
+<line class="b" x1="10" y1="66" x2="150" y2="66" style="stroke-dasharray:24 3 0.6 3"/><text x="160" y="68">04.2 Strichpunktlinie breit</text>
+<line class="t" x1="10" y1="80" x2="150" y2="80" style="stroke-dasharray:17 2.2 0.4 2.2 0.4 2.2"/><text x="160" y="82">05.1 Strich-Zweipunktlinie schmal</text>
+</svg>Linientypen mit Kennnummer (eigene Skizze, nicht maßstäblich)</figure>
+</div>
+
+<h3>Normschrift (ISO 3098)</h3>
+<p>Für Zeichnungen wird die Schriftform B (Linienbreite h/10) bevorzugt, senkrecht oder um 15° nach rechts geneigt (75° zur Zeile). Schriftform A ist schmaler (Linienbreite h/14) und wird selten genutzt. Schrifthöhen folgen derselben √2-Reihe wie die Linien.</p>
+<div class="two">
+<table>
+<tr><th>Maß (Schriftform B)</th><th class="c">Anteil von h</th><th class="c">h = 3,5</th><th class="c">h = 5</th></tr>
+<tr><td>Großbuchstabenhöhe h</td><td class="c">10/10</td><td class="c">3,5</td><td class="c">5</td></tr>
+<tr><td>Kleinbuchstabenhöhe c</td><td class="c">7/10</td><td class="c">2,5</td><td class="c">3,5</td></tr>
+<tr><td>Abstand zwischen Zeichen a</td><td class="c">2/10</td><td class="c">0,7</td><td class="c">1</td></tr>
+<tr><td>Wortabstand e</td><td class="c">6/10</td><td class="c">2,1</td><td class="c">3</td></tr>
+<tr><td>Grundlinienabstand b (mind.)</td><td class="c">14/10</td><td class="c">4,9</td><td class="c">7</td></tr>
+<tr><td>Linienbreite d</td><td class="c">1/10</td><td class="c">0,35</td><td class="c">0,5</td></tr>
+</table>
+<table>
+<tr><th>Schrifthöhe h in mm</th><th>typische Verwendung</th></tr>
+<tr><td class="c">1,8</td><td>nur bei sehr kleinen Formaten / CAD-Ausnahmen</td></tr>
+<tr><td class="c">2,5</td><td>Toleranzangaben, Indizes</td></tr>
+<tr><td class="c">3,5</td><td>Maßzahlen, Texte (A4/A3)</td></tr>
+<tr><td class="c">5</td><td>Maßzahlen große Formate, Positionsnummern</td></tr>
+<tr><td class="c">7</td><td>Zeichnungsnummer, Benennung im Schriftfeld</td></tr>
+<tr><td class="c">10 / 14 / 20</td><td>Überschriften, Kennbuchstaben großer Ansichten</td></tr>
+</table>
+</div>
+<p class="small">Alle Maße in mm, gerundet. Anteile von h nach ISO 3098 (Tabelle Schriftform B, an Normauszug der Ausgabe 1974 und Sekundärquelle geprüft; jüngere Ausgaben geben teils größere Grundlinienabstände an). Verwendung: übliche Praxis, Richtwerte. Der Zeichenabstand a darf bei Paaren wie „LA“ oder „TV“ halbiert werden.</p>
+
+<h3>Maßstäbe (ISO 5455)</h3>
+<table>
+<tr><th>Art</th><th>empfohlene Maßstäbe</th></tr>
+<tr><td>Vergrößerung</td><td>50 : 1 – 20 : 1 – 10 : 1 – 5 : 1 – 2 : 1</td></tr>
+<tr><td>natürliche Größe</td><td>1 : 1</td></tr>
+<tr><td>Verkleinerung</td><td>1 : 2 – 1 : 5 – 1 : 10 – 1 : 20 – 1 : 50 – 1 : 100 – 1 : 200 – 1 : 500 – 1 : 1000 (weiter bis 1 : 10 000)</td></tr>
+</table>
+<table>
+<tr><th>Rechnung</th><th>Formel</th><th>Beispiel</th></tr>
+<tr><td>Maßstab M = a : b</td><td><span class="f">l<sub>Z</sub> = l<sub>W</sub> · a / b</span></td><td>Welle 250 mm, M 1 : 5 → 50 mm gezeichnet</td></tr>
+<tr><td>wirkliches Maß</td><td><span class="f">l<sub>W</sub> = l<sub>Z</sub> · b / a</span></td><td>Einzelheit 5 : 1, gemessen 12 mm → 2,4 mm</td></tr>
+<tr><td>Flächen</td><td><span class="f">A<sub>Z</sub> = A<sub>W</sub> · (a / b)²</span></td><td>M 1 : 2 → Fläche nur ein Viertel so groß</td></tr>
+</table>
+<p class="small">l<sub>Z</sub> Zeichnungsmaß, l<sub>W</sub> wirkliches Maß (Werkstückmaß). Eingetragen wird immer das wirkliche Maß, nie das gezeichnete. Der Hauptmaßstab steht im Schriftfeld; abweichende Maßstäbe stehen bei der jeweiligen Ansicht, z. B. „Z (5 : 1)“. Rechner: <i>massstab</i>, <i>massstabfl</i>.</p>
+
+<h3>Blattformate (ISO 216) und Zeichnungsrahmen (ISO 5457)</h3>
+<p>A0 hat die Fläche 1 m² und das Seitenverhältnis 1 : √2. Jedes nächstkleinere Format entsteht durch Halbieren der langen Seite; das Seitenverhältnis bleibt gleich. Die B-Reihe liegt geometrisch zwischen den A-Formaten (B0 = 1000 mm × 1414 mm).</p>
+<div class="two">
+<table>
+<tr><th>Format</th><th class="c">Maße in mm</th><th class="c">Fläche</th><th class="c">rechnerisch</th></tr>
+<tr><td>A0</td><td class="c">841 × 1189</td><td class="c">1 m²</td><td class="c">840,9 × 1189,2</td></tr>
+<tr><td>A1</td><td class="c">594 × 841</td><td class="c">1/2 m²</td><td class="c">594,6 × 840,9</td></tr>
+<tr><td>A2</td><td class="c">420 × 594</td><td class="c">1/4 m²</td><td class="c">420,4 × 594,6</td></tr>
+<tr><td>A3</td><td class="c">297 × 420</td><td class="c">1/8 m²</td><td class="c">297,3 × 420,4</td></tr>
+<tr><td>A4</td><td class="c">210 × 297</td><td class="c">1/16 m²</td><td class="c">210,2 × 297,3</td></tr>
+<tr><td>A5</td><td class="c">148 × 210</td><td class="c">1/32 m²</td><td class="c">148,7 × 210,2</td></tr>
+<tr><td>A6</td><td class="c">105 × 148</td><td class="c">1/64 m²</td><td class="c">105,1 × 148,7</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Formeln (n = Formatnummer)</th></tr>
+<tr><td>kurze Seite</td><td><span class="f">a = 1000 mm · 2<sup>−(2n+1)/4</sup></span></td></tr>
+<tr><td>lange Seite</td><td><span class="f">b = 1000 mm · 2<sup>−(2n−1)/4</sup> = a · √2</span></td></tr>
+<tr><td>Fläche</td><td><span class="f">A = 2<sup>−n</sup> m²</span></td></tr>
+<tr><th colspan="2">Zeichnungsrahmen (Richtwerte)</th></tr>
+<tr><td>Heftrand</td><td>links 20 mm</td></tr>
+<tr><td>übrige Ränder</td><td>10 mm (alle Formate)</td></tr>
+<tr><td>Rahmenlinie</td><td>breite Volllinie (ca. 0,7 mm)</td></tr>
+<tr><td>Feldeinteilung</td><td>Felder ca. 50 mm, Buchstaben senkrecht, Ziffern waagerecht</td></tr>
+<tr><td>Zentriermarken</td><td>in der Mitte jeder Seite, für Verfilmen/Scannen</td></tr>
+<tr><td>Schriftfeld</td><td>rechts unten, max. 180 mm breit</td></tr>
+</table>
+</div>
+<p class="small">Normmaße nach ISO 216 (auf ganze mm gerundet, rechnerische Werte mit Python nachgerechnet). Rahmenangaben nach ISO 5457, nur aus Fachwissen (Richtwerte). Rechner: <i>aformat</i>, <i>aformatl</i> (liefern die ungerundeten Werte).</p>
+<div class="figs">
+<figure class="b"><svg class="s" viewBox="0 0 300 150">
+<rect class="t" x="5" y="5" width="290" height="140"/>
+<rect class="b" x="25" y="15" width="260" height="120"/>
+<line class="b" x1="155" y1="8" x2="155" y2="15"/><line class="b" x1="155" y1="135" x2="155" y2="142"/>
+<line class="b" x1="15" y1="75" x2="25" y2="75"/><line class="b" x1="285" y1="75" x2="292" y2="75"/>
+<rect class="t" x="185" y="105" width="100" height="30"/>
+<line class="t" x1="185" y1="115" x2="285" y2="115"/><line class="t" x1="235" y1="105" x2="235" y2="135"/>
+<text x="200" y="128">Schriftfeld</text>
+<line class="t" x1="5" y1="30" x2="25" y2="30"/><text x="7" y="27" style="font-size:6px">20</text>
+<line class="t" x1="285" y1="40" x2="295" y2="40"/><text x="286" y="37" style="font-size:6px">10</text>
+<text x="70" y="70">Zeichenfläche</text>
+<text x="160" y="24" style="font-size:6px">Zentriermarke</text>
+</svg>Blatt mit Heftrand (links 20 mm), Rand 10 mm, Zentriermarken und Schriftfeld rechts unten (eigene Skizze, nicht maßstäblich)</figure>
+</div>

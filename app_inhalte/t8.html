@@ -1,0 +1,110 @@
+<h2 class="pb">Stückliste und Schriftfeld</h2>
+<p>Schriftfeld und Stückliste verbinden die Zeichnung mit der Organisation: Das Schriftfeld identifiziert das Dokument, die Stückliste nennt alle Teile einer Baugruppe mit Menge und Sachnummer. Die wichtigsten Felder stehen kurz im Kapitel „Technische Kommunikation und Normung“; hier folgen Gliederung, Regeln und Beispiele.</p>
+
+<h3>Schriftfeld (ISO 7200) – Gliederung der Datenfelder</h3>
+<table>
+<tr><th>Gruppe</th><th>Datenfeld</th><th class="c">Pflicht</th><th>Hinweis</th></tr>
+<tr><td rowspan="6">identifizierend</td><td>rechtlicher Eigentümer (Firma)</td><td class="c">ja</td><td>Name oder Logo</td></tr>
+<tr><td>Sachnummer / Zeichnungsnummer</td><td class="c">ja</td><td>eindeutig im Unternehmen</td></tr>
+<tr><td>Änderungsindex</td><td class="c">–</td><td>z. B. A, B, C …; gehört zur Nummer</td></tr>
+<tr><td>Ausgabedatum</td><td class="c">ja</td><td>Datum der Freigabe dieses Standes</td></tr>
+<tr><td>Blattnummer / Blattanzahl</td><td class="c">ja / –</td><td>„Blatt 1/3“</td></tr>
+<tr><td>Sprachkennzeichen</td><td class="c">–</td><td>z. B. „de“</td></tr>
+<tr><td rowspan="2">beschreibend</td><td>Benennung (Titel)</td><td class="c">ja</td><td>Substantiv vorn: „Welle, abgesetzt“</td></tr>
+<tr><td>ergänzende Benennung</td><td class="c">–</td><td>Zusatz zur Benennung</td></tr>
+<tr><td rowspan="5">verwaltend</td><td>Erstellt durch</td><td class="c">ja</td><td>Name</td></tr>
+<tr><td>Genehmigt durch</td><td class="c">ja</td><td>Name der freigebenden Person</td></tr>
+<tr><td>Dokumentart</td><td class="c">ja</td><td>Einzelteilzeichnung, Gruppenzeichnung, Stückliste …</td></tr>
+<tr><td>Dokumentstatus</td><td class="c">–</td><td>in Arbeit, freigegeben, zurückgezogen</td></tr>
+<tr><td>verantwortliche Abteilung, technische Referenz, Blattgröße, Klassifikation</td><td class="c">–</td><td>nach Bedarf</td></tr>
+</table>
+<p class="small">Pflichtfelder wie im Kapitel „Technische Kommunikation und Normung“ (dort nach ISO 7200 aufgeführt); Gruppierung und optionale Felder nach ISO 7200:2004 aus Fachwissen, Normtabelle nicht eingesehen. Fachliche Zusatzfelder (Maßstab, Projektionssymbol, Werkstoff, Allgemeintoleranz, Oberflächenangabe, Kantenzustand, Masse) sind nicht Teil von ISO 7200, stehen aber meist in einem Zusatzfeld über oder neben dem Schriftfeld.</p>
+
+<div class="figs">
+<figure class="b"><svg class="s" viewBox="0 0 300 110">
+<rect class="b" x="10" y="10" width="280" height="90"/>
+<line class="t" x1="10" y1="40" x2="290" y2="40"/>
+<line class="t" x1="10" y1="70" x2="290" y2="70"/>
+<line class="t" x1="100" y1="10" x2="100" y2="100"/>
+<line class="t" x1="200" y1="40" x2="200" y2="100"/>
+<line class="t" x1="250" y1="70" x2="250" y2="100"/>
+<text style="font-size:6px" x="14" y="22">Zusatz: Maßstab, Projektion,</text><text style="font-size:6px" x="14" y="32">Toleranz, Werkstoff, Masse</text>
+<text style="font-size:6px" x="104" y="22">Verwaltung: erstellt, genehmigt, Dokumentart,</text><text style="font-size:6px" x="104" y="32">Status</text>
+<text style="font-size:6px" x="14" y="58">Eigentümer (Firma)</text>
+<text style="font-size:6px" x="104" y="52">Benennung</text><text style="font-size:6px" x="104" y="62">ergänzende Benennung</text>
+<text style="font-size:6px" x="204" y="58">Sachnummer</text>
+<text style="font-size:6px" x="14" y="88">Abteilung, Referenz</text>
+<text style="font-size:6px" x="104" y="88">Ausgabedatum, Sprache</text>
+<text style="font-size:6px" x="204" y="88">Index</text><text style="font-size:6px" x="254" y="88">Blatt</text>
+<line class="t" x1="10" y1="104" x2="290" y2="104"/><text style="font-size:6px" x="120" y="110">max. 180 mm breit</text>
+</svg>Mögliche Aufteilung eines Schriftfelds (eigenes Beispiel, nicht maßstäblich; die Norm legt die Felder fest, nicht ihre Anordnung)</figure>
+</div>
+
+<h3>Regeln zum Schriftfeld</h3>
+<ul>
+<li>Lage rechts unten in der Zeichenfläche; Leserichtung des Schriftfelds = Leserichtung der Zeichnung.</li>
+<li>Breite höchstens 180 mm, damit das Schriftfeld auch auf A4-Hochformat passt und gefaltete Formate es außen zeigen.</li>
+<li>Felder sind Datenfelder mit begrenzter Zeichenzahl, damit sie in PDM-/ERP-Systeme übernommen werden können.</li>
+<li>Änderungen werden im Änderungsfeld bzw. einer Änderungstabelle festgehalten: Index, Änderungsinhalt, Datum, Name.</li>
+</ul>
+
+<h3>Stückliste</h3>
+<div class="two">
+<table>
+<tr><th>Spalte</th><th>Inhalt</th></tr>
+<tr><td>Pos.</td><td>Positionsnummer, wie in der Gruppenzeichnung</td></tr>
+<tr><td>Menge</td><td>Anzahl je Baugruppe (bzw. Menge mit Einheit)</td></tr>
+<tr><td>Einheit</td><td>Stück, m, kg, l (bei Meterware, Schmierstoff …)</td></tr>
+<tr><td>Benennung</td><td>Substantiv vorn, z. B. „Scheibe“, „Welle“</td></tr>
+<tr><td>Sachnummer / Norm-Kurzbezeichnung</td><td>z. B. „ISO 4017 – M8 × 20 – 8.8“</td></tr>
+<tr><td>Werkstoff</td><td>z. B. „C45+QT“, „EN AW-6082 T6“; bei Normteilen meist im Normkurzzeichen enthalten</td></tr>
+<tr><td>Bemerkung</td><td>Halbzeug/Rohmaß, Zukaufteil, Lieferant</td></tr>
+</table>
+<table>
+<tr><th>Lage</th><th>Reihenfolge der Positionen</th></tr>
+<tr><td>auf der Zeichnung, direkt über dem Schriftfeld</td><td>von unten nach oben (Kopfzeile unten); so kann die Liste nach oben wachsen</td></tr>
+<tr><td>als eigenes Dokument (Blatt, Datei)</td><td>von oben nach unten (Kopfzeile oben)</td></tr>
+<tr><th>Ordnung</th><th></th></tr>
+<tr><td colspan="2">übliche Reihenfolge: Hauptteil(e) → weitere Einzelteile → Normteile → Hilfsstoffe; Positionsnummern fortlaufend ohne Lücken oder in Nummernkreisen (z. B. Normteile ab 100)</td></tr>
+</table>
+</div>
+<p class="small">Stücklisten-Inhalt nach ISO 7573 (Fachwissen, deckt sich mit dem Kapitel „Technische Kommunikation und Normung“). Lage und Leserichtung: übliche Praxis.</p>
+
+<h3>Stücklistenarten</h3>
+<table>
+<tr><th>Art</th><th>Aufbau</th><th>Einsatz</th></tr>
+<tr><td>Mengenübersichtsstückliste</td><td>jedes Teil einmal mit Gesamtmenge je Erzeugnis, ohne Struktur</td><td>Einkauf, Materialbedarf einfacher Erzeugnisse</td></tr>
+<tr><td>Strukturstückliste</td><td>alle Baugruppen und Teile mit Fertigungsstufe (Stufe 1, 2, 3 …)</td><td>zeigt den Aufbau, Montageplanung</td></tr>
+<tr><td>Baukastenstückliste</td><td>je Baugruppe eine eigene Liste nur der direkt darunterliegenden Teile</td><td>Wiederholbaugruppen, EDV-Verwaltung, wenig Doppelpflege</td></tr>
+<tr><td>Variantenstückliste</td><td>Grundliste plus Plus-/Minus-Positionen je Variante</td><td>Produktfamilien</td></tr>
+</table>
+
+<h3>Mengenauflösung – Beispiel</h3>
+<table>
+<tr><th>Stufe</th><th>Position</th><th class="c">Menge je übergeordnete Einheit</th><th class="c">Menge je Erzeugnis</th></tr>
+<tr><td class="c">0</td><td>Erzeugnis „Vorrichtung“</td><td class="c">–</td><td class="c">1</td></tr>
+<tr><td class="c">1</td><td>Baugruppe „Spanneinheit“</td><td class="c">2</td><td class="c">2</td></tr>
+<tr><td class="c">2</td><td>Zylinderschraube ISO 4762 – M6 × 16</td><td class="c">4</td><td class="c">2 · 4 = 8</td></tr>
+<tr><td class="c">1</td><td>Zylinderschraube ISO 4762 – M6 × 16 (direkt in der Grundplatte)</td><td class="c">6</td><td class="c">6</td></tr>
+<tr><td colspan="3">Mengenübersicht: Zylinderschraube M6 × 16 gesamt</td><td class="c">8 + 6 = 14</td></tr>
+</table>
+<p class="small">Für eine Serie von n Erzeugnissen wird mit n multipliziert und ggf. ein Zuschlag für Ausschuss oder Ersatzteile aufgeschlagen: <span class="f">M = n · m<sub>B</sub> · m<sub>T</sub> · (1 + z / 100 %)</span>; Beispiel n = 50, m<sub>B</sub> = 2, m<sub>T</sub> = 4, z = 5 % → M = 420 Stück. Kommt ein Teil in mehreren Zweigen vor, werden die Zweige einzeln gerechnet und addiert. Rechner: <i>stmenge</i> (ein Zweig). Bestände und Bestellmengen: Kapitel „Materialwirtschaft und Logistik“.</p>
+
+<h3>Positionsnummern (ISO 6433)</h3>
+<table>
+<tr><th>Regel</th><th>Erläuterung</th></tr>
+<tr><td>Hinweislinie</td><td>schmale Volllinie, endet mit Punkt in der Fläche des Teils (bzw. Pfeil an einer Kante); Hinweislinien dürfen sich nicht kreuzen und nicht parallel zu Schraffurlinien laufen</td></tr>
+<tr><td>Schriftgröße</td><td>deutlich größer als die Maßzahlen (z. B. h = 5 oder 7 mm bei Maßschrift 3,5 mm)</td></tr>
+<tr><td>Anordnung</td><td>in waagerechten Reihen oder senkrechten Spalten ausgerichtet, außerhalb der Teilkontur</td></tr>
+<tr><td>gleiche Teile</td><td>nur an einer Stelle positionieren; Menge steht in der Stückliste</td></tr>
+<tr><td>zusammengehörige Teile</td><td>z. B. Schraube, Scheibe, Mutter: eine gemeinsame Hinweislinie mit mehreren Positionsnummern zulässig</td></tr>
+<tr><td>Kennzeichnung</td><td>Positionsnummer frei oder in einem Kreis (betriebliche Festlegung)</td></tr>
+</table>
+<div class="figs f3">
+<figure><svg class="s" viewBox="0 0 120 70">
+<rect class="b" x="15" y="30" width="50" height="25"/><rect class="b" x="65" y="36" width="35" height="13"/>
+<circle class="fill" cx="35" cy="42" r="1.6"/><line class="t" x1="35" y1="42" x2="35" y2="14"/><text x="32" y="11" style="font-size:9px">1</text>
+<circle class="fill" cx="85" cy="42" r="1.6"/><line class="t" x1="85" y1="42" x2="85" y2="14"/><text x="82" y="11" style="font-size:9px">2</text>
+</svg>Positionsnummern in einer Reihe, Punkt in der Teilfläche (eigene Skizze)</figure>
+</div>
+<p class="small">Regeln nach ISO 6433 und üblicher Praxis (Fachwissen); Schriftgrößen sind Richtwerte.</p>

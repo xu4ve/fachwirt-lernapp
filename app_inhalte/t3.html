@@ -1,0 +1,98 @@
+<h2 class="pb">Darstellung von Normteilen</h2>
+<p>Normteile werden in Zeichnungen nicht formgetreu, sondern vereinfacht oder sinnbildlich dargestellt. Das spart Zeichenaufwand und macht die Zeichnung lesbarer; die genaue Form ergibt sich aus der Normbezeichnung in Stückliste oder Hinweis. Die Gewindedarstellung (ISO 6410) mit Linienzuordnung steht im Kapitel „Technisches Zeichnen“ und wird hier nur ergänzt.</p>
+
+<h3>Darstellungsstufen</h3>
+<table>
+<tr><th>Stufe</th><th>Inhalt</th><th>Einsatz</th></tr>
+<tr><td>formgetreu (ausführlich)</td><td>alle Konturen wie am Teil</td><td>nur wenn die Form selbst wichtig ist, z. B. Sonderzahnrad, Prospekt</td></tr>
+<tr><td>vereinfacht</td><td>Umriss bleibt erkennbar, Details (Zähne, Windungen, Wälzkörper, Gewindeflanken) durch Linien ersetzt</td><td>Einzelteil- und Gruppenzeichnungen</td></tr>
+<tr><td>sinnbildlich (Symbol)</td><td>nur ein Zeichen für die Funktion</td><td>Schemata, Getriebepläne, Übersichtszeichnungen</td></tr>
+</table>
+
+<h3>Gewinde und Schraubenverbindungen – Ergänzungen</h3>
+<table>
+<tr><th>Fall</th><th>Darstellung</th></tr>
+<tr><td>Gewindeauslauf</td><td>wird normalerweise nicht gezeichnet; nur wenn nötig als schräge schmale Linie</td></tr>
+<tr><td>Schraube vereinfacht (ISO 6410-3)</td><td>Fasen an Kopf und Mutter, Gewindeauslauf und Schaftübergang dürfen entfallen; Kopf als Rechteck</td></tr>
+<tr><td>Schraubenverbindung im Schnitt</td><td>Schraube, Mutter und Scheibe nicht geschnitten; das Außengewinde verdeckt das Innengewinde</td></tr>
+<tr><td>kleine Gewinde (Ø unter ca. 6 mm in der Zeichnung)</td><td>nur Mittellinie mit Hinweislinie und Gewindebezeichnung</td></tr>
+<tr><td>Gewindebezeichnung</td><td>an der Maßlinie des Nenndurchmessers, z. B. M12 × 1,5 – 6g; Linksgewinde mit Zusatz LH</td></tr>
+</table>
+
+<h3>Zahnräder (ISO 2203)</h3>
+<div class="two">
+<table>
+<tr><th>Kreis / Linie</th><th>Ansicht (Stirnseite)</th><th>Schnitt (Achse in der Bildebene)</th></tr>
+<tr><td>Kopfkreis / Kopflinie</td><td>breite Volllinie</td><td>breite Volllinie</td></tr>
+<tr><td>Teilkreis / Teillinie</td><td>schmale Strichpunktlinie</td><td>schmale Strichpunktlinie, über die Kontur hinaus</td></tr>
+<tr><td>Fußkreis / Fußlinie</td><td>schmale Volllinie oder weglassen</td><td>breite Volllinie</td></tr>
+<tr><td>Zähne</td><td colspan="2">nicht einzeln gezeichnet; im Schnitt werden Zähne nicht geschnitten (keine Schraffur im Zahnbereich)</td></tr>
+</table>
+<table>
+<tr><th colspan="2">Besonderheiten</th></tr>
+<tr><td>Schrägverzahnung</td><td>in der Ansicht drei schmale Volllinien in Richtung und Winkel der Zähne</td></tr>
+<tr><td>Radpaar im Eingriff, Ansicht</td><td>keines der Räder verdeckt das andere; beide Kopfkreise ganz zeichnen, Teilkreise berühren sich</td></tr>
+<tr><td>Radpaar im Eingriff, Schnitt</td><td>Zahn eines Rades sichtbar, der Kopf des Gegenrades dahinter als Strichlinie</td></tr>
+<tr><td>Verzahnungsdaten</td><td>Modul, Zähnezahl, Eingriffswinkel, Profilverschiebung, Qualität usw. in einer Tabelle neben der Zeichnung</td></tr>
+</table>
+</div>
+
+<div class="figs f4">
+<figure><svg class="s" viewBox="0 0 100 100">
+<circle class="b" cx="50" cy="50" r="40"/><circle class="cl" cx="50" cy="50" r="35"/><circle class="t" cx="50" cy="50" r="30"/>
+<circle class="b" cx="50" cy="50" r="10"/><line class="cl" x1="4" y1="50" x2="96" y2="50"/><line class="cl" x1="50" y1="4" x2="50" y2="96"/>
+</svg>Stirnrad, Ansicht: Kopfkreis breit, Teilkreis Strichpunkt, Fußkreis schmal</figure>
+<figure><svg class="s" viewBox="0 0 100 100">
+<defs><pattern id="hT3a" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#111" stroke-width="0.6"/></pattern></defs>
+<rect x="35" y="20" width="30" height="20" fill="url(#hT3a)" stroke="none"/><rect x="35" y="60" width="30" height="20" fill="url(#hT3a)" stroke="none"/>
+<rect class="b" x="35" y="10" width="30" height="80"/>
+<line class="b" x1="35" y1="20" x2="65" y2="20"/><line class="b" x1="35" y1="80" x2="65" y2="80"/>
+<line class="b" x1="35" y1="40" x2="65" y2="40"/><line class="b" x1="35" y1="60" x2="65" y2="60"/>
+<line class="cl" x1="28" y1="15" x2="72" y2="15"/><line class="cl" x1="28" y1="85" x2="72" y2="85"/>
+<line class="cl" x1="20" y1="50" x2="80" y2="50"/>
+</svg>Stirnrad im Schnitt: Zahnbereich (außen) ungeschnitten, Fußlinie breit, Radkörper schraffiert</figure>
+<figure><svg class="s" viewBox="0 0 100 100">
+<line class="cl" x1="5" y1="50" x2="95" y2="50"/>
+<rect class="b" x="5" y="38" width="90" height="24"/>
+<rect class="b" x="38" y="14" width="24" height="24"/><line class="b" x1="50" y1="18" x2="50" y2="34"/><line class="b" x1="42" y1="26" x2="58" y2="26"/>
+<rect class="b" x="38" y="62" width="24" height="24"/><line class="b" x1="50" y1="66" x2="50" y2="82"/><line class="b" x1="42" y1="74" x2="58" y2="74"/>
+</svg>Wälzlager allgemein vereinfacht auf Welle: Rechteck mit freistehendem aufrechtem Kreuz</figure>
+<figure><svg class="s" viewBox="0 0 100 100">
+<line class="b" x1="20" y1="20" x2="20" y2="80"/><line class="b" x1="80" y1="20" x2="80" y2="80"/>
+<polyline class="t" points="20,20 30,80 40,20 50,80 60,20 70,80 80,20"/>
+<line class="cl" x1="10" y1="50" x2="90" y2="50"/>
+<text x="12" y="94">Sinnbild Druckfeder</text>
+</svg>Schraubendruckfeder als Sinnbild (Zickzacklinie zwischen den Auflagen)</figure>
+</div>
+<p class="small">Eigene Skizzen, nicht maßstäblich. Linienzuordnung Zahnräder nach ISO 2203, Wälzlager nach ISO 8826-1, Federn nach ISO 2162-1: gängige Lehrinhalte, nur aus Fachwissen bzw. einer Sekundärquelle bestätigt.</p>
+
+<h3>Wälzlager (ISO 8826-1 und -2)</h3>
+<table>
+<tr><th>Darstellung</th><th>Kennzeichen</th><th>Verwendung</th></tr>
+<tr><td>allgemein vereinfacht (Teil 1)</td><td>Umriss als Rechteck (Außenmaße d, D, B), darin ein freistehendes aufrechtes Kreuz, das den Umriss nicht berührt; Bauart bleibt offen</td><td>Gruppen- und Gesamtzeichnungen, wenn die Lagerart nicht gezeigt werden muss</td></tr>
+<tr><td>Rechteck ohne Kreuz</td><td>nur der Umriss mit Schraffur oder leer</td><td>wenn nur der Platzbedarf gezeigt werden soll</td></tr>
+<tr><td>ausführlich vereinfacht (Teil 2)</td><td>im Rechteck lange Linie für die Wälzkörperachse (Lage der Druckrichtung) und kurze Linie, Kreis oder Rechteck für die Wälzkörperart (Kugel, Rolle, Nadel)</td><td>wenn Lagerart und Anordnung (z. B. X- oder O-Anordnung) erkennbar sein müssen</td></tr>
+<tr><td>formgetreu</td><td>Ringe geschnitten (Schraffur), Wälzkörper nicht geschnitten</td><td>Einbauzeichnungen, Prospekte</td></tr>
+</table>
+<p class="small">Die Lagerbezeichnung (z. B. Rillenkugellager 6205-2RS) steht in der Stückliste; Maße der Lagerreihen im Kapitel „Wälzlager“.</p>
+
+<h3>Federn (ISO 2162-1)</h3>
+<table>
+<tr><th>Feder</th><th>vereinfachte Darstellung (Ansicht)</th><th>im Schnitt</th></tr>
+<tr><td>Schraubendruckfeder</td><td>Windungen als gerade, schräge Linien; bei langen Federn nur die Endwindungen, dazwischen schmale Strichpunktlinie durch die Drahtmitten</td><td>Drahtquerschnitte als geschwärzte oder schraffierte Kreise</td></tr>
+<tr><td>Schraubenzugfeder</td><td>wie Druckfeder, Ösen in Ansicht gezeichnet</td><td>Drahtquerschnitte, Ösen in Ansicht</td></tr>
+<tr><td>Tellerfeder / Tellerfedersäule</td><td>Teller als geneigte Linien bzw. Rechtecke im Schnitt</td><td>Querschnitt geschwärzt</td></tr>
+<tr><td>Sinnbild</td><td colspan="2">Zickzacklinie (Schraubenfeder), Wellenlinie oder Kurzzeichen in Schemata</td></tr>
+<tr><td>Wickelrichtung</td><td colspan="2">rechtsgewickelt ist Standard; linksgewickelt in den Federdaten angeben</td></tr>
+</table>
+<p class="small">Federdaten (Drahtdurchmesser, Windungszahl, Längen, Kräfte) stehen in einer Tabelle bzw. einem Kraft-Weg-Diagramm neben der Darstellung. Federberechnung: Kapitel „Federn“.</p>
+
+<h3>Weitere Normteile – Kurzregeln</h3>
+<table>
+<tr><th>Element</th><th>Darstellung</th></tr>
+<tr><td>Keil- und Zahnwellen (ISO 6413)</td><td>Kopflinie breit, Fußlinie schmal (im Schnitt breit), Ende des Profils als breite Querlinie; Profilsymbol und Bezeichnung an der Hinweislinie</td></tr>
+<tr><td>Passfedern, Stifte, Niete</td><td>in Längsrichtung nicht geschnitten; Lage durch Schnitt quer zur Achse zeigen</td></tr>
+<tr><td>Zentrierbohrungen, Freistiche, Rändel</td><td>Symbol bzw. Kurzbezeichnung statt Formdarstellung, siehe eigene Kapitel</td></tr>
+<tr><td>Dichtringe (ISO 9222)</td><td>allgemein vereinfacht als Rechteck mit diagonalem Kreuz bzw. Symbol für Dichtlippe</td></tr>
+</table>
+<p class="small">Darstellung von Keil-/Zahnwellen und Dichtungen: Fachwissen, Richtlinie für Lehrzwecke; im Zweifel die jeweilige Norm einsehen.</p>
