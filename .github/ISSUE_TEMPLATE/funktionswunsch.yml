@@ -1,0 +1,16 @@
+name: Funktionswunsch
+description: Eine Idee für ein neues Thema, eine Formel oder eine Funktion.
+title: "Wunsch: "
+labels: ["wunsch"]
+body:
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Was fehlt dir?
+    validations:
+      required: true
+  - type: textarea
+    id: wozu
+    attributes:
+      label: Wofür brauchst du es?
+      description: Zum Beispiel ein Prüfungsteil oder eine Aufgabe aus dem Betrieb.

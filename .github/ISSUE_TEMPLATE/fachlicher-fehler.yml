@@ -1,0 +1,29 @@
+name: Fachlicher Fehler
+description: Ein Wert, eine Formel oder eine Lösung ist falsch.
+title: "Fachlicher Fehler: "
+labels: ["fachlich"]
+body:
+  - type: input
+    id: stelle
+    attributes:
+      label: Wo?
+      description: Kapitel, Formel oder Aufgabe, am besten der Link aus der Adresszeile (z. B. …/#rechner-schnitt).
+    validations:
+      required: true
+  - type: textarea
+    id: falsch
+    attributes:
+      label: Was steht dort?
+    validations:
+      required: true
+  - type: textarea
+    id: richtig
+    attributes:
+      label: Was wäre richtig?
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle
+      description: Norm, Fachbuch mit Seite oder Rechenweg. Bitte keine Seiten aus Prüfungen oder Büchern einfügen, nur die Angabe.
