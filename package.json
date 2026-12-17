@@ -1,0 +1,13 @@
+{
+  "name": "fachwirt-lernapp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python app_inhalte/build_app.py",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
