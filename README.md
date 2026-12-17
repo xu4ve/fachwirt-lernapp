@@ -4,6 +4,8 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 
 **Live:** [xu4ve.github.io/fachwirt-lernapp](https://xu4ve.github.io/fachwirt-lernapp/) *(wird von GitHub Pages bei jedem Push auf `main` neu gebaut)*
 
+**Download:** [Formelsammlung.html](https://github.com/xu4ve/fachwirt-lernapp/releases/latest/download/Formelsammlung.html), eine Datei, im Browser öffnen, läuft offline.
+
 ![Startseite](docs/startseite.jpg)
 ![Formelrechner](docs/formelrechner.jpg)
 
