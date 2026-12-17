@@ -1,5 +1,7 @@
 # Formelsammlung – Lern-App für Metallberufe und Technische Fachwirte
 
+[![CI](https://github.com/xu4ve/fachwirt-lernapp/actions/workflows/ci.yml/badge.svg)](https://github.com/xu4ve/fachwirt-lernapp/actions/workflows/ci.yml) [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE) [![Live-Demo](https://img.shields.io/badge/Live--Demo-GitHub%20Pages-brightgreen.svg)](https://xu4ve.github.io/fachwirt-lernapp/)
+
 Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem Formelrechner, zufällig erzeugten Übungsaufgaben, simulierten Prüfungen mit Noten und Situationsaufgaben nach dem Muster der Fachwirt-Prüfung. Läuft komplett im Browser, ohne Server, ohne Konto, offline-fähig als einzelne HTML-Datei.
 
 **Live:** [xu4ve.github.io/fachwirt-lernapp](https://xu4ve.github.io/fachwirt-lernapp/) *(wird von GitHub Pages bei jedem Push auf `main` neu gebaut)*
