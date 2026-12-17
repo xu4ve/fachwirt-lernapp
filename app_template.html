@@ -664,7 +664,9 @@ function fixLern(){
   if (lern[ALT] && !lern.situ) lern.situ = lern[ALT]; delete lern[ALT];
   ['stats', 'days', 'miss'].forEach(n => { if (!lern[n] || typeof lern[n] !== 'object' || Array.isArray(lern[n])) lern[n] = {}; });
   for (const n of ['stats', 'days', 'miss']) for (const k in lern[n]) if (!lern[n][k] || typeof lern[n][k] !== 'object') delete lern[n][k];
-  ['exams', 'situ'].forEach(n => { lern[n] = Array.isArray(lern[n]) ? lern[n].filter(x => x && typeof x === 'object') : []; });
+  // Einträge so prüfen, wie die Verlaufslisten sie anzeigen: Datum als Text, Prozent als Zahl
+  const OK = { exams: x => typeof x.code === 'string', situ: x => typeof x.teil === 'string' };
+  ['exams', 'situ'].forEach(n => { lern[n] = Array.isArray(lern[n]) ? lern[n].filter(x => x && typeof x.d === 'string' && Number.isFinite(x.p) && OK[n](x)) : []; });
   for (const n in LDEF) lern[n] = +lern[n] > 0 ? +lern[n] : LDEF[n];
   const T = lern.timer; if (!T || typeof T !== 'object' || (T.end != null && !isFinite(T.end))) lern.timer = { mode: 'work', end: null, left: null };
 }
