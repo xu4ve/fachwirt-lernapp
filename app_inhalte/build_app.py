@@ -56,7 +56,7 @@ for x in rows(extra_s):
     assert x[0] in ids, ("Sachaufgabe ohne Formel", x[0])
 data = json.dumps(chapters, ensure_ascii=False).replace("</", "<\\/")
 # Logik-Module (src/logik) als normalen Code einsetzen; die Tests importieren dieselben Dateien als ES-Module
-LOGIK = ["mathe", "zahlen", "solver", "suche", "punkteraster"]
+LOGIK = ["mathe", "zahlen", "solver", "suche", "punkteraster", "csv"]
 logik = "\n".join(re.sub(r"^export ", "", open(os.path.join(W, "src", "logik", n + ".js"), encoding="utf-8").read(), flags=re.M) for n in LOGIK)
 assert not re.search(r"^\s*(import|export)\b", logik, flags=re.M), "Modul nutzt import/export, das im Browser-Skript nicht geht"
 # Ansichten: Textteile des Skripts im selben Block-Gültigkeitsbereich, Reihenfolge wie früher im Template (sie zählt: const, laufende Anweisungen)
