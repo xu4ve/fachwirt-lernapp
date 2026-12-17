@@ -59,7 +59,13 @@ data = json.dumps(chapters, ensure_ascii=False).replace("</", "<\\/")
 LOGIK = ["mathe", "zahlen", "solver", "suche", "punkteraster"]
 logik = "\n".join(re.sub(r"^export ", "", open(os.path.join(W, "src", "logik", n + ".js"), encoding="utf-8").read(), flags=re.M) for n in LOGIK)
 assert not re.search(r"^\s*(import|export)\b", logik, flags=re.M), "Modul nutzt import/export, das im Browser-Skript nicht geht"
-out = tpl.replace("/*LOGIK*/", logik).replace("/*FORMELN*/", basis_f).replace("/*CHAPTERS*/", data).replace("/*EXTRA_F*/", extra_f).replace("/*EXTRA_W*/", extra_w).replace("/*EXTRA_S*/", extra_s).replace("/*EXTRA_A*/", extra_a)
+# Ansichten: Textteile des Skripts im selben Block-Gültigkeitsbereich, Reihenfolge wie früher im Template (sie zählt: const, laufende Anweisungen)
+ANSICHTEN = ["merkliste", "navigation", "rechner", "startseite", "bildtafeln", "kapitel", "suche", "aufgaben", "lernen", "pruefung",
+             "lerntimer", "tutor", "situationen", "tutor-chat", "start"]
+_vorhanden = sorted(f[:-3] for f in os.listdir(os.path.join(W, "src", "ansichten")) if f.endswith(".js"))
+assert _vorhanden == sorted(ANSICHTEN), "src/ansichten und ANSICHTEN passen nicht zusammen: " + str(set(_vorhanden) ^ set(ANSICHTEN))
+ansichten = "".join(open(os.path.join(W, "src", "ansichten", n + ".js"), encoding="utf-8").read() for n in ANSICHTEN).rstrip("\n")
+out = tpl.replace("/*ANSICHTEN*/", ansichten).replace("/*LOGIK*/", logik).replace("/*FORMELN*/", basis_f).replace("/*CHAPTERS*/", data).replace("/*EXTRA_F*/", extra_f).replace("/*EXTRA_W*/", extra_w).replace("/*EXTRA_S*/", extra_s).replace("/*EXTRA_A*/", extra_a)
 open(os.path.join(W, "metall_app.html"), "w", encoding="utf-8").write(out)
 print(len(chapters), "Kapitel (", len(extra), "Zusatzdateien ),", round(len(out) / 1024), "KB")
 
