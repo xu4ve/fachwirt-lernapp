@@ -11,3 +11,6 @@ __pycache__/
 *.bak
 .claude/
 .codex/
+node_modules/
+test-results/
+playwright-report/
