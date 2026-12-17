@@ -25,7 +25,7 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 ## Technik und Entscheidungen
 
 - **Eine Datei, keine Abhängigkeiten.** Vanilla JavaScript, HTML, CSS. Kein Framework, kein Bundler; die App selbst braucht kein `npm install` (nur die Oberflächentests nutzen Playwright). Die fertige App ist eine HTML-Datei, die man auch per USB-Stick weitergeben kann.
-- **Logik als Module.** Rechenkern (`src/logik/`: Löser, Zahlenformat, Suche, Punkteraster) liegt in ES-Modulen. Der Build setzt sie ins HTML ein, die Tests importieren sie direkt. So bleibt die App eine einzige Datei, und die Tests prüfen genau den ausgelieferten Code.
+- **Logik als Module.** Rechenkern (`src/logik/`: Löser, Zahlenformat, Suche, Punkteraster) liegt in ES-Modulen. Der Build setzt sie ins HTML ein, die Tests importieren sie direkt. Die Ansichten (`src/ansichten/`) sind dagegen reine Textteile ohne `import`/`export`, siehe „Bekannte Schwächen“. So bleibt die App eine einzige Datei, und die Tests prüfen genau den ausgelieferten Code.
 - **Inhalte getrennt vom Code.** Kapitel (`app_inhalte/*.html`), Formeln (`formeln_basis.js`, `formeln.js`), Aufgaben (`fallaufgaben.js`, `sachaufgaben.js`) und Wissensfragen (`wissen.js`) sind Daten. `app_inhalte/build_app.py` setzt sie in `app_template.html` ein.
 - **Der Build prüft die Daten** und bricht ab, bevor Fehler online gehen: doppelte Formel-IDs, Aufgaben mit Verweis auf fehlende Kapitel, Sachaufgaben ohne Formel.
 - **Formeln als Gleichung `f(x) = 0`.** Jede Formel ist eine Residuenfunktion; ein Newton-Verfahren mit Bisektions-Fallback löst nach jeder Größe auf.
@@ -58,7 +58,8 @@ python -m http.server 8765        # dann http://localhost:8765/Formelsammlung.ht
 ## Projektaufbau
 
 ```
-app_template.html          App: Oberfläche, Zustand, Darstellung
+app_template.html          Seitengerüst: HTML, CSS, gemeinsame Grundlagen (rund 400 Zeilen)
+src/ansichten/             Eine Datei je Ansicht (Rechner, Prüfung, Lernen, Suche …), Reihenfolge in build_app.py
 src/logik/                 Rechenkern als ES-Module (Löser, Zahlen, Suche, Punkteraster)
 formelsammlung_metall.html Grundkapitel des Tabellenbuchs
 app_inhalte/
@@ -88,7 +89,7 @@ Das Zeilenformat ist bewusst kompakt: 700 Formeln bleiben je eine Zeile und lass
 
 ## Bekannte Schwächen
 
-- `app_template.html` ist mit rund 1.400 Zeilen noch groß; Oberfläche und Zustand stecken in einem Skript. Nächster Schritt wäre, die Ansichten (Rechner, Prüfung, Lernen) ebenfalls in Module zu teilen.
+- Die Ansichten in `src/ansichten/` sind nur auf Dateien verteilt, keine echten Module: Der Build setzt sie in fester Reihenfolge in einen gemeinsamen Gültigkeitsbereich ein, und sie teilen sich den Zustand (`lern`, `exam`, `situ` …). Das ist bewusst der kleinste Schritt; das Ergebnis ist byte-identisch zur Datei vor der Aufteilung. Nächster Schritt wäre, den Zustand in ein eigenes Modul zu legen und die Ansichten per `import` daran zu binden.
 - Viele Zeilen in der Oberfläche sind lang, weil HTML-Vorlagen als Template-Strings im Code stehen.
 
 ## Entstehung
