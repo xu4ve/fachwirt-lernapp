@@ -24,7 +24,7 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 
 ## Technik und Entscheidungen
 
-- **Eine Datei, keine Abhängigkeiten.** Vanilla JavaScript, HTML, CSS. Kein Framework, kein Bundler, kein `npm install`. Die fertige App ist eine HTML-Datei, die man auch per USB-Stick weitergeben kann.
+- **Eine Datei, keine Abhängigkeiten.** Vanilla JavaScript, HTML, CSS. Kein Framework, kein Bundler; die App selbst braucht kein `npm install` (nur die Oberflächentests nutzen Playwright). Die fertige App ist eine HTML-Datei, die man auch per USB-Stick weitergeben kann.
 - **Logik als Module.** Rechenkern (`src/logik/`: Löser, Zahlenformat, Suche, Punkteraster) liegt in ES-Modulen. Der Build setzt sie ins HTML ein, die Tests importieren sie direkt. So bleibt die App eine einzige Datei, und die Tests prüfen genau den ausgelieferten Code.
 - **Inhalte getrennt vom Code.** Kapitel (`app_inhalte/*.html`), Formeln (`formeln_basis.js`, `formeln.js`), Aufgaben (`fallaufgaben.js`, `sachaufgaben.js`) und Wissensfragen (`wissen.js`) sind Daten. `app_inhalte/build_app.py` setzt sie in `app_template.html` ein.
 - **Der Build prüft die Daten** und bricht ab, bevor Fehler online gehen: doppelte Formel-IDs, Aufgaben mit Verweis auf fehlende Kapitel, Sachaufgaben ohne Formel.
@@ -36,19 +36,22 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 ## Qualitätssicherung
 
 - **Automatische Tests** (`tests/logic.test.mjs`, Node-Testrunner, ohne Abhängigkeiten): Zahlen- und Einheitenparser, Tippfehler-Distanz, alle 700 Formeln nach jeder Größe gelöst, Punkteraster aller offenen Aufgaben, Konsistenz der Situationsaufgaben (je 100 Punkte).
-- **CI** (`.github/workflows/ci.yml`): Bei jedem Push und Pull Request laufen Build und Tests; danach wird die Seite auf GitHub Pages veröffentlicht.
+- **Oberflächentests** (`e2e/app.spec.mjs`, Playwright, Chromium) gegen die gebaute Datei mit CSP: Startseite ohne Konsolenfehler, Rechner (vc = 150, d = 40 → n = 1.193,66), Prüfung starten, abgeben und benoten, Suche mit Tippfehler, beschädigter `localStorage`.
+- **CI** (`.github/workflows/ci.yml`): Bei jedem Push und Pull Request laufen Build, Logik- und Oberflächentests; danach wird die Seite auf GitHub Pages veröffentlicht.
 - **Audits in mehreren Runden** zu Sicherheit, Design, Funktion und fachlicher Richtigkeit. Gefundene und behobene Fehler, unter anderem:
   - Prototype-Pollution: Ein Link wie `#rechner-__proto__` legte die App lahm → Nachschlagetabelle ohne Prototyp.
   - Beschädigter `localStorage` führte zu Endlosschleifen und gespeichertem XSS → Validierung jedes Feldes beim Laden und beim Abgleich zwischen Tabs.
   - Suche blockierte bei 300 eingefügten Wörtern 8 Sekunden → Tippfehler-Korrektur auf die ersten Wörter begrenzt.
   - Der Formel-Löser akzeptierte bei Formeln mit `2^n` oder `e^x` Überlauf-Werte als Lösung (gefunden durch den Test über alle Formeln) → endliche, absolute Fehlerschranke.
+  - Ungültige Einträge im Prüfungsverlauf ließen die Seite „Prüfung simulieren“ stumm ausfallen (gefunden durch den Oberflächentest) → Verlaufseinträge werden beim Laden einzeln geprüft.
   - Richtige Antworten wie „88 dB(A)“ bekamen 0 Punkte → Einheitenerkennung erweitert.
 
 ## Lokal starten
 
 ```bash
 python app_inhalte/build_app.py   # erzeugt metall_app.html und Formelsammlung.html
-node --test tests/*.test.mjs      # Tests (Node 22+)
+node --test tests/*.test.mjs      # Logiktests (Node 22+)
+npm ci && npx playwright install chromium && npx playwright test   # Oberflächentests
 python -m http.server 8765        # dann http://localhost:8765/Formelsammlung.html
 ```
 
