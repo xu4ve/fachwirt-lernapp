@@ -31,7 +31,7 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 - **Formeln als Gleichung `f(x) = 0`.** Jede Formel ist eine Residuenfunktion; ein Newton-Verfahren mit Bisektions-Fallback löst nach jeder Größe auf.
 - **Robust gegen kaputte Daten.** Fortschritt liegt im `localStorage`. Beim Laden wird jeder Eintrag geprüft und Ungültiges verworfen, damit manipulierte oder beschädigte Daten die App weder einfrieren noch Code einschleusen.
 - **Barrierearm.** Tastaturbedienung, Sprunglink, ARIA-Beschriftungen, 44-px-Tippflächen auf Touch-Geräten, `prefers-reduced-motion`, Hell- und Dunkelmodus.
-- **Datenschutz.** Keine Tracker, keine Cookies; nichts verlässt den Browser. Die veröffentlichte Fassung (`Formelsammlung.html`, GitHub Pages) lädt auch keine externen Schriften; nur die Variante für claude.ai (`metall_app.html`) bindet Google Fonts ein.
+- **Datenschutz.** Keine Tracker, keine Cookies; nichts verlässt den Browser. Die veröffentlichte Fassung (`Formelsammlung.html`, GitHub Pages) lädt auch keine externen Schriften; nur die Variante für claude.ai (`metall_app.html`) bindet Google Fonts ein. Eine Content Security Policy in `Formelsammlung.html` (`default-src 'none'`, `connect-src 'none'`) erzwingt das: Der Browser blockiert jede Verbindung nach außen.
 
 ## Qualitätssicherung
 
