@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="noai">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Formelsammlung</title>
-<meta name="claude:search" content="Tabellenbuch-App für Metallausbildung und Technische Fachwirte mit 129 Kapiteln, 700 Rechnerformeln, über 1000 Wissensfragen, über 500 Sachaufgaben und 97 Situationsaufgaben im Prüfungsschema (Technischer Fachwirt) aus dem Betriebsalltag mit jedes Mal neuen Zahlen, von Technik und Chemie bis Buchführung, Finanzmathematik, Steuern, Recht und Personalführung voller Tabellen, Kennwerte und Zeichnungen, von Schnittdaten über Werkstoffe bis CNC. Ein Formelrechner mit Schiebereglern stellt jede Formel nach der gesuchten Größe um; die Startseite zeigt einen Drehzahl-Schnellrechner als Drehzahlmesser. Lernbereich mit Zufallsaufgaben, Bildfragen, Lerntimer und Prüfungsgenerator (Zeitlimit, Punkte, Notenschlüssel, wiederholbare Prüfungsnummer), dazu ein KI-Tutor als Chat, der die Kapitel durchsucht und mit dem Rechner rechnet, sowie Merkliste, Verlauf und Volltextsuche (Strg K). Ruhige Optik mit großer Schrift, grauen Flächen und dunklem Modus.">
+<meta name="claude:search" content="Tabellenbuch-App für Metallausbildung und Technische Fachwirte mit 141 Kapiteln, 700 Rechnerformeln, über 1000 Wissensfragen, über 500 Sachaufgaben und 97 Situationsaufgaben im Prüfungsschema (Technischer Fachwirt) aus dem Betriebsalltag mit jedes Mal neuen Zahlen, von Technik und Chemie bis Buchführung, Finanzmathematik, Steuern, Recht und Personalführung voller Tabellen, Kennwerte und Zeichnungen, von Schnittdaten über Werkstoffe bis CNC. Ein Formelrechner mit Schiebereglern stellt jede Formel nach der gesuchten Größe um; die Startseite zeigt einen Drehzahl-Schnellrechner als Drehzahlmesser. Lernbereich mit Zufallsaufgaben, Bildfragen, Lerntimer und Prüfungsgenerator (Zeitlimit, Punkte, Notenschlüssel, wiederholbare Prüfungsnummer), dazu ein KI-Tutor als Chat, der die Kapitel durchsucht und mit dem Rechner rechnet, sowie Merkliste, Verlauf und Volltextsuche (Strg K). Ruhige Optik mit großer Schrift, grauen Flächen und dunklem Modus.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
 <style>
@@ -506,7 +506,7 @@ function renderHome(){
     const fc = cs.find(c => /<svg/.test(c.h)), svg = fc ? (fc.h.match(/<svg[\s\S]*?<\/svg>/) || [''])[0] : '', nf = F.filter(f => { const c = chOf(f); return c && c.g === gi; }).length;
     return `<a class="tile" href="#${cs[0].id}" style="--c:${col}"><div class="tart" aria-hidden="true">${svg}</div><h3>${esc(g)}</h3><div class="tags"><span>${cs.length} Kapitel</span>${nf ? `<span>${nf} Formeln</span>` : ''}</div><p>${GD[gi] || ''}</p><i class="tgo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>`; }).join('');
   $('#main').innerHTML = `<section class="hero">
-    <div><h2>Das Tabellenbuch für Metallberufe.</h2>
+    <div><h2>Formelsammlung und Lernhilfe für Metallberufe.</h2>
      <p>${CHAPTERS.length} Kapitel, ${F.length} umstellbare Formeln und ${FIGN} Zeichnungen. Mit Übungen und Prüfungen mit Punkten und Noten.</p>
      <div class="hbtns"><a class="btn" href="#rechner">Formelrechner öffnen</a><a class="btn ghost" href="#lernen">${lt ? 'Weiter üben' : 'Lernen starten'}</a><a class="btn ghost" href="#bilder">Bildtafeln</a></div></div>
     <div class="gauge" aria-live="polite"><h3>Drehzahl n = 1000 · v<sub>c</sub> / (π · d)</h3>

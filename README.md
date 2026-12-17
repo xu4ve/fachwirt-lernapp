@@ -2,7 +2,7 @@
 
 Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem Formelrechner, zufällig erzeugten Übungsaufgaben, simulierten Prüfungen mit Noten und Situationsaufgaben nach dem Muster der Fachwirt-Prüfung. Läuft komplett im Browser, ohne Server, ohne Konto, offline-fähig als einzelne HTML-Datei.
 
-**Live:** `https://xu4ve.github.io/fachwirt-lernapp/` *(wird von GitHub Pages bei jedem Push auf `main` neu gebaut)*
+**Live:** [xu4ve.github.io/fachwirt-lernapp](https://xu4ve.github.io/fachwirt-lernapp/) *(wird von GitHub Pages bei jedem Push auf `main` neu gebaut)*
 
 ![Startseite](docs/startseite.jpg)
 ![Formelrechner](docs/formelrechner.jpg)
