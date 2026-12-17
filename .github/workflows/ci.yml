@@ -24,6 +24,11 @@ jobs:
         run: python app_inhalte/build_app.py
       - name: Tests
         run: node --test tests/*.test.mjs
+      - name: Oberflächentests (Playwright)
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npx playwright test
       - name: Seite für GitHub Pages vorbereiten
         run: mkdir -p site && cp Formelsammlung.html site/index.html
       - uses: actions/upload-pages-artifact@v3
