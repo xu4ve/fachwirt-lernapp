@@ -77,3 +77,18 @@ test('Situationsaufgaben haben gültige Punkte und Lösungen', () => {
     }
   }
 });
+
+test('CSV-Export: Kopf, Zeilen je Typ, Excel-Formeln werden entschärft', async () => {
+  const { lernCsv } = await import('../src/logik/csv.js');
+  const out = lernCsv({
+    days: { '2026-12-01': { sec: 1800, tasks: 10, ok: 7 } }, stats: { 'Drehzahl; "x"': { n: 4, ok: 3 } },
+    exams: [{ d: '2026-12-02', code: '=CMD()', p: 71, got: 35, tot: 49 }], situ: [{ d: '2026-12-03', teil: 'Rechnungswesen', p: 64 }],
+  });
+  const z = out.trim().split('\r\n');
+  assert.equal(z[0], 'Typ;Datum;Bezeichnung;Erreicht;Möglich;Prozent;Minuten');
+  assert.equal(z[1], 'Lernzeit;2026-12-01;;7;10;70;30');
+  assert.equal(z[2], 'Übung;;"Drehzahl; ""x""";3;4;75;');
+  assert.equal(z[3], "Prüfung;2026-12-02;'=CMD();35;49;71;");
+  assert.equal(z[4], 'Situationsaufgabe;2026-12-03;Rechnungswesen;;;64;');
+  assert.equal(lernCsv({}).trim(), z[0]);
+});

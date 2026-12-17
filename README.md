@@ -20,7 +20,7 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 | **Üben** | Aufgaben mit Zufallswerten, Auswertung mit Toleranz, Einheiten und deutschem Zahlenformat („9.090 1/min“) |
 | **Prüfung simulieren** | Zufällige Prüfung nach Bereich und Dauer, Timer, Punkte, Note nach dem üblichen 100-Punkte-Schlüssel |
 | **Situationsaufgaben** | 97 Aufgaben, davon 6 große 240-Minuten-Aufgaben mit Anlagen; Punkteraster für offene Antworten |
-| **Lernen** | Lerntimer (Pomodoro), Tagesziel, Wochenstatistik, Liste schwacher Kapitel aus den Prüfungsergebnissen |
+| **Lernen** | Lerntimer (Pomodoro), Tagesziel, Wochenstatistik, Liste schwacher Kapitel aus den Prüfungsergebnissen, Export aller Ergebnisse als CSV (Excel-tauglich, lokal erzeugt) |
 
 ## Technik und Entscheidungen
 
@@ -36,7 +36,7 @@ Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem
 ## Qualitätssicherung
 
 - **Automatische Tests** (`tests/logic.test.mjs`, Node-Testrunner, ohne Abhängigkeiten): Zahlen- und Einheitenparser, Tippfehler-Distanz, alle 700 Formeln nach jeder Größe gelöst, Punkteraster aller offenen Aufgaben, Konsistenz der Situationsaufgaben (je 100 Punkte).
-- **Oberflächentests** (`e2e/app.spec.mjs`, Playwright, Chromium) gegen die gebaute Datei mit CSP: Startseite ohne Konsolenfehler, Rechner (vc = 150, d = 40 → n = 1.193,66), Prüfung starten, abgeben und benoten, Suche mit Tippfehler, beschädigter `localStorage`.
+- **Oberflächentests** (`e2e/app.spec.mjs`, Playwright, Chromium) gegen die gebaute Datei mit CSP: Startseite ohne Konsolenfehler, Rechner (vc = 150, d = 40 → n = 1.193,66), Prüfung starten, abgeben und benoten, Suche mit Tippfehler, beschädigter `localStorage`, CSV-Download.
 - **CI** (`.github/workflows/ci.yml`): Bei jedem Push und Pull Request laufen Build, Logik- und Oberflächentests; danach wird die Seite auf GitHub Pages veröffentlicht.
 - **Audits in mehreren Runden** zu Sicherheit, Design, Funktion und fachlicher Richtigkeit. Gefundene und behobene Fehler, unter anderem:
   - Prototype-Pollution: Ein Link wie `#rechner-__proto__` legte die App lahm → Nachschlagetabelle ohne Prototyp.

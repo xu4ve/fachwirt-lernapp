@@ -62,3 +62,13 @@ test('Kaputter localStorage legt die App nicht lahm', async ({ page }) => {
   }
   expect(f).toEqual([]);
 });
+
+test('Lern-Übersicht: Ergebnisse als CSV herunterladen', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('fsm-lern', JSON.stringify({ exams: [{ d: '2026-12-02', code: 'T-1', p: 71, got: 35, tot: 49 }] })));
+  await page.goto(APP + '#lernen');
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Ergebnisse als CSV' }).click()]);
+  expect(dl.suggestedFilename()).toMatch(/^lernergebnisse-\d{4}-\d{2}-\d{2}\.csv$/);
+  const text = (await import('node:fs')).readFileSync(await dl.path(), 'utf8');
+  expect(text).toContain('Typ;Datum;Bezeichnung;Erreicht;Möglich;Prozent;Minuten');
+  expect(text).toContain('Prüfung;2026-12-02;T-1;35;49;71;');
+});

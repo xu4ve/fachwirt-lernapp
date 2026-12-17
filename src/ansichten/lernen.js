@@ -46,7 +46,7 @@ function renderLernen(){
     <div class="week">${week.map(w => `<div><i style="height:${Math.max(2, w[1] / wmax * 100)}%" title="${w[1]} min"></i><span>${esc(w[0])}</span></div>`).join('')}</div>
     <div class="lbl2" style="margin-top:12px">Trefferquote nach Thema</div>
     ${ALL_CATS.map(c => { const s = lern.stats[c]; const p = s && s.n ? Math.round(s.ok / s.n * 100) : null; return `<div class="statrow"><span>${esc(c)}</span><div class="bar"><i style="width:${p || 0}%;background:${p === null ? 'transparent' : p >= 80 ? '#228c40' : p >= 60 ? '#e0a800' : '#bf1f26'}"></i></div><span class="small">${p === null ? '–' : p + ' %'}</span></div>`; }).join('')}
-    <button class="chip" id="lclear" style="margin-top:10px">Fortschritt löschen</button>
+    <button class="chip" id="lcsv" style="margin-top:10px">Ergebnisse als CSV</button> <button class="chip" id="lclear" style="margin-top:10px">Fortschritt löschen</button>
    </section>
   </div>`;
   const cats = () => [...document.querySelectorAll('#lcats .chip')].filter(b => b.getAttribute('aria-pressed') === 'true').map(b => b.dataset.c);
@@ -61,6 +61,7 @@ function renderLernen(){
   $('#lchq').addEventListener('input', e => { const v = e.target.value.trim().toLowerCase(); document.querySelectorAll('#lchl .chgrp').forEach(g => { let any = false; g.querySelectorAll('.chip').forEach(b => { const m = !v || b.textContent.toLowerCase().includes(v); b.hidden = !m; any = any || m; }); g.hidden = !any; }); });
   $('#lstart').onclick = () => { if (lern.chs.length) return startSession([], lern.n, null, lern.chs.map(id => CHAPTERS.findIndex(c => c.id === id))); const c = cats(); if (!c.length){ $('#lstart').textContent = 'Bitte mindestens ein Thema wählen'; return; } startSession(c, lern.n); };
   if ($('#lweak')) $('#lweak').onclick = () => startSession(weak, lern.n);
+  $('#lcsv').onclick = () => { const u = URL.createObjectURL(new Blob(['\ufeff' + lernCsv(lern)], { type: 'text/csv;charset=utf-8' })), a = document.createElement('a'); a.href = u; a.download = 'lernergebnisse-' + today() + '.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(u), 1000); };
   $('#lclear').onclick = () => { if (confirm('Gesamten Lernfortschritt in diesem Browser löschen?')){ lern.stats = {}; lern.days = {}; lern.exams = []; lern.situ = []; saveL(); renderLernen(); } };
   document.querySelectorAll('#tpre .chip').forEach(b => b.onclick = () => { lern.work = +b.dataset.w; lern.brk = +b.dataset.b; if (!lern.timer.end){ lern.timer = { mode: 'work', end: null, left: null }; } saveL(); renderLernen(); });
   document.querySelectorAll('#tgoal .chip').forEach(b => b.onclick = () => { lern.goal = +b.dataset.g; saveL(); renderLernen(); });
