@@ -67,4 +67,8 @@ print(len(chapters), "Kapitel (", len(extra), "Zusatzdateien ),", round(len(out)
 _s = open("metall_app.html", encoding="utf-8").read()
 _t = re.sub(r'<link[^>]*fonts\.g(oogleapis|static)\.com[^>]*>\n?', "", _s)
 assert "fonts.googleapis" not in _t
+# CSP: die Seite darf nichts nachladen und nichts verschicken; nur ihr eigenes Inline-Skript und -CSS laufen
+CSP = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+_t = _t.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="' + CSP + '">', 1)
+assert "Content-Security-Policy" in _t
 open("Formelsammlung.html", "w", encoding="utf-8").write(_t)
