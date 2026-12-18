@@ -80,7 +80,7 @@ input[type=range]::-moz-range-thumb{width:14px;height:14px;border:0;border-radiu
 .hero h2{font-size:clamp(34px,4.4vw,56px);line-height:1.04;letter-spacing:-.035em;margin:0 0 18px}
 .hero p{margin:0 0 24px;color:var(--mut);font-size:17px;max-width:44ch}
 .hbtns{display:flex;flex-wrap:wrap;gap:8px}
-.gauge h3{font-size:13px;margin:0 0 4px;color:var(--mut);font-weight:500}
+.gauge h3{font-size:13px;margin:0 0 4px;color:var(--mut);font-weight:500}.nw{white-space:nowrap}
 .gval{font-size:52px;line-height:1.1;letter-spacing:-.04em;margin-bottom:8px}.gval small{font-size:14px;color:var(--mut);letter-spacing:0;margin-left:8px}
 .gin label{display:grid;grid-template-columns:24px minmax(0,1fr) 84px;gap:12px;align-items:center;border-top:1px solid var(--line);padding:6px 0;font-size:14px}
 .gin output{text-align:right;font-size:13px}.gin em{position:absolute;clip-path:inset(50%);white-space:nowrap}
@@ -206,7 +206,7 @@ dialog.lb::backdrop{background:rgba(0,0,0,.6)}dialog.lb svg{width:100%;height:au
 .tutf{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--line)}
 .tutf textarea{flex:1;resize:none;height:64px;padding:8px 10px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r)}.tutf textarea:focus{outline:none;border-color:var(--ink)}.tutf .btn{align-self:stretch}
 .tutn{font-size:12px;color:var(--mut);padding:0 16px 10px}
-@container (max-width:760px){.hero,.cont,.io{grid-template-columns:minmax(0,1fr);gap:32px}.out{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}}
+@container (max-width:760px){.hero,.cont,.io{grid-template-columns:minmax(0,1fr);gap:32px}.out{order:-1;border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}}
 @media(max-width:900px){
 .wrap{grid-template-columns:minmax(0,1fr)}
 #nav{position:fixed;top:0;bottom:0;left:0;z-index:40;width:min(86vw,320px);height:100%;transform:translateX(-102%);transition:transform .2s}
@@ -352,7 +352,7 @@ mark{color:var(--ink)}
 <button class="tbtn" id="menu" aria-label="Kapitel öffnen" aria-expanded="false" aria-controls="nav">☰ Kapitel</button>
 <a class="brand" href="#buch" aria-label="Startseite"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="7" fill="#ff4f00"/><path d="M20 7.5 30.8 13.75v12.5L20 32.5 9.2 26.25v-12.5z" fill="none" stroke="#111214" stroke-width="2.8" stroke-linejoin="round"/><circle cx="20" cy="20" r="5.2" fill="none" stroke="#111214" stroke-width="2.8"/></svg><h1>Formelsammlung</h1></a>
 <nav class="seg" aria-label="Bereich"><a href="#buch" data-m="buch">Tabellenbuch</a><a href="#rechner" data-m="rechner">Rechner</a><a href="#lernen" data-m="lernen">Lernen</a><a href="#" id="tutbtn" data-m="tutor">KI-Tutor</a></nav>
-<div class="sbox"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/></svg><input id="q" type="search" placeholder="Suchen, z. B. Passfeder, H7, Kehlnaht, Drehzahl …" autocomplete="off" aria-label="Suche"><kbd class="kh">Strg K</kbd><div class="res" id="res" role="listbox"></div></div>
+<div class="sbox"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/></svg><input id="q" type="search" placeholder="Suchen: Passfeder, H7, Drehzahl …" autocomplete="off" aria-label="Suche"><kbd class="kh">Strg K</kbd><div class="res" id="res" role="listbox"></div></div>
 </header>
 <div id="prog" aria-hidden="true"></div>
 <div id="toast" role="status" aria-live="polite"></div>

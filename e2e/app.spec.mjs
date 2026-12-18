@@ -72,3 +72,32 @@ test('Lern-Übersicht: Ergebnisse als CSV herunterladen', async ({ page }) => {
   expect(text).toContain('Typ;Datum;Bezeichnung;Erreicht;Möglich;Prozent;Minuten');
   expect(text).toContain('Prüfung;2026-12-02;T-1;35;49;71;');
 });
+
+test('Sicherung: Lernstand als JSON speichern und wieder laden, kaputte Datei wird abgelehnt', async ({ page }) => {
+  page.on('dialog', d => d.accept());
+  const stand = { exams: [{ d: '2026-12-02', code: 'T-1', p: 71, got: 35, tot: 49 }], goal: 90 };
+  await page.addInitScript(s => { if (!localStorage.getItem('fsm-lern')) localStorage.setItem('fsm-lern', s); }, JSON.stringify(stand));
+  await page.goto(APP + '#lernen');
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.locator('#ljson').click()]);
+  expect(dl.suggestedFilename()).toMatch(/^lernstand-\d{4}-\d{2}-\d{2}\.json$/);
+  const datei = await dl.path();
+  await page.locator('#lclear').click();                       // alles löschen
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('fsm-lern')).exams.length)).toBe(0);
+  await page.locator('#limp').setInputFiles(datei);            // zurückladen
+  await expect(page.locator('#toast')).toContainText('geladen');
+  expect(await page.evaluate(() => { const l = JSON.parse(localStorage.getItem('fsm-lern')); return [l.exams[0].code, l.goal]; })).toEqual(['T-1', 90]);
+  // Datei ohne Kennung: nichts wird verändert
+  await page.locator('#limp').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"lern":{"exams":[]}}') });
+  await expect(page.locator('#toast')).toContainText('nicht erkannt');
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('fsm-lern')).exams.length)).toBe(1);
+});
+
+test('Handy: Rechner-Ergebnis steht über den Eingaben, Formel auf der Startseite bleibt zusammen', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(APP + '#rechner-schnitt');
+  const y = async s => (await page.locator(s).first().boundingBox()).y;
+  expect(await y('#ov')).toBeLessThan(await y('#in-vc'));
+  await page.goto(APP + '#buch');
+  const r = await page.locator('.gauge h3 .nw').boundingBox();
+  expect(r.height).toBeLessThan(40);                           // (π · d) steht in einer Zeile
+});
