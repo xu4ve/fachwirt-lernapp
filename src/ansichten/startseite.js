@@ -12,7 +12,7 @@ function renderHome(){
     <div><h2>Formelsammlung und Lernhilfe für Metallberufe.</h2>
      <p>${CHAPTERS.length} Kapitel, ${F.length} umstellbare Formeln und ${FIGN} Zeichnungen. Mit Übungen und Prüfungen mit Punkten und Noten.</p>
      <div class="hbtns"><a class="btn" href="#rechner">Formelrechner öffnen</a><a class="btn ghost" href="#lernen">${lt ? 'Weiter üben' : 'Lernen starten'}</a><a class="btn ghost" href="#bilder">Bildtafeln</a></div></div>
-    <div class="gauge" aria-live="polite"><h3>Drehzahl n = 1000 · v<sub>c</sub> / (π · d)</h3>
+    <div class="gauge" aria-live="polite"><h3>Drehzahl n = 1000 · v<sub>c</sub> / <span class="nw">(π · d)</span></h3>
      <div class="gval" id="gval">–</div>
      <div class="gin"><label for="gvc"><span>v<sub>c</sub><em> Schnittgeschwindigkeit</em></span><input id="gvc" type="range" min="10" max="400" step="5" value="${ui.hero.vc}"><output id="gvco"></output></label>
       <label for="gd"><span>d<em> Durchmesser</em></span><input id="gd" type="range" min="2" max="200" step="1" value="${ui.hero.d}"><output id="gdo"></output></label>
