@@ -1,50 +1,40 @@
-# Formelsammlung – Lern-App für Metallberufe und Technische Fachwirte
+# Formelsammlung Metall
 
-[![CI](https://github.com/xu4ve/fachwirt-lernapp/actions/workflows/ci.yml/badge.svg)](https://github.com/xu4ve/fachwirt-lernapp/actions/workflows/ci.yml) [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE) [![Live-Demo](https://img.shields.io/badge/Live--Demo-GitHub%20Pages-brightgreen.svg)](https://xu4ve.github.io/fachwirt-lernapp/)
+[![CI](https://github.com/xu4ve/fachwirt-lernapp/actions/workflows/ci.yml/badge.svg)](https://github.com/xu4ve/fachwirt-lernapp/actions/workflows/ci.yml) [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-blue.svg)](LICENSE)
 
-Eine Web-App zur Prüfungsvorbereitung: digitale Formelsammlung mit umstellbarem Formelrechner, zufällig erzeugten Übungsaufgaben, simulierten Prüfungen mit Noten und Situationsaufgaben nach dem Muster der Fachwirt-Prüfung. Läuft komplett im Browser, ohne Server, ohne Konto, offline-fähig als einzelne HTML-Datei.
+Ich bereite mich gerade auf den Technischen Fachwirt vor und habe mir dafür eine Lern-App gebaut. Das Herzstück ist ein Formelrechner: Formel wählen, bekannte Werte eintragen, und die App stellt selbst nach der gesuchten Größe um. Dazu gibt es Übungsaufgaben, Prüfungssimulationen und Situationsaufgaben im Stil der Fachwirt-Prüfung.
 
-**Live:** [xu4ve.github.io/fachwirt-lernapp](https://xu4ve.github.io/fachwirt-lernapp/) *(wird von GitHub Pages bei jedem Push auf `main` neu gebaut)*
+Die App läuft im Browser, braucht kein Konto und speichert nichts außerhalb deines Geräts.
 
-**Download:** [Formelsammlung.html](https://github.com/xu4ve/fachwirt-lernapp/releases/latest/download/Formelsammlung.html), eine Datei, im Browser öffnen, läuft offline.
+**[Ausprobieren](https://xu4ve.github.io/fachwirt-lernapp/)** · [Als Datei herunterladen](https://github.com/xu4ve/fachwirt-lernapp/releases/latest/download/Formelsammlung.html) (läuft auch offline)
 
 ![Startseite](docs/startseite.jpg)
 ![Formelrechner](docs/formelrechner.jpg)
 
-## Funktionen
+## Was drin ist
 
-| | |
-|---|---|
-| **Tabellenbuch** | 141 Kapitel, 147 technische Zeichnungen (SVG), Volltextsuche mit Tippfehler-Korrektur und Synonymen |
-| **Formelrechner** | 700 Formeln, nach jeder Größe umstellbar; numerischer Löser statt 700 × n handgeschriebener Umstellungen |
-| **Üben** | Aufgaben mit Zufallswerten, Auswertung mit Toleranz, Einheiten und deutschem Zahlenformat („9.090 1/min“) |
-| **Prüfung simulieren** | Zufällige Prüfung nach Bereich und Dauer, Timer, Punkte, Note nach dem üblichen 100-Punkte-Schlüssel |
-| **Situationsaufgaben** | 97 Aufgaben, davon 6 große 240-Minuten-Aufgaben mit Anlagen; Punkteraster für offene Antworten |
-| **Lernen** | Lerntimer (Pomodoro), Tagesziel, Wochenstatistik, Liste schwacher Kapitel aus den Prüfungsergebnissen, Export aller Ergebnisse als CSV (Excel-tauglich) sowie Sicherung des Lernstands als JSON-Datei zum Speichern und Wiederladen, beides lokal erzeugt |
+- Tabellenbuch mit 141 Kapiteln und einer Suche, die auch Tippfehler versteht
+- 700 Formeln, jede nach jeder Größe auflösbar
+- Übungsaufgaben mit Zufallswerten
+- Prüfungssimulation mit Timer und Note
+- 97 Situationsaufgaben mit Punkteraster
+- Lernstatistik; der Lernstand lässt sich als Datei sichern
 
-## Technik und Entscheidungen
+## Wie es funktioniert
 
-- **Eine Datei, keine Abhängigkeiten.** Vanilla JavaScript, HTML, CSS. Kein Framework, kein Bundler; die App selbst braucht kein `npm install` (nur die Oberflächentests nutzen Playwright). Die fertige App ist eine HTML-Datei, die man auch per USB-Stick weitergeben kann.
-- **Logik als Module.** Rechenkern (`src/logik/`: Löser, Zahlenformat, Suche, Punkteraster) liegt in ES-Modulen. Der Build setzt sie ins HTML ein, die Tests importieren sie direkt. Die Ansichten (`src/ansichten/`) sind dagegen reine Textteile ohne `import`/`export`, siehe „Bekannte Schwächen“. So bleibt die App eine einzige Datei, und die Tests prüfen genau den ausgelieferten Code.
-- **Inhalte getrennt vom Code.** Kapitel (`app_inhalte/*.html`), Formeln (`formeln_basis.js`, `formeln.js`), Aufgaben (`fallaufgaben.js`, `sachaufgaben.js`) und Wissensfragen (`wissen.js`) sind Daten. `app_inhalte/build_app.py` setzt sie in `app_template.html` ein.
-- **Der Build prüft die Daten** und bricht ab, bevor Fehler online gehen: doppelte Formel-IDs, Aufgaben mit Verweis auf fehlende Kapitel, Sachaufgaben ohne Formel.
-- **Formeln als Gleichung `f(x) = 0`.** Jede Formel ist eine Residuenfunktion; ein Newton-Verfahren mit Bisektions-Fallback löst nach jeder Größe auf.
-- **Robust gegen kaputte Daten.** Fortschritt liegt im `localStorage`. Beim Laden wird jeder Eintrag geprüft und Ungültiges verworfen, damit manipulierte oder beschädigte Daten die App weder einfrieren noch Code einschleusen.
-- **Barrierearm.** Tastaturbedienung, Sprunglink, ARIA-Beschriftungen, 44-px-Tippflächen auf Touch-Geräten, `prefers-reduced-motion`, Hell- und Dunkelmodus.
-- **Datenschutz.** Keine Tracker, keine Cookies; nichts verlässt den Browser. Die veröffentlichte Fassung (`Formelsammlung.html`, GitHub Pages) lädt auch keine externen Schriften; nur die Variante für claude.ai (`metall_app.html`) bindet Google Fonts ein. Eine Content Security Policy in `Formelsammlung.html` (`default-src 'none'`, `connect-src 'none'`) erzwingt das: Der Browser blockiert jede Verbindung nach außen.
+Die App ist eine einzige HTML-Datei ohne Abhängigkeiten. Kapitel, Formeln und Aufgaben liegen als Daten getrennt vom Code. Ein Python-Skript setzt alles zusammen und bricht ab, wenn etwas nicht zusammenpasst, zum Beispiel wenn eine Aufgabe auf ein Kapitel verweist, das es nicht gibt.
 
-## Qualitätssicherung
+Statt jede Formel drei- bis fünfmal von Hand umzustellen, ist jede als Gleichung f(x) = 0 hinterlegt. Ein Newton-Verfahren sucht die Lösung, und wenn es nicht konvergiert, übernimmt eine Bisektion.
 
-- **Automatische Tests** (`tests/logic.test.mjs`, Node-Testrunner, ohne Abhängigkeiten): Zahlen- und Einheitenparser, Tippfehler-Distanz, alle 700 Formeln nach jeder Größe gelöst, Punkteraster aller offenen Aufgaben, Konsistenz der Situationsaufgaben (je 100 Punkte).
-- **Oberflächentests** (`e2e/app.spec.mjs`, Playwright, Chromium) gegen die gebaute Datei mit CSP: Startseite ohne Konsolenfehler, Rechner (vc = 150, d = 40 → n = 1.193,66), Prüfung starten, abgeben und benoten, Suche mit Tippfehler, beschädigter `localStorage`, CSV-Download, Sicherung speichern und laden, Rechner auf dem Handy.
-- **CI** (`.github/workflows/ci.yml`): Bei jedem Push und Pull Request laufen Build, Logik- und Oberflächentests; danach wird die Seite auf GitHub Pages veröffentlicht.
-- **Audits in mehreren Runden** zu Sicherheit, Design, Funktion und fachlicher Richtigkeit. Gefundene und behobene Fehler, unter anderem:
-  - Prototype-Pollution: Ein Link wie `#rechner-__proto__` legte die App lahm → Nachschlagetabelle ohne Prototyp.
-  - Beschädigter `localStorage` führte zu Endlosschleifen und gespeichertem XSS → Validierung jedes Feldes beim Laden und beim Abgleich zwischen Tabs.
-  - Suche blockierte bei 300 eingefügten Wörtern 8 Sekunden → Tippfehler-Korrektur auf die ersten Wörter begrenzt.
-  - Der Formel-Löser akzeptierte bei Formeln mit `2^n` oder `e^x` Überlauf-Werte als Lösung (gefunden durch den Test über alle Formeln) → endliche, absolute Fehlerschranke.
-  - Ungültige Einträge im Prüfungsverlauf ließen die Seite „Prüfung simulieren“ stumm ausfallen (gefunden durch den Oberflächentest) → Verlaufseinträge werden beim Laden einzeln geprüft.
-  - Richtige Antworten wie „88 dB(A)“ bekamen 0 Punkte → Einheitenerkennung erweitert.
+Getestet wird auf zwei Ebenen: Logiktests prüfen unter anderem, dass sich alle 700 Formeln nach jeder Größe lösen lassen. Oberflächentests mit Playwright klicken die fertige Seite durch. Beides läuft bei jedem Push in GitHub Actions, danach wird die Seite automatisch veröffentlicht.
+
+## Fehler, die ich unterwegs gefunden habe
+
+- Ein Link wie `#rechner-__proto__` hat die ganze App lahmgelegt (Prototype Pollution).
+- Beschädigte Daten im Browser-Speicher führten zu Endlosschleifen und ließen sich sogar nutzen, um Code einzuschleusen. Jetzt wird beim Laden jeder Eintrag geprüft.
+- Der Löser hat bei Formeln mit `e^x` Überlaufwerte als Lösung akzeptiert. Aufgefallen ist das erst durch den Test über alle Formeln.
+- Ein kaputter Eintrag im Prüfungsverlauf ließ die Seite „Prüfung simulieren“ ohne Fehlermeldung ausfallen. Gefunden hat das ein Oberflächentest.
+- „88 dB(A)“ wurde als falsche Antwort gewertet, weil die Einheit nicht erkannt wurde.
 
 ## Lokal starten
 
@@ -94,7 +84,7 @@ Das Zeilenformat ist bewusst kompakt: 700 Formeln bleiben je eine Zeile und lass
 
 ## Entstehung
 
-Konzept, Auswahl und Gliederung der Inhalte, fachliche Prüfung und Abnahme: von mir. Umgesetzt mit Claude (Anthropic) als KI-Programmier- und Recherchewerkzeug; jede Änderung habe ich geprüft, getestet und freigegeben.
+Inhalte, Aufbau und fachliche Prüfung kommen von mir, den Code habe ich zusammen mit Claude geschrieben.
 
 ## Hinweis
 
